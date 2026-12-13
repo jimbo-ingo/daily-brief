@@ -2,6 +2,7 @@ import concurrent.futures
 import json
 import os
 import re
+import threading
 import time
 from datetime import datetime
 from pathlib import Path
@@ -17,6 +18,9 @@ TODAY_STR = NOW.strftime("%Y-%m-%d")
 DISPLAY_DATE = NOW.strftime("%A, %-d %B %Y")
 IS_SUNDAY = NOW.weekday() == 6
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+_SEARCH_DISABLED = threading.Event()
+if os.environ.get("GEMINI_DISABLE_SEARCH", "").lower() in ("1", "true", "yes"):
+    _SEARCH_DISABLED.set()
 
 SECTION_META = [
     ("au-macro", "AU Macro", "Australian macro"),
@@ -496,10 +500,11 @@ def extract_json(text: str):
     raise ValueError(f"Could not extract valid JSON from response: {raw[:240]}...")
 
 
-def call_gemini_json(client, prompt: str, label: str, retries: int = 2):
-    """Call Gemini with Google Search grounding (no JSON MIME mode) and parse JSON."""
+def call_gemini_json(client, prompt: str, label: str, retries: int = 3):
+    """Call Gemini with Google Search grounding (no JSON MIME mode), falling back without search on 429/tier block."""
     last_err = None
-    use_search = True
+    use_search = not _SEARCH_DISABLED.is_set()
+    fell_back_from_search = False
     attempt = 0
     while attempt <= retries:
         cfg_kwargs = {"temperature": 0.3}
@@ -511,23 +516,33 @@ def call_gemini_json(client, prompt: str, label: str, retries: int = 2):
                 contents=prompt,
                 config=types.GenerateContentConfig(**cfg_kwargs),
             )
-            return extract_json(response.text or "")
+            result = extract_json(response.text or "")
+            if fell_back_from_search:
+                _SEARCH_DISABLED.set()
+            return result
         except Exception as exc:
             last_err = exc
             err_low = str(exc).lower()
             if "404" in err_low and "not_found" in err_low:
                 raise RuntimeError(f"[{label}] model {GEMINI_MODEL} not found: {exc}") from exc
-            if (
-                use_search
-                and any(k in err_low for k in ("google_search", "grounding", "search"))
-                and any(k in err_low for k in ("400", "403", "429", "not available", "permission", "quota", "unsupported"))
+            if use_search and (
+                "429" in err_low
+                or "resource_exhausted" in err_low
+                or (
+                    any(k in err_low for k in ("google_search", "grounding", "search"))
+                    and any(k in err_low for k in ("400", "403", "not available", "permission", "quota", "unsupported"))
+                )
             ):
-                print(f"[{label}] Google Search grounding unavailable ({exc}); retrying without search tool...")
+                print(
+                    f"[{label}] Google Search grounding hit 429/tier limit (Gemini 3.x Free Tier has 0 Search grounding quota); "
+                    "retrying without search tool using full sources/markets/breadth feeds..."
+                )
                 use_search = False
+                fell_back_from_search = True
                 continue
             attempt += 1
             if attempt <= retries:
-                wait_s = 2 * attempt
+                wait_s = (15 * attempt) if ("429" in err_low or "resource_exhausted" in err_low) else (3 * attempt)
                 print(f"[{label}] attempt {attempt} failed ({exc}); retrying in {wait_s}s...")
                 time.sleep(wait_s)
     raise RuntimeError(f"[{label}] failed after {retries + 1} attempts: {last_err}")
