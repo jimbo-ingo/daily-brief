@@ -16,6 +16,7 @@ NOW = datetime.now(SYDNEY_TZ)
 TODAY_STR = NOW.strftime("%Y-%m-%d")
 DISPLAY_DATE = NOW.strftime("%A, %-d %B %Y")
 IS_SUNDAY = NOW.weekday() == 6
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 
 SECTION_META = [
     ("au-macro", "AU Macro", "Australian macro"),
@@ -496,24 +497,38 @@ def extract_json(text: str):
 
 
 def call_gemini_json(client, prompt: str, label: str, retries: int = 2):
-    """Call Gemini 2.5 Pro with Google Search grounding (no JSON MIME mode) and parse JSON."""
+    """Call Gemini with Google Search grounding (no JSON MIME mode) and parse JSON."""
     last_err = None
-    for attempt in range(retries + 1):
+    use_search = True
+    attempt = 0
+    while attempt <= retries:
+        cfg_kwargs = {"temperature": 0.3}
+        if use_search:
+            cfg_kwargs["tools"] = [types.Tool(google_search=types.GoogleSearch())]
         try:
             response = client.models.generate_content(
-                model="gemini-2.5-pro",
+                model=GEMINI_MODEL,
                 contents=prompt,
-                config=types.GenerateContentConfig(
-                    tools=[types.Tool(google_search=types.GoogleSearch())],
-                    temperature=0.3,
-                ),
+                config=types.GenerateContentConfig(**cfg_kwargs),
             )
             return extract_json(response.text or "")
         except Exception as exc:
             last_err = exc
-            if attempt < retries:
-                wait_s = 2 * (attempt + 1)
-                print(f"[{label}] attempt {attempt + 1} failed ({exc}); retrying in {wait_s}s...")
+            err_low = str(exc).lower()
+            if "404" in err_low and "not_found" in err_low:
+                raise RuntimeError(f"[{label}] model {GEMINI_MODEL} not found: {exc}") from exc
+            if (
+                use_search
+                and any(k in err_low for k in ("google_search", "grounding", "search"))
+                and any(k in err_low for k in ("400", "403", "429", "not available", "permission", "quota", "unsupported"))
+            ):
+                print(f"[{label}] Google Search grounding unavailable ({exc}); retrying without search tool...")
+                use_search = False
+                continue
+            attempt += 1
+            if attempt <= retries:
+                wait_s = 2 * attempt
+                print(f"[{label}] attempt {attempt} failed ({exc}); retrying in {wait_s}s...")
                 time.sleep(wait_s)
     raise RuntimeError(f"[{label}] failed after {retries + 1} attempts: {last_err}")
 
@@ -972,6 +987,7 @@ def main():
     with open("data/watchlist.json", "r", encoding="utf-8") as f:
         watchlist = json.load(f)
 
+    print(f"Running Daily Brief ({mode} mode) with model {GEMINI_MODEL}...")
     markets_raw = fetch_remote_json("markets.json")
     sources_raw = fetch_remote_json("sources.json")
     breadth_raw = fetch_remote_json("breadth.json")
