@@ -1,0 +1,27 @@
+{
+  "active": [
+    {
+      "theme": "AI Data Centre Financing & Power Bottlenecks",
+      "stage": "Building",
+      "added": "2026-12-13",
+      "updated": "2026-12-13",
+      "thesis": "Higher rates stall speculative greenfield neocloud builds -> strategic capital consolidates permitted, power-connected Tier-1 operators (e.g. Goodman/Digital Realty raid on NextDC).",
+      "tickers": ["ASX: NXT", "ASX: GMG", "NYSE: DLR", "NASDAQ: CRWV", "NASDAQ: NBIS"],
+      "confirm": "Project restarts with committed debt/equity or further strategic takeovers of regional DC operators.",
+      "kill": "Broad hyperscaler capex guidance cuts or rapid Fed pivot reopening cheap greenfield debt.",
+      "pushback": "West Virginia AI data centre financing pause triggered sharp sell-off in neoclouds (CRWV, NBIS) and equipment suppliers (CAT)."
+    },
+    {
+      "theme": "Australian Autonomous Maritime & Defence Tech (AUKUS Pillar II)",
+      "stage": "Emerging",
+      "added": "2026-12-13",
+      "updated": "2026-12-13",
+      "thesis": "Rising cost & crew bottlenecks in blue-water navies -> allied procurement shifts to attritable uncrewed surface/undersea fleets, turning Australia into a coalition exporter.",
+      "tickers": ["No clean liquid ASX pure play yet — monitor ASX defence & US/EU primes"],
+      "confirm": "AUKUS Pillar II funded production contracts for uncrewed undersea/surface vehicles.",
+      "kill": "US Congress AUKUS funding delays or domestic defence budget cuts.",
+      "pushback": "Fiscal tightening in Australia's MYEFO (A$13.2bn spending cuts) may squeeze non-core procurement timelines."
+    }
+  ],
+  "dormant": []
+}
