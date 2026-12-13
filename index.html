@@ -1,0 +1,1863 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="antialiased">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#F5F5F7" id="theme-color-meta" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>Daily Brief — Sunday, 13 December 2026</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"SF Pro Text"', '"Helvetica Neue"', 'sans-serif'],
+          },
+          colors: {
+            apple: {
+              bg: '#F5F5F7',
+              card: '#FFFFFF',
+              darkBg: '#000000',
+              darkCard: '#1C1C1E',
+              darkSecondary: '#2C2C2E',
+              blue: '#007AFF',
+              green: '#34C759',
+              red: '#FF3B30',
+              orange: '#FF9500',
+              purple: '#AF52DE',
+              gray: '#8E8E93',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #F5F5F7;
+      --bg-card: #FFFFFF;
+      --bg-secondary: #F2F2F7;
+      --bg-glass: rgba(245, 245, 247, 0.82);
+      --border-hairline: rgba(0, 0, 0, 0.08);
+      --text-primary: #1D1D1F;
+      --text-secondary: #6E6E73;
+    }
+
+    .dark {
+      --bg-page: #000000;
+      --bg-card: #1C1C1E;
+      --bg-secondary: #2C2C2E;
+      --bg-glass: rgba(22, 22, 24, 0.84);
+      --border-hairline: rgba(255, 255, 255, 0.12);
+      --text-primary: #F5F5F7;
+      --text-secondary: #98989D;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 112px;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: none;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .apple-glass {
+      background-color: var(--bg-glass);
+      backdrop-filter: saturate(160%) blur(12px);
+      -webkit-backdrop-filter: saturate(160%) blur(12px);
+      transform: translateZ(0);
+    }
+
+    .apple-card {
+      background-color: var(--bg-card);
+      border: 0.5px solid var(--border-hairline);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 4px 12px rgba(0, 0, 0, 0.02);
+    }
+
+    .dark .apple-card {
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    }
+
+    .hairline-b {
+      border-bottom: 0.5px solid var(--border-hairline);
+    }
+
+    .hairline-t {
+      border-top: 0.5px solid var(--border-hairline);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .pb-safe {
+      padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+    }
+
+    /* Liquid Glass Floating Pill */
+    .liquid-glass-pill {
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: saturate(180%) blur(16px);
+      -webkit-backdrop-filter: saturate(180%) blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      transform: translateZ(0);
+    }
+    .dark .liquid-glass-pill {
+      background: rgba(28, 28, 30, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    /* Dynamic Type Scaling */
+    html.text-scale-sm { font-size: 14.5px; }
+    html.text-scale-md { font-size: 16px; }
+    html.text-scale-lg { font-size: 17.5px; }
+
+    /* Bottom Sheet Animations */
+    .sheet-backdrop {
+      transition: opacity 0.25s ease;
+    }
+    .sheet-panel {
+      transition: transform 0.32s cubic-bezier(0.32, 0.72, 0, 1);
+    }
+
+    /* Toast animation */
+    @keyframes toastIn {
+      from { opacity: 0; transform: translate(-50%, 14px) scale(0.96); }
+      to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+    }
+    .toast-enter {
+      animation: toastIn 0.22s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 transition-colors duration-200">
+
+  <!-- ==================== 2PX READING PROGRESS BAR ==================== -->
+  <div class="fixed top-0 left-0 right-0 h-[2.5px] z-[60] bg-transparent pointer-events-none">
+    <div id="reading-progress" class="h-full w-full bg-[#007AFF] origin-left will-change-transform" style="transform: scaleX(0);"></div>
+  </div>
+
+  <!-- ==================== TOP FROSTED HEADER ==================== -->
+  <header class="sticky top-0 z-40 apple-glass hairline-b transition-colors duration-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-[52px] flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-6 h-6 rounded-lg bg-[#007AFF] text-white flex items-center justify-center font-bold text-xs shadow-sm shrink-0">DB</span>
+        <span class="font-bold text-[15px] tracking-tight truncate">Daily Brief</span>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Search / Command Palette Trigger (⌘K) -->
+        <button onclick="openCommandPalette()" aria-label="Search Brief (Command K)" class="h-8 px-2.5 rounded-full flex items-center gap-1.5 bg-black/[0.05] dark:bg-white/[0.1] hover:bg-black/[0.09] dark:hover:bg-white/[0.16] transition-colors text-xs font-medium text-[#6E6E73] dark:text-[#98989D]">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="hidden sm:inline font-mono text-[10px] opacity-80">⌘K</span>
+        </button>
+
+        <!-- Dynamic Type Toggle (A- / A+) -->
+        <button onclick="cycleTextScale()" id="text-scale-btn" aria-label="Adjust Text Size" title="Adjust Text Size" class="h-8 px-2.5 rounded-full flex items-center justify-center bg-black/[0.05] dark:bg-white/[0.1] hover:bg-black/[0.09] dark:hover:bg-white/[0.16] transition-colors text-xs font-semibold tracking-tight">
+          Aa
+        </button>
+
+        <!-- Light / Dark Mode Toggle -->
+        <button onclick="toggleDarkMode()" aria-label="Toggle Light/Dark Mode" class="w-8 h-8 rounded-full flex items-center justify-center bg-black/[0.05] dark:bg-white/[0.1] hover:bg-black/[0.09] dark:hover:bg-white/[0.16] transition-colors">
+          <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="w-4 h-4 block dark:hidden text-[#1D1D1F]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== STICKY SCROLL-SPY PILL BAR (TODAY TAB ONLY) ==================== -->
+  <div id="scroll-spy-wrapper" class="sticky top-[52px] z-30 bg-[#F5F5F7]/95 dark:bg-[#000000]/95 hairline-b transition-colors duration-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-2">
+      <div id="scroll-spy-bar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 pt-5">
+
+    <!-- ================================================================ -->
+    <!-- TAB 1: TODAY                                                     -->
+    <!-- ================================================================ -->
+    <section id="tab-today" class="tab-panel space-y-6">
+      <!-- Hero Date Header ("Today's Pulse") + Freshness & Signals Jump Pills -->
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="hero-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold uppercase tracking-wide bg-[#007AFF]/12 text-[#007AFF]">
+            Sunday Review
+          </span>
+          <!-- Interactive Freshness Pill -->
+          <button id="freshness-pill" onclick="toggleFreshness()" title="Tap to preview 6:30am Intraday vs 8:25am US Close" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium transition-colors cursor-pointer">
+            <!-- Rendered by JS -->
+          </button>
+          <!-- 1-Tap Jump to Signals -->
+          <a href="#spy-signals" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#AF52DE]/12 text-[#AF52DE] hover:bg-[#AF52DE]/20 transition-colors">
+            Signals ↗
+          </a>
+        </div>
+        <h1 id="hero-date" class="text-3xl sm:text-4xl font-bold tracking-tight">Sunday, 13 December</h1>
+        <p class="text-xs sm:text-sm text-[#6E6E73] dark:text-[#98989D] tabular">Sydney AEDT · Markets, macro &amp; early second-order themes</p>
+      </div>
+
+      <!-- TOP LINE -->
+      <div id="spy-top-line" data-spy="Top Line" class="spy-section apple-card rounded-2xl p-5 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-1 h-full bg-[#007AFF]"></div>
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-[#007AFF]">Top Line</h2>
+          <span class="text-[11px] text-[#8E8E93]">3 things that matter most</span>
+        </div>
+        <ul id="top-line-list" class="space-y-3 text-[15px] leading-relaxed">
+          <!-- Rendered by JS -->
+        </ul>
+      </div>
+
+      <!-- MARKETS DASHBOARD (SINGLE SELECTED GROUP + TAP-TO-EXPAND 3M CHART) -->
+      <div id="spy-markets" data-spy="Markets" class="spy-section space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-1.5">
+          <div>
+            <h2 class="text-xl font-bold tracking-tight">Markets</h2>
+            <p class="text-xs text-[#6E6E73] dark:text-[#98989D] tabular">Tap any market to expand 3-month chart · Latest verified moves</p>
+          </div>
+        </div>
+
+        <!-- Single-Group Segmented Pills -->
+        <div id="market-filter-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Active Market Group List -->
+        <div id="markets-grouped-container" class="space-y-3">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Collapsible Market Breadth & Theme ETFs Disclosure -->
+        <div class="apple-card rounded-2xl overflow-hidden">
+          <button onclick="toggleBreadth()" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[#007AFF]"></span>
+              <span class="text-xs font-semibold">Market Breadth &amp; Theme ETFs</span>
+              <span class="text-[11px] text-[#8E8E93] hidden sm:inline">· ASX 200 movers &amp; thematic baskets</span>
+            </div>
+            <svg id="breadth-chevron" class="w-4 h-4 text-[#8E8E93] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div id="breadth-content" class="hidden px-4 pb-4 pt-2 hairline-t space-y-3.5 text-xs">
+            <div>
+              <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93] mb-1.5">Notable ASX 200 Movers</div>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 tabular">
+                <div class="p-2.5 rounded-xl bg-[#34C759]/10">
+                  <div class="font-semibold">NextDC (NXT)</div>
+                  <div class="text-[#248A3D] dark:text-[#30D158] font-bold">▲ +16.7% <span class="font-normal opacity-75">Thu</span></div>
+                </div>
+                <div class="p-2.5 rounded-xl bg-[#FF3B30]/10">
+                  <div class="font-semibold">BHP Group</div>
+                  <div class="text-[#D70015] dark:text-[#FF453A] font-bold">▼ −3.9% <span class="font-normal opacity-75">Fri</span></div>
+                </div>
+                <div class="p-2.5 rounded-xl bg-[#FF3B30]/10">
+                  <div class="font-semibold">Rio Tinto</div>
+                  <div class="text-[#D70015] dark:text-[#FF453A] font-bold">▼ −2.8% <span class="font-normal opacity-75">Fri</span></div>
+                </div>
+                <div class="p-2.5 rounded-xl bg-[#FF3B30]/10">
+                  <div class="font-semibold">Newmont (NEM)</div>
+                  <div class="text-[#D70015] dark:text-[#FF453A] font-bold">▼ −5.0% <span class="font-normal opacity-75">Fri</span></div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93] mb-1.5">Theme ETF Pulse (Weekly)</div>
+              <div class="flex flex-wrap gap-1.5 tabular">
+                <span class="px-2.5 py-1 rounded-lg bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158] font-medium">Semis (Fri) ▲ +4.2%</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A] font-medium">Neoclouds ▼ −15.8%</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A] font-medium">Energy / Oil ▼ −4.9%</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158] font-medium">AU Small Caps vs ASX200 ▲ +1.3% rel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEEK AHEAD (ROLLING 14-DAY CALENDAR) -->
+      <div id="spy-week-ahead" data-spy="Week Ahead" class="spy-section apple-card rounded-2xl p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold tracking-tight">Week Ahead</h2>
+            <p class="text-xs text-[#6E6E73] dark:text-[#98989D]">Rolling 14-day calendar · Sydney time (AEDT)</p>
+          </div>
+          <div class="inline-flex p-1 rounded-xl bg-black/[0.05] dark:bg-white/[0.1] self-start sm:self-auto">
+            <button id="cal-btn-upcoming" onclick="setCalendarView('upcoming')" class="px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all tabular">Upcoming</button>
+            <button id="cal-btn-passed" onclick="setCalendarView('passed')" class="px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all tabular">Passed</button>
+          </div>
+        </div>
+        <div id="calendar-list" class="divide-y divide-black/[0.06] dark:divide-white/[0.08]">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- ALL 10 SECTIONS -->
+      <div id="sections-container" class="space-y-8">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- SUNDAY REVIEW -->
+      <div id="spy-sunday-review" data-spy="Sunday Review" class="spy-section apple-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold tracking-tight">Week in Review</h2>
+          <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#007AFF]/12 text-[#007AFF]">Sunday Edition</span>
+        </div>
+        <p class="text-sm leading-relaxed text-[#6E6E73] dark:text-[#98989D]">
+          Global markets were whipsawed by a hawkish Fed hiking into a 3.7% inflation print and fresh doubts over leveraged AI data-centre financing, pulling both the S&amp;P 500 and ASX 200 down more than 3%. Late-week relief came from plunging crude oil (−7.5%) and a sharp Friday rebound in semiconductors (+4.2%), leaving next week's ECB, BoE, and BoJ meetings as the final macro hurdle of 2026.
+        </p>
+        <div class="p-3.5 rounded-xl bg-[#FF9500]/10 border border-[#FF9500]/25 border-l-4 border-l-[#FF9500] text-xs leading-relaxed">
+          <span class="font-bold text-[#C93400] dark:text-[#FF9F0A] uppercase tracking-wider text-[10px] block mb-0.5">What's Pushing Back (Watchlist Check)</span>
+          The West Virginia AI data-centre financing pause is the clearest disconfirming signal yet that higher-for-longer rates can stall greenfield neocloud builds, even while permitted ASX assets (NextDC) attract strategic M&amp;A.
+        </div>
+      </div>
+
+      <!-- SIGNALS ENGINE -->
+      <div id="spy-signals" data-spy="Signals" class="spy-section space-y-4">
+        <div>
+          <h2 class="text-xl font-bold tracking-tight flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#AF52DE]"></span>
+            Signals Engine
+          </h2>
+          <p class="text-xs text-[#6E6E73] dark:text-[#98989D]">Early second-order themes (12 months – 5 years)</p>
+        </div>
+
+        <!-- Signal Cards Container -->
+        <div id="signal-cards-container" class="space-y-4">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Edge Signals -->
+        <div class="apple-card rounded-2xl p-5 space-y-3">
+          <div>
+            <h3 class="text-base font-bold tracking-tight">Edge Signals</h3>
+            <p class="text-xs text-[#6E6E73] dark:text-[#98989D]">Early one-line radar grouped by signal type</p>
+          </div>
+          <div id="edge-signals-list" class="divide-y divide-black/[0.06] dark:divide-white/[0.08]">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 2: ARCHIVE                                                   -->
+    <!-- ================================================================ -->
+    <section id="tab-archive" class="tab-panel hidden space-y-5">
+      <div>
+        <h1 class="text-3xl font-bold tracking-tight">Archive</h1>
+        <p class="text-sm text-[#6E6E73] dark:text-[#98989D] mt-0.5">Past daily editions · tap to preview or open</p>
+      </div>
+      <div id="archive-list" class="space-y-3">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 3: IDEAS LOG                                                 -->
+    <!-- ================================================================ -->
+    <section id="tab-ideas" class="tab-panel hidden space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <h1 class="text-3xl font-bold tracking-tight">Idea Log</h1>
+          <p class="text-sm text-[#6E6E73] dark:text-[#98989D] mt-0.5">Saved stories &amp; signals · persisted in localStorage</p>
+        </div>
+        <button onclick="exportIdeasCSV()" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-[#007AFF] text-white hover:bg-[#0062CC] transition-colors shadow-sm self-start sm:self-auto">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path>
+          </svg>
+          Export CSV
+        </button>
+      </div>
+
+      <div id="ideas-filter-bar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
+        <!-- Rendered by JS -->
+      </div>
+
+      <div id="ideas-list" class="space-y-3">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 4: WATCHLIST                                                 -->
+    <!-- ================================================================ -->
+    <section id="tab-watchlist" class="tab-panel hidden space-y-6">
+      <div>
+        <div class="flex items-center gap-2">
+          <h1 class="text-3xl font-bold tracking-tight">Watchlist</h1>
+          <span id="watchlist-count-badge" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-black/[0.06] dark:bg-white/[0.12] text-[#6E6E73] dark:text-[#98989D] tabular">2 / 20 Active</span>
+        </div>
+        <p class="text-sm text-[#6E6E73] dark:text-[#98989D] mt-0.5">Active themes with confirm/kill triggers &amp; anti-confirmation-bias checks</p>
+      </div>
+
+      <div id="watchlist-active" class="space-y-4">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Dormant Watchlist Disclosure -->
+      <div class="apple-card rounded-2xl overflow-hidden">
+        <button onclick="toggleDormant()" class="w-full px-5 py-3.5 flex items-center justify-between text-left hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
+          <span id="dormant-label" class="text-xs font-semibold text-[#6E6E73] dark:text-[#98989D]">Dormant Archive (0 themes)</span>
+          <svg id="dormant-chevron" class="w-4 h-4 text-[#8E8E93] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M6 9l6 6 6-6"></path>
+          </svg>
+        </button>
+        <div id="dormant-content" class="hidden px-5 pb-4 pt-2 hairline-t text-xs text-[#6E6E73] dark:text-[#98989D]">
+          Themes with no new supporting evidence for 30–45 days automatically archive here to keep the active watchlist capped at 15–20 themes.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FLOATING LIQUID GLASS BOTTOM TAB BAR ==================== -->
+  <div class="fixed bottom-0 left-0 right-0 z-40 pointer-events-none px-4 pb-safe mb-2.5">
+    <nav class="pointer-events-auto liquid-glass-pill rounded-full max-w-[360px] mx-auto px-2 py-1.5" aria-label="Primary Navigation">
+      <div class="grid grid-cols-4 items-center">
+        <button onclick="switchTab('today')" data-tab="today" class="nav-tab-btn py-1.5 rounded-full flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold transition-all">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1m2 13a2 2 0 0 1-2-2V7m2 13a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+          </svg>
+          <span>Today</span>
+        </button>
+        <button onclick="switchTab('archive')" data-tab="archive" class="nav-tab-btn py-1.5 rounded-full flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold transition-all">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="4" rx="1"></rect>
+            <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M10 12h4"></path>
+          </svg>
+          <span>Archive</span>
+        </button>
+        <button onclick="switchTab('ideas')" data-tab="ideas" class="nav-tab-btn py-1.5 rounded-full flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold transition-all">
+          <div class="relative">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+              <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"></path>
+            </svg>
+            <span id="ideas-badge" class="absolute -top-1 -right-2.5 px-1 min-w-[16px] h-4 flex items-center justify-center text-[9px] rounded-full bg-[#007AFF] text-white font-bold tabular">1</span>
+          </div>
+          <span>Ideas</span>
+        </button>
+        <button onclick="switchTab('watchlist')" data-tab="watchlist" class="nav-tab-btn py-1.5 rounded-full flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold transition-all">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+          <span>Watchlist</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ==================== ⌘K COMMAND PALETTE MODAL ==================== -->
+  <div id="cmd-palette-root" class="fixed inset-0 z-50 hidden px-4 pt-16 sm:pt-24" aria-modal="true" role="dialog">
+    <div onclick="closeCommandPalette()" class="fixed inset-0 bg-black/40 backdrop-blur-[6px]"></div>
+    <div class="relative max-w-lg mx-auto apple-card rounded-2xl shadow-2xl overflow-hidden border border-black/10 dark:border-white/15">
+      <div class="flex items-center gap-2.5 px-4 py-3 hairline-b">
+        <svg class="w-4 h-4 text-[#8E8E93] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input id="cmd-input" type="text" oninput="renderCommandResults(this.value)" placeholder="Jump to market, section, ticker, or theme..." class="w-full bg-transparent text-sm focus:outline-none" />
+        <button onclick="closeCommandPalette()" class="text-[11px] font-medium text-[#8E8E93] px-1.5 py-0.5 rounded bg-black/[0.05] dark:bg-white/[0.1]">ESC</button>
+      </div>
+      <div id="cmd-results" class="max-h-72 overflow-y-auto divide-y divide-black/[0.05] dark:divide-white/[0.07]">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SLIDE-UP iOS SHEET FOR "+ LOG IDEA" ==================== -->
+  <div id="log-sheet-root" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog">
+    <div id="log-sheet-backdrop" onclick="closeLogSheet()" class="sheet-backdrop fixed inset-0 bg-black/40 backdrop-blur-[4px] opacity-0"></div>
+    <div id="log-sheet-panel" class="sheet-panel fixed bottom-0 left-0 right-0 max-w-lg mx-auto bg-white dark:bg-[#1C1C1E] rounded-t-3xl shadow-2xl translate-y-full pb-safe">
+      <div class="px-5 pt-3 pb-5 space-y-4">
+        <div class="w-10 h-1 rounded-full bg-black/15 dark:bg-white/20 mx-auto"></div>
+        <div class="flex items-center justify-between">
+          <h3 class="text-base font-bold tracking-tight">Log to Idea Tracker</h3>
+          <button onclick="closeLogSheet()" class="text-xs font-semibold text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white px-2 py-1">Cancel</button>
+        </div>
+        <div class="p-3.5 rounded-2xl bg-[#F2F2F7] dark:bg-[#2C2C2E] space-y-1">
+          <div class="flex items-center gap-2 text-[11px]">
+            <span id="sheet-theme" class="font-semibold text-[#AF52DE]">Theme</span>
+            <span class="text-[#8E8E93]">·</span>
+            <span id="sheet-source" class="text-[#6E6E73] dark:text-[#98989D]">Source</span>
+          </div>
+          <div id="sheet-headline" class="font-semibold text-sm leading-snug">Headline</div>
+        </div>
+        <div class="space-y-1.5">
+          <label for="sheet-note" class="text-xs font-semibold text-[#6E6E73] dark:text-[#98989D]">Quick Note (optional)</label>
+          <input id="sheet-note" type="text" placeholder="Why did this catch your eye? Ticker or angle to check..." class="w-full text-sm rounded-xl px-3.5 py-2.5 bg-[#F2F2F7] dark:bg-[#2C2C2E] focus:outline-none focus:ring-2 focus:ring-[#007AFF]" />
+        </div>
+        <div class="space-y-1.5">
+          <span class="text-xs font-semibold text-[#6E6E73] dark:text-[#98989D]">Initial Status</span>
+          <div class="grid grid-cols-3 bg-black/[0.05] dark:bg-white/[0.1] p-1 rounded-xl gap-1">
+            <button type="button" onclick="selectSheetStatus('New')" data-status="New" class="sheet-status-btn py-1.5 rounded-lg text-xs font-semibold transition-all">New</button>
+            <button type="button" onclick="selectSheetStatus('Researching')" data-status="Researching" class="sheet-status-btn py-1.5 rounded-lg text-xs font-semibold transition-all">Researching</button>
+            <button type="button" onclick="selectSheetStatus('In basket')" data-status="In basket" class="sheet-status-btn py-1.5 rounded-lg text-xs font-semibold transition-all">In basket</button>
+          </div>
+        </div>
+        <button onclick="confirmLogIdea()" class="w-full py-3 rounded-2xl text-sm font-semibold bg-[#007AFF] text-white hover:bg-[#0062CC] active:scale-[0.99] transition-all shadow-sm">
+          Save to Ideas
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION (WITH UNDO) ==================== -->
+  <div id="toast-container" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50"></div>
+
+  <!-- ==================== APPLICATION DATA & LOGIC ==================== -->
+  <script>
+    // ------------------------------------------------------------------
+    // 1. DEFAULT / FALLBACK EDITION DATA (overwritten by ./data/today.json on GitHub Pages)
+    // ------------------------------------------------------------------
+    let EDITION_META = {
+      date: '2026-12-13',
+      displayDate: 'Sunday, 13 December',
+      badge: 'Sunday Review'
+    };
+
+    let TOP_LINE = [
+      { bold: 'Synchronised hawkish Fed shock:', text: 'The Fed hiked 25 bps to 4.00%–4.25% and signalled two more hikes in 2027, dragging the S&P 500 −3.2% and the ASX 200 −3.1% for the week.' },
+      { bold: 'AI data-centre financing bifurcation:', text: 'A West Virginia financing pause hammered neoclouds (Nebius −17.1%, CoreWeave −14.9%), while Goodman Group & Digital Realty raided NextDC up to ~19.9% at A$12.25.' },
+      { bold: 'Oil slides while Australia\'s fiscal outlook softens:', text: 'Brent crude fell −7.5% to US$84.77/bbl on Middle East de-escalation signals, while Australia\'s MYEFO cut GDP to 1.5% and lifted unemployment to 5.0%.' }
+    ];
+
+    const MARKET_GROUPS = [
+      { key: 'Australia', short: 'AU' },
+      { key: 'US', short: 'US' },
+      { key: 'Asia', short: 'Asia' },
+      { key: 'Europe', short: 'Europe' },
+      { key: 'Commodities', short: 'Cmdty' },
+      { key: 'Crypto', short: 'Crypto' }
+    ];
+
+    let MARKETS = [
+      // Australia (3)
+      { group: 'Australia', name: 'ASX 200', level: '8,874.80', change: '−3.13%', dir: 'down', why: 'Downbeat MYEFO, US tech rout & domestic cyberattacks; Fri −2.44%', spark: [9120, 9180, 9240, 9210, 9150, 9190, 9160, 8875] },
+      { group: 'Australia', name: 'AUD/USD', level: '0.6535', change: '−1.41%', dir: 'down', why: 'USD notched 7th straight weekly gain on hawkish Fed; soft MYEFO', spark: [0.678, 0.674, 0.669, 0.671, 0.665, 0.662, 0.663, 0.6535] },
+      { group: 'Australia', name: 'AU 10Y Yield', level: '4.69%', change: '−16 bps', dir: 'down', why: 'Eased alongside softer domestic growth outlook in MYEFO & falling oil', spark: [4.55, 4.62, 4.71, 4.78, 4.82, 4.85, 4.85, 4.69] },
+      // US (5)
+      { group: 'US', name: 'S&P 500', level: '7,066.17', intradayLevel: '7,042.10', change: '−3.2%', dir: 'down', why: 'Fed 25 bps hike + 2027 hike dots & AI DC funding fears outweighed Fri bounce', spark: [6950, 7040, 7120, 7210, 7280, 7310, 7300, 7066] },
+      { group: 'US', name: 'Nasdaq Composite', level: '23,587.96', intradayLevel: '23,490.40', change: '−2.5%', dir: 'down', why: 'Rebounded +1.09% Fri led by semis (+4.2%) after Thu AI-funding rout', spark: [22900, 23400, 23800, 24100, 24300, 24250, 24190, 23588] },
+      { group: 'US', name: 'US 10Y Yield', level: '4.882%', intradayLevel: '4.895%', change: '−8 bps', dir: 'down', why: 'Eased to lowest close since 9 Nov as plunging oil trimmed inflation tail-risk', spark: [4.72, 4.80, 4.88, 4.95, 5.01, 4.98, 4.94, 4.882] },
+      { group: 'US', name: 'US Dollar (DXY)', level: '107.40', intradayLevel: '107.52', change: '+0.9%', dir: 'up', why: '7th straight weekly gain on sticky US CPI (3.7% y/y) & hawkish Fed', spark: [103.2, 104.0, 104.8, 105.5, 106.2, 106.8, 107.1, 107.4] },
+      { group: 'US', name: 'VIX', level: '26.23', intradayLevel: '26.85', change: '+26.5%', dir: 'up', why: 'Spiked on Thursday broad sell-off (95% of S&P 500 stocks fell)', spark: [14.5, 15.2, 16.0, 15.8, 17.5, 19.2, 20.7, 26.23] },
+      // Asia (4)
+      { group: 'Asia', name: 'Nikkei 225', level: '38,410', change: '−3.4%', dir: 'down', why: 'Hit hard by Thursday US AI/semiconductor sell-off ahead of BoJ meeting', spark: [40200, 40800, 41200, 40900, 41500, 41100, 40600, 38410] },
+      { group: 'Asia', name: 'Hang Seng', level: '19,820', change: '−0.2%', dir: 'down', why: 'Modest pullback as Beijing CEWC signalled stabilisation over big stimulus', spark: [20100, 20400, 20800, 20500, 20300, 20450, 20420, 19820] },
+      { group: 'Asia', name: 'CSI 300', level: '3,910', change: '−0.4%', dir: 'down', why: 'Muted weekly decline after Politburo/CEWC dropped "countercyclical" wording', spark: [3920, 3980, 4010, 3990, 3960, 3975, 3970, 3910] },
+      { group: 'Asia', name: 'USD/CNY', level: '7.28', change: '+0.2%', dir: 'up', why: 'Yuan edged softer alongside broad USD strength & cautious CEWC tone', spark: [7.18, 7.20, 7.21, 7.22, 7.23, 7.24, 7.26, 7.28] },
+      // Europe (3)
+      { group: 'Europe', name: 'Stoxx 600', level: '647.87', change: '−1.1%', dir: 'down', why: 'Weighed down by energy/bank selling & Roche downgrades ahead of ECB', spark: [652, 658, 661, 664, 660, 658, 655, 648] },
+      { group: 'Europe', name: 'FTSE 100', level: '8,190', change: '−1.0%', dir: 'down', why: 'BP and Shell slid sharply alongside Brent crude\'s 6% Friday drop', spark: [8350, 8410, 8440, 8480, 8460, 8320, 8270, 8190] },
+      { group: 'Europe', name: 'EUR/USD', level: '1.048', change: '−0.6%', dir: 'down', why: 'Pulled back against rallying USD despite expected ECB hike on 17 Dec', spark: [1.085, 1.078, 1.072, 1.068, 1.062, 1.058, 1.054, 1.048] },
+      // Commodities (3)
+      { group: 'Commodities', name: 'Gold', level: 'US$3,727.10', change: '−1.4%', dir: 'down', why: 'Bounced +1.2% Fri as oil fell, recovering part of Thu ~4% Fed-driven slide', spark: [3580, 3640, 3710, 3790, 3820, 3800, 3780, 3727] },
+      { group: 'Commodities', name: 'Brent Crude', level: 'US$84.77', change: '−7.49%', dir: 'down', why: 'Lowest since Aug; US House Iran war vote & Israel shift cut war premium', spark: [89.5, 91.2, 93.4, 92.8, 94.1, 92.0, 91.6, 84.77] },
+      { group: 'Commodities', name: 'Copper', level: 'US$4.12', change: '−1.8%', dir: 'down', why: 'Weaker copper weighed on BHP (−3.9% Fri) and Rio Tinto (−2.8% Fri)', spark: [4.45, 4.52, 4.48, 4.42, 4.38, 4.35, 4.20, 4.12] },
+      // Crypto (1)
+      { group: 'Crypto', name: 'Bitcoin', level: 'US$47,400', change: '−10.0%', dir: 'down', why: 'Sharp drawdown (−36% in 1 mo) under restrictive Fed policy & risk-off', spark: [74000, 71000, 68000, 64000, 59000, 54000, 52600, 47400] },
+    ];
+
+    let CALENDAR_EVENTS = [
+      { type: 'upcoming', date: '14–15 Dec (Mon–Tue)', event: 'G20 Summit (Miami) — Expected Trump–Xi Meeting', why: 'Potential confirmation of US–China trade truce extension ahead of 10 Jan expiry.', consensus: 'No numeric consensus; Trump signalled extension on 10 Dec, Beijing yet to confirm.' },
+      { type: 'upcoming', date: '14 Dec (Mon)', event: 'RBA Asst Gov Kent & Japan Q4 Tankan', why: 'Key read on Australian financial conditions and Japanese corporate capex ahead of BoJ.', consensus: 'Watch Tankan large-mfg index & China Nov credit.' },
+      { type: 'upcoming', date: '16 Dec (Wed)', event: 'US November Retail Sales & Industrial Production', why: 'Tests whether strong US consumer and capex demand can withstand a 4%+ Fed funds rate.', consensus: 'Consensus not yet published' },
+      { type: 'upcoming', date: '17 Dec (Thu)', event: 'Australian November Labour Force Report', why: 'Critical after Oct unemployment hit 4.9% and MYEFO projected 5.0% for 2026/27.', consensus: 'Watch unemployment rate vs 4.9% prior' },
+      { type: 'upcoming', date: '17 Dec (Thu night)', event: 'ECB & Bank of England Rate Decisions', why: 'Tests European tolerance for energy-driven inflation amid slowing growth.', consensus: 'Reuters poll (73/73): ECB +25 bps to 2.75%; BoE expected hawkish/hike.' },
+      { type: 'upcoming', date: '18 Dec (Fri)', event: 'Bank of Japan Rate Decision & Press Conference', why: 'Watch USD/JPY (~161.50) and global carry-trade positioning.', consensus: 'Reuters poll: BoJ +25 bps hike with further tightening in 2027.' },
+      { type: 'upcoming', date: '18 Dec (Fri night)', event: 'US Triple-Witching Options Expiry', why: 'Potential year-end volatility amplifier amid thin December liquidity.', consensus: 'No numeric consensus' },
+      { type: 'passed', date: '8 Dec (Tue)', event: 'RBA Cash Rate Decision', why: 'Final RBA decision of 2026 after five hikes.', consensus: 'Hold at 4.85%', outcome: 'Held unchanged at 4.85% (unanimous); noted housing has weakened significantly and unemployment is rising.', surprise: 'In line', url: 'https://www.rba.gov.au/media-releases/2026/mr-26-33.html', source: 'RBA' },
+      { type: 'passed', date: '10 Dec (Thu)', event: 'FOMC Rate Decision & Dot Plot', why: 'Sets 2027 US rate trajectory.', consensus: '+25 bps hike (99% CME FedWatch)', outcome: 'Hiked 25 bps to 4.00%–4.25% (unanimous), but updated dot plot signalled two more hikes in 2027—sparking equity sell-off.', surprise: 'Hawkish surprise', url: 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm', source: 'Federal Reserve' },
+      { type: 'passed', date: '11 Dec (Fri)', event: 'US November CPI', why: 'Key test of sticky services inflation.', consensus: '+3.7% y/y headline, +2.9% y/y core', outcome: 'Headline −0.1% m/m (+3.7% y/y), Core +0.2% m/m (+2.9% y/y)—confirming sticky underlying inflation despite softer energy.', surprise: 'In line', url: 'https://www.nasdaq.com/articles/stock-market-news-dec-11-2026', source: 'Nasdaq' },
+    ];
+
+    let SECTIONS = [
+      {
+        id: 'au-macro',
+        spyLabel: 'AU Macro',
+        title: 'Australian macro',
+        summary: 'Australia\'s domestic outlook softened sharply this week as the RBA held at an 18-year high of 4.85% while Treasury\'s MYEFO cut growth forecasts and outlined A$13.2 billion in spending cuts. Simultaneously, a wave of corporate cyberattacks hit major finance and retail names, prompting an emergency meeting with the ASD.',
+        cards: [
+          {
+            id: 'au-myefo',
+            headline: 'MYEFO downgrades growth and lifts unemployment outlook',
+            body: 'Treasury cut GDP growth forecasts to 1.5% for 2026/27 and 1.75% for 2027/28 while lifting unemployment projections to 5.0% and 5.25%, alongside A$13.2 billion in spending cuts. The downgrade compounded Wall Street\'s sell-off and drove a 2.44% Friday drop on the ASX 200, with the big four banks losing 2.7%–3.5%.',
+            theme: 'Australian fiscal & credit squeeze',
+            source: 'AFR',
+            access: 'Paywalled',
+            url: 'https://www.afr.com/',
+            soWhat: 'Fiscal tightening layered on top of a 4.85% RBA cash rate → rising household arrears and slower credit growth → pressure on domestic cyclical retailers and bank net interest margins, while defensive cash-flow earners and offshore USD earners hold up better.'
+          },
+          {
+            id: 'au-cyber',
+            headline: 'Corporate cyberattack wave hits Woolworths, Bunnings, and banks',
+            body: 'Wesfarmers fell 1.8% Friday after disclosing a cybersecurity incident at Bunnings, following disruption at Endeavour Group linked to a Woolworths breach and a service outage at NAB. PM Anthony Albanese did not rule out foreign state involvement as regulators convened an emergency meeting with banks, insurers, super funds, and the ASD.',
+            theme: 'Sovereign & enterprise cyber resilience',
+            source: 'Trading Economics',
+            access: 'Free',
+            url: 'https://tradingeconomics.com/australia/stock-market',
+            soWhat: 'Coordinated breaches across Tier-1 ASX retail and finance → board-level compliance mandates and forced security capex → structural tailwind for enterprise identity/cloud security vendors (largely US-listed; no clean large-cap ASX pure play).'
+          }
+        ],
+        quickHits: [
+          { id: 'qh-rba-hold', text: 'RBA held cash rate at 4.85% unanimously, flagging weaker housing turnover and rising unemployment.', source: 'RBA', access: 'Free', url: 'https://www.rba.gov.au/media-releases/2026/mr-26-33.html' },
+          { id: 'qh-au-banks', text: 'Big four banks shed 2.7%–3.5% Friday as MYEFO downgrades met higher wholesale funding spreads.', source: 'AFR', access: 'Paywalled', url: 'https://www.afr.com/' }
+        ]
+      },
+      {
+        id: 'us-macro',
+        spyLabel: 'US Macro',
+        title: 'US macro',
+        summary: 'The Federal Reserve delivered a unanimous 25 bps hike to 4.00%–4.25% on 9 December and shocked markets by projecting two additional hikes in 2027, pushing the US dollar to its seventh consecutive weekly gain. November CPI eased 0.1% m/m on cheaper energy, but 3.7% y/y headline and 2.9% y/y core left policymakers firmly hawkish.',
+        cards: [
+          {
+            id: 'us-fed',
+            headline: 'Fed hikes to 4.00%–4.25% and puts 2027 tightening on the table',
+            body: 'The FOMC noted strong productivity growth and robust capital investment alongside elevated inflation, voting unanimously to lift rates 25 bps and signalling two further hikes in 2027. Initial jobless claims stayed tight at 193,000, reinforcing the view that US growth is running hot despite tighter policy.',
+            theme: 'Higher-for-longer cost of capital',
+            source: 'Federal Reserve',
+            access: 'Free',
+            url: 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm',
+            soWhat: 'Rising risk-free rates colliding with massive AI capex plans → higher hurdle rates for leveraged infrastructure builders → widening dispersion between self-funded hyperscalers and debt-dependent neoclouds.'
+          }
+        ],
+        quickHits: [
+          { id: 'qh-us-cpi', text: 'US November CPI printed in line at 3.7% y/y headline and 2.9% core, confirming sticky services inflation.', source: 'WSJ', access: 'Apple News+', url: 'https://www.wsj.com/' },
+          { id: 'qh-us-jobs', text: 'Initial jobless claims stayed historically tight at 193,000, keeping wage-inflation pressure alive.', source: 'NYT', access: 'NYT', url: 'https://www.nytimes.com/' }
+        ]
+      },
+      {
+        id: 'china',
+        spyLabel: 'China',
+        title: 'China macro and politics',
+        summary: 'Beijing\'s Politburo and Central Economic Work Conference (CEWC) signalled a shift from aggressive stimulus toward "stabilisation," dropping previous "countercyclical adjustment" language while elevating employment, domestic demand, and AI\'s impact on jobs ahead of next year\'s 21st Party Congress.',
+        cards: [
+          {
+            id: 'cn-cewc',
+            headline: 'CEWC prioritises stabilisation and jobs over bazooka stimulus',
+            body: 'The readout pledged "more proactive" fiscal policy and "moderately loose" monetary policy—including rate and RRR cuts—but Nomura expects Beijing to trim its 2027 growth target to ~4.5% (from 4.5%–5% in 2026). Meanwhile, restructured developer Jinke Property Group faces delisting, underscoring lingering property-sector stress.',
+            theme: 'China\'s lower-beta, tech-first growth model',
+            source: 'Trivium China',
+            access: 'Free',
+            url: 'https://triviumchina.com/2026/12/07/politburo-indicates-shift-from-stimulus-to-stabilization/',
+            soWhat: 'Beijing accepting ~4.5% growth without an old-economy property bailout → capped upside for bulk-commodity steel demand → favours Australian resource exposure tilted toward electrification metals (copper, uranium) over traditional property-linked bulks.'
+          }
+        ],
+        quickHits: [
+          { id: 'qh-cn-jinke', text: 'Restructured developer Jinke Property Group faces delisting, highlighting unresolved property-sector balance sheets.', source: 'Financial Times', access: 'Paywalled', url: 'https://www.ft.com/' }
+        ]
+      },
+      {
+        id: 'global',
+        spyLabel: 'Global',
+        title: 'Global macro',
+        summary: 'A rare synchronised global tightening cycle is peaking next week: following the Fed and Bank of Canada (which hiked 25 bps to 2.75% while dropping its tightening bias), the ECB, Bank of England, and Bank of Japan all meet on 17–18 December with markets expecting hikes across the board.',
+        cards: [],
+        quickHits: [
+          { id: 'qh-gl-snb', text: 'Swiss National Bank held at 0% while Germany\'s final November inflation moderated.', source: 'TMGM', access: 'Free', url: 'https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-09' },
+          { id: 'qh-gl-ecb', text: 'All 73 economists in a Reuters poll expect a 25 bps ECB hike to 2.75% on 17 December.', source: 'Reuters', access: 'Free', url: 'https://www.reuters.com/' }
+        ]
+      },
+      {
+        id: 'tech-ai',
+        spyLabel: 'Tech & AI',
+        title: 'Tech and AI',
+        summary: 'AI infrastructure sentiment fractured this week after a financing pause on a major West Virginia data-centre project sparked a sharp sell-off in neoclouds and power/construction suppliers, even as physical data-centre M&A accelerated in Australia.',
+        cards: [
+          {
+            id: 'tech-dc',
+            headline: 'AI data-centre financing pause rattles neoclouds and industrial suppliers',
+            body: 'Work on a major West Virginia AI data centre was temporarily paused while financing was arranged, triggering a Thursday sell-off across CoreWeave (−6.4% Thu; −14.9% wk), Nebius (−17.1% wk), and Caterpillar (−7.8% Thu). By contrast, Goodman Group and Digital Realty lifted their combined economic stake in Australia\'s NextDC to ~19.9% at A$12.25/share, sending NextDC up 16.7% on Thursday.',
+            theme: 'AI infrastructure funding bifurcation',
+            source: 'Nasdaq',
+            access: 'Free',
+            url: 'https://www.nasdaq.com/articles/stock-market-news-dec-11-2026',
+            soWhat: 'Higher rates exposing leveraged greenfield neocloud builds → capital retreats to permitted, power-secured Tier-1 sites → incumbent operators with land and grid connections (ASX: NXT, GMG) command a strategic M&A premium over speculative project developers.'
+          }
+        ],
+        quickHits: [
+          { id: 'qh-eib', text: 'EIB Group approved up to €300m for the €5bn Scaleup Europe Fund targeting AI, quantum, semis, robotics, and space.', source: 'The Quantum Insider', access: 'Free', url: 'https://thequantuminsider.com/2026/12/10/eib-group-approves-up-to-e300-million-for-scaleup-europe-fund/' },
+          { id: 'qh-spacex', text: 'SpaceX shares jumped 4% Friday as Tesla merger talks ended; Rocket Lab (−1.5%) and AST SpaceMobile (−4.1%) slipped.', source: 'Nasdaq', access: 'Free', url: 'https://www.nasdaq.com/articles/stock-market-today-dec-11-spacex-stock-jumps-4-tesla-merger-talks-end-and-launch-ambitions' },
+          { id: 'qh-canton', text: 'Canton Network MainNet set to activate post-quantum ML-DSA 65 cryptography on 19 December.', source: 'Briefs.co', access: 'Free', url: 'https://www.briefs.co/news/logistics-heavyweights-expand-cold-storage-for-glp-1-drug-su/' }
+        ]
+      },
+      {
+        id: 'defence',
+        spyLabel: 'Defence',
+        title: 'Defence, industry and geopolitics',
+        summary: 'Autonomous maritime systems are reshaping Australia\'s leverage inside AUKUS Pillar II, while a US House vote to curb the Iran war and political change in Israel drove a sharp unwind in geopolitical oil risk premia.',
+        cards: [
+          {
+            id: 'def-aukus',
+            headline: 'Autonomous marine drones shift Australia\'s role in AUKUS',
+            body: 'Analysis from the Lowy Institute highlights how Australian uncrewed maritime platforms (such as Ocius\'s Bluebottle and AUKUS Pillar II uncrewed undersea vehicle payloads) are turning Australia from a pure buyer of US hardware into a coalition exporter of asymmetric maritime surveillance.',
+            theme: 'Asymmetric autonomous maritime defence',
+            source: 'Lowy Institute',
+            access: 'Free',
+            url: 'https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus',
+            soWhat: 'Rising cost and crew bottlenecks in blue-water navies → allied procurement shifts toward attritable uncrewed surface/undersea fleets → structural demand for maritime autonomy, sonar/payloads, and edge AI chips (no clean liquid ASX pure-play basket yet).'
+          }
+        ],
+        quickHits: [
+          { id: 'qh-def-mideast', text: 'US House vote to curb the Iran war and political upheaval in Israel stripped geopolitical risk premia from oil.', source: 'NYT', access: 'NYT', url: 'https://www.nytimes.com/' }
+        ]
+      },
+      {
+        id: 'energy',
+        spyLabel: 'Energy',
+        title: 'Energy',
+        summary: 'Brent crude suffered its steepest weekly slide in months (−7.5% to US$84.77/bbl), stripping out part of the Strait of Hormuz conflict premium after the US House voted to curb the Iran war and Benjamin Netanyahu was removed as Israeli prime minister—though Middle East tanker attacks keep volatility elevated.',
+        cards: [],
+        quickHits: [
+          { id: 'qh-en-brent', text: 'Lower crude eases headline CPI pressure for central banks, potentially capping the 2027 hiking cycle sooner while pressuring upstream oil majors (BP, Shell, Woodside).', source: 'Bloomberg', access: 'Paywalled', url: 'https://www.bloomberg.com/' }
+        ]
+      },
+      {
+        id: 'commodities',
+        spyLabel: 'Commodities',
+        title: 'Commodities',
+        summary: 'Australian resource heavyweights slid late in the week (BHP −3.9%, Rio Tinto −2.8%, Newmont −5.0% Friday) as copper and gold weakened under the hawkish Fed and surging USD. Gold recovered 1.2% Friday to US$3,727/oz as oil fell.',
+        cards: [],
+        quickHits: [
+          { id: 'qh-cmd-gold', text: 'Gold bounced +1.2% Friday to US$3,727.10/oz as falling oil cooled real-yield fears.', source: 'Reuters', access: 'Free', url: 'https://www.reuters.com/' }
+        ]
+      },
+      {
+        id: 'health',
+        spyLabel: 'Health',
+        title: 'Health',
+        summary: 'Global GLP-1 competition is shifting from supply scarcity toward oral formulations and generic/biosimilar pricing pressure, with generic semaglutide approvals advancing (Canada approved in May 2026; FDA revised draft guidance in July 2026) and Brazil\'s Anvisa reaching 22 registered GLP-1 pens this year.',
+        cards: [],
+        quickHits: [
+          { id: 'qh-hlth-abx', text: 'Canada launched an Antimicrobial Innovation Pilot offering up to $8m per company in milestone payments for superbug hospital antibiotics.', source: 'BioNixus', access: 'Free', url: 'https://www.bionixus.com/blog' }
+        ]
+      },
+      {
+        id: 'water',
+        spyLabel: 'Water',
+        title: 'Water',
+        summary: 'Quiet week in verified primary water-market news; a newly published FAO food-safety foresight report highlighted water reuse, PFAS, and AI-driven industrial footprints as compounding structural pressures.',
+        cards: [],
+        quickHits: [
+          { id: 'qh-wat-fao', text: 'FAO identifies climate change, AI, plastics, and PFAS as compounding trends shaping future water and food-safety risks.', source: 'Food Safety Magazine', access: 'Free', url: 'https://www.food-safety.com/articles/12090-climate-change-ai-plastics-and-pfas-fao-identifies-trends-shaping-future-food-safety-risks' }
+        ]
+      }
+    ];
+
+    let SIGNAL_CARDS = [
+      {
+        id: 'sig-dc-bifurcation',
+        theme: 'AI Data Centres',
+        title: 'Bifurcation in AI Data Centres (Permitted Power vs. Leveraged Greenfield)',
+        strength: 'Building',
+        horizon: '1–3 years',
+        signal: 'Work on a major West Virginia AI data centre paused over financing (CoreWeave −14.9%, Nebius −17.1% wk), while Goodman Group and Digital Realty raided NextDC up to ~19.9% at A$12.25/share.',
+        twoHop: 'Fed hikes to 4.00%–4.25% + 2027 tightening guidance → higher debt costs stall speculative, unfinanced greenfield AI builds → strategic capital consolidates existing operators holding grid interconnects, land, and cash flow rather than taking construction risk.',
+        pricedIn: 'The first-order GPU and leveraged neocloud trades are crowded and rate-sensitive; less priced in is the M&A scarcity value of permitted, power-connected regional operators and grid-remediation equipment.',
+        basket: [
+          { label: 'ASX: NXT · Winner', type: 'winner' },
+          { label: 'ASX: GMG · Winner', type: 'winner' },
+          { label: 'NYSE: DLR · Winner', type: 'winner' },
+          { label: 'NASDAQ: CRWV · At-Risk', type: 'loser' },
+          { label: 'NASDAQ: NBIS · At-Risk', type: 'loser' }
+        ],
+        confirm: 'Further strategic takeovers of regional DC operators or additional greenfield financing delays.',
+        kill: 'Rapid Fed pivot back to cuts reopening cheap project debt.',
+        url: 'https://www.nasdaq.com/articles/stock-market-news-dec-11-2026'
+      }
+    ];
+
+    let EDGE_SIGNALS = [
+      { id: 'edge-eib', cat: 'Funding or capital', color: 'blue', text: 'EIB Group approved €300m for the €5bn Scaleup Europe Fund (AI, quantum, semis, robotics, space) — European sovereign capital stepping in to close late-stage deep-tech gaps.' },
+      { id: 'edge-pq', cat: 'Research or technology', color: 'purple', text: 'Canton Network MainNet activates post-quantum ML-DSA 65 cryptography on 19 Dec — early marker of NIST CNSA 2.0 quantum-resistant adoption.' },
+      { id: 'edge-glp1', cat: 'Price threshold', color: 'green', text: 'Generic semaglutide regulatory pathways (Canada approved; FDA draft guidance) point toward step-down pricing — watch cold-chain logistics vs branded margin compression.' },
+      { id: 'edge-cewc', cat: 'Policy or regulation', color: 'orange', text: 'China\'s CEWC explicitly flagged AI\'s impact on employment for the first time while pivoting to domestic demand — early marker of automation guardrails in Asia.' },
+      { id: 'edge-nxt', cat: 'Unexplained breadth / divergence', color: 'red', text: 'NextDC (+16.7% Thu) and Australian small caps (−1.8% wk) outperformed the ASX 200 (−3.13% wk), showing selective M&A dispersion beneath index-level macro selling.' },
+    ];
+
+    let WATCHLIST_THEMES = [
+      {
+        theme: 'AI Data Centre Financing & Power Bottlenecks',
+        stage: 'Building',
+        added: '2026-12-13',
+        updated: '2026-12-13',
+        thesis: 'Higher rates stall speculative greenfield neocloud builds → strategic capital consolidates permitted, power-connected Tier-1 operators (e.g. Goodman/Digital Realty raid on NextDC).',
+        tickers: ['ASX: NXT', 'ASX: GMG', 'NYSE: DLR', 'NASDAQ: CRWV', 'NASDAQ: NBIS'],
+        confirm: 'Project restarts with committed debt/equity or further strategic takeovers of regional DC operators.',
+        kill: 'Broad hyperscaler capex guidance cuts or rapid Fed pivot reopening cheap greenfield debt.',
+        pushback: 'West Virginia AI data centre financing pause triggered sharp sell-off in neoclouds (CRWV −14.9%, NBIS −17.1%) and equipment suppliers (CAT −7.8% Thu).'
+      },
+      {
+        theme: 'Australian Autonomous Maritime & Defence Tech (AUKUS Pillar II)',
+        stage: 'Emerging',
+        added: '2026-12-13',
+        updated: '2026-12-13',
+        thesis: 'Rising cost & crew bottlenecks in blue-water navies → allied procurement shifts to attritable uncrewed surface/undersea fleets, turning Australia into a coalition exporter.',
+        tickers: ['No clean liquid ASX pure play yet — monitor ASX defence & US/EU primes'],
+        confirm: 'AUKUS Pillar II funded production contracts for uncrewed undersea/surface vehicles.',
+        kill: 'US Congress AUKUS funding delays or domestic defence budget cuts.',
+        pushback: 'Fiscal tightening in Australia\'s MYEFO (A$13.2bn spending cuts) may squeeze non-core procurement timelines.'
+      }
+    ];
+
+    let DORMANT_THEMES = [];
+
+    const ARCHIVE_EDITIONS = [
+      {
+        id: '2026-12-13',
+        date: 'Sunday, 13 December 2026',
+        badge: 'Current Edition · Sunday Review',
+        active: true,
+        summary: 'Fed hikes 25 bps & signals two 2027 hikes; West Virginia AI DC financing pause splits neoclouds vs NextDC M&A raid; Brent crude slides 7.5% to US$84.77; MYEFO cuts AU GDP to 1.5%.'
+      },
+      {
+        id: '2026-12-12',
+        date: 'Saturday, 12 December 2026',
+        badge: 'US Close Edition',
+        active: false,
+        summary: 'Semiconductors rebound +4.2% on Friday after Thursday\'s AI-funding rout; Brent crude drops 6% on US House Iran war vote; ASX 200 suffers 2nd-worst session of 2026 (−2.44%) on MYEFO and cyberattacks.'
+      },
+      {
+        id: '2026-12-11',
+        date: 'Friday, 11 December 2026',
+        badge: 'Weekday Edition',
+        active: false,
+        summary: 'US November CPI prints in line (+3.7% y/y headline, +2.9% core); Goodman Group & Digital Realty raid NextDC up to ~19.9% at A$12.25; China CEWC pivots from stimulus to stabilisation.'
+      },
+      {
+        id: '2026-12-10',
+        date: 'Thursday, 10 December 2026',
+        badge: 'Weekday Edition',
+        active: false,
+        summary: 'FOMC hikes 25 bps to 4.00%–4.25% and shocks markets with two 2027 hike dots; VIX spikes 26.5% to 26.23 as 95% of S&P 500 stocks decline.'
+      }
+    ];
+
+    // ------------------------------------------------------------------
+    // 2. STATE & LOCALSTORAGE
+    // ------------------------------------------------------------------
+    const STORAGE_KEY = 'daily_brief_ideas_v2';
+    const DEFAULT_IDEAS = [
+      {
+        id: 'seed-nextdc',
+        date: '2026-12-13',
+        headline: 'Goodman & Digital Realty lift NextDC stake to ~19.9%',
+        theme: 'AI Data Centres',
+        summary: 'Goodman Group and Digital Realty lifted their combined economic interest in NextDC to nearly 19.9% at A$12.25/share, sparking a 16.7% rally even as US neocloud financing jitters hit peers.',
+        source: 'Trading Economics',
+        url: 'https://tradingeconomics.com/australia/stock-market',
+        note: 'Compare ASX physical DC scarcity vs US neocloud funding risk',
+        status: 'New'
+      }
+    ];
+
+    let state = {
+      activeTab: 'today',
+      marketFilter: 'Australia',
+      expandedMarket: null,
+      calendarView: 'upcoming',
+      ideasFilter: 'All',
+      freshnessMode: 'close',
+      textScaleIdx: 1,
+      ideas: loadIdeas(),
+      pendingIdea: null,
+      sheetStatus: 'New',
+      lastAddedIdeaId: null
+    };
+
+    function loadIdeas() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return [...DEFAULT_IDEAS];
+        return JSON.parse(raw);
+      } catch (e) {
+        return [...DEFAULT_IDEAS];
+      }
+    }
+
+    function saveIdeas() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.ideas));
+      } catch (e) { /* ignore */ }
+      updateIdeasBadge();
+      renderIdeas();
+      syncLogButtons();
+    }
+
+    // ------------------------------------------------------------------
+    // 3. LIVE GITHUB PAGES JSON LOADER (with silent fallback)
+    // ------------------------------------------------------------------
+    async function loadLiveEdition() {
+      const bust = `?t=${Date.now()}`;
+      try {
+        const res = await fetch(`./data/today.json${bust}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (data.date) EDITION_META.date = data.date;
+          if (data.displayDate) EDITION_META.displayDate = data.displayDate;
+          if (data.badge) EDITION_META.badge = data.badge;
+          if (data.freshnessMode) state.freshnessMode = data.freshnessMode;
+          if (Array.isArray(data.topLine) && data.topLine.length) TOP_LINE = data.topLine;
+          if (Array.isArray(data.markets) && data.markets.length) MARKETS = data.markets;
+          if (Array.isArray(data.calendar) && data.calendar.length) CALENDAR_EVENTS = data.calendar;
+          if (Array.isArray(data.sections) && data.sections.length) SECTIONS = data.sections;
+          if (Array.isArray(data.signalCards)) SIGNAL_CARDS = data.signalCards;
+          if (Array.isArray(data.edgeSignals) && data.edgeSignals.length) EDGE_SIGNALS = data.edgeSignals;
+        }
+      } catch (e) {
+        // Running locally/in Canvas Preview without data/today.json — use built-in edition
+      }
+
+      try {
+        const wRes = await fetch(`./data/watchlist.json${bust}`);
+        if (wRes.ok) {
+          const wData = await wRes.json();
+          if (Array.isArray(wData.active)) WATCHLIST_THEMES = wData.active;
+          if (Array.isArray(wData.dormant)) DORMANT_THEMES = wData.dormant;
+        }
+      } catch (e) {
+        // Fallback to built-in watchlist
+      }
+    }
+
+    // ------------------------------------------------------------------
+    // 4. CHART & ACCESS HELPERS
+    // ------------------------------------------------------------------
+    function buildSparklineSVG(data, dir) {
+      const ptsArr = Array.isArray(data) && data.length > 1 ? data : [1, 1];
+      const w = 62, h = 22, pad = 2;
+      const min = Math.min(...ptsArr);
+      const max = Math.max(...ptsArr);
+      const range = max - min || 1;
+      const pts = ptsArr.map((v, i) => {
+        const x = pad + (i / (ptsArr.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / range) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(' ');
+      const stroke = dir === 'up' ? '#34C759' : dir === 'down' ? '#FF3B30' : '#8E8E93';
+      return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" class="shrink-0 overflow-visible" aria-hidden="true">
+        <polyline fill="none" stroke="${stroke}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />
+      </svg>`;
+    }
+
+    function buildExpandedChartSVG(data, dir, marketName) {
+      const ptsArr = Array.isArray(data) && data.length > 1 ? data : [1, 1];
+      const w = 320, h = 92, padX = 10, padY = 14;
+      const min = Math.min(...ptsArr);
+      const max = Math.max(...ptsArr);
+      const range = max - min || 1;
+      const coords = ptsArr.map((v, i) => {
+        const x = padX + (i / (ptsArr.length - 1)) * (w - padX * 2);
+        const y = h - padY - ((v - min) / range) * (h - padY * 2);
+        return { x, y, v };
+      });
+      const pts = coords.map(c => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+      const areaPts = `${padX},${h - padY} ${pts} ${w - padX},${h - padY}`;
+      const stroke = dir === 'up' ? '#34C759' : dir === 'down' ? '#FF3B30' : '#8E8E93';
+      const fill = dir === 'up' ? 'rgba(52,199,89,0.14)' : dir === 'down' ? 'rgba(255,59,48,0.14)' : 'rgba(142,142,147,0.12)';
+      const highPt = coords.reduce((a, b) => (b.v > a.v ? b : a), coords[0]);
+      const lowPt = coords.reduce((a, b) => (b.v < a.v ? b : a), coords[0]);
+      const lastPt = coords[coords.length - 1];
+
+      return `
+        <div class="w-full space-y-1.5">
+          <div class="flex items-center justify-between text-[10px] font-semibold text-[#8E8E93] tabular">
+            <span>3M Low: <strong class="text-[#1D1D1F] dark:text-[#F5F5F7]">${min.toLocaleString()}</strong></span>
+            <span>3-Month Trend</span>
+            <span>3M High: <strong class="text-[#1D1D1F] dark:text-[#F5F5F7]">${max.toLocaleString()}</strong></span>
+          </div>
+          <svg viewBox="0 0 ${w} ${h}" class="w-full h-24 overflow-visible" aria-label="${escapeHtml(marketName)} 3-month chart">
+            <polygon points="${areaPts}" fill="${fill}" />
+            <polyline fill="none" stroke="${stroke}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />
+            <circle cx="${highPt.x.toFixed(1)}" cy="${highPt.y.toFixed(1)}" r="3" fill="#34C759" />
+            <circle cx="${lowPt.x.toFixed(1)}" cy="${lowPt.y.toFixed(1)}" r="3" fill="#FF3B30" />
+            <circle cx="${lastPt.x.toFixed(1)}" cy="${lastPt.y.toFixed(1)}" r="4" fill="${stroke}" stroke="white" stroke-width="1.5" />
+          </svg>
+        </div>
+      `;
+    }
+
+    function renderAccessPills(source, access, url, headline) {
+      const acc = access || 'Free';
+      const badgeStyles = {
+        'Free': 'bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158]',
+        'Apple News+': 'bg-[#FF2D55]/12 text-[#D70015] dark:text-[#FF375F]',
+        'NYT': 'bg-black/[0.07] dark:bg-white/[0.14] text-[#1D1D1F] dark:text-[#F5F5F7]',
+        'Paywalled': 'bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A]'
+      };
+      const cls = badgeStyles[acc] || badgeStyles['Free'];
+      const freeSearchUrl = `https://news.google.com/search?q=${encodeURIComponent(headline || '')}`;
+
+      return `
+        <div class="inline-flex flex-wrap items-center gap-1.5">
+          <a href="${url || '#'}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-black/[0.05] dark:bg-white/[0.1] hover:text-[#007AFF] transition-colors">
+            <span>${source || 'Source'}</span>
+            <span class="px-1.5 py-0.2 rounded-full text-[10px] font-semibold ${cls}">${acc}</span>
+            <span class="opacity-60">↗</span>
+          </a>
+          ${acc === 'Paywalled' ? `
+            <a href="${freeSearchUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#007AFF]/12 text-[#007AFF] hover:bg-[#007AFF]/20 transition-colors">
+              Free coverage ↗
+            </a>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    // ------------------------------------------------------------------
+    // 5. CORE SECTION RENDERERS
+    // ------------------------------------------------------------------
+    function renderHeaderAndTopLine() {
+      document.title = `Daily Brief — ${EDITION_META.displayDate}`;
+      document.getElementById('hero-badge').textContent = EDITION_META.badge || 'Daily Edition';
+      document.getElementById('hero-date').textContent = EDITION_META.displayDate;
+
+      const dotColors = ['bg-[#007AFF]', 'bg-[#AF52DE]', 'bg-[#34C759]'];
+      document.getElementById('top-line-list').innerHTML = TOP_LINE.map((item, idx) => `
+        <li class="flex gap-3">
+          <span class="w-1.5 h-1.5 rounded-full ${dotColors[idx % dotColors.length]} mt-2 shrink-0"></span>
+          <span><strong class="font-semibold">${item.bold || ''}</strong> ${item.text || ''}</span>
+        </li>
+      `).join('');
+    }
+
+    function renderFreshnessPill() {
+      const pill = document.getElementById('freshness-pill');
+      if (state.freshnessMode === 'close') {
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158] hover:bg-[#34C759]/20 transition-colors cursor-pointer tabular';
+        pill.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[#34C759]"></span> Updated 8:25am · US Close`;
+      } else {
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A] hover:bg-[#FF9500]/25 transition-colors cursor-pointer tabular';
+        pill.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[#FF9500] animate-pulse"></span> 6:30am · US Intraday`;
+      }
+    }
+
+    function toggleFreshness() {
+      state.freshnessMode = state.freshnessMode === 'close' ? 'intraday' : 'close';
+      renderFreshnessPill();
+      renderMarkets();
+      showToast(state.freshnessMode === 'close' ? 'Showing 8:25am Final US Close' : 'Previewing 6:30am US Intraday');
+    }
+
+    function renderMarkets() {
+      document.getElementById('market-filter-pills').innerHTML = MARKET_GROUPS.map(g => {
+        const count = MARKETS.filter(m => m.group === g.key).length;
+        const active = state.marketFilter === g.key;
+        return `<button onclick="setMarketFilter('${g.key}')" class="px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all tabular ${
+          active
+            ? 'bg-[#1D1D1F] text-white dark:bg-white dark:text-black shadow-sm'
+            : 'bg-black/[0.05] dark:bg-white/[0.1] text-[#6E6E73] dark:text-[#98989D] hover:bg-black/[0.09] dark:hover:bg-white/[0.16]'
+        }">${g.key} <span class="opacity-60 font-normal">(${count})</span></button>`;
+      }).join('');
+
+      const items = MARKETS.filter(m => m.group === state.marketFilter);
+      const isUS = state.marketFilter === 'US';
+
+      document.getElementById('markets-grouped-container').innerHTML = `
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between px-1">
+            <h3 class="text-[11px] font-semibold uppercase tracking-wider text-[#6E6E73] dark:text-[#98989D]">${state.marketFilter}</h3>
+            ${isUS ? `
+              <span class="text-[10px] font-semibold tabular ${state.freshnessMode === 'close' ? 'text-[#248A3D] dark:text-[#30D158]' : 'text-[#C93400] dark:text-[#FF9F0A]'}">
+                ${state.freshnessMode === 'close' ? 'Final Close' : 'Intraday (6:30am AEDT)'}
+              </span>
+            ` : `<span class="text-[10px] text-[#8E8E93]">Tap row for 3M chart</span>`}
+          </div>
+          <div class="apple-card rounded-2xl divide-y divide-black/[0.06] dark:divide-white/[0.08] overflow-hidden">
+            ${items.map(m => {
+              const displayLevel = (isUS && state.freshnessMode === 'intraday' && m.intradayLevel) ? m.intradayLevel : m.level;
+              const isExpanded = state.expandedMarket === m.name;
+              const glyph = m.dir === 'up' ? '▲' : m.dir === 'down' ? '▼' : '•';
+              const pillClass = m.dir === 'up'
+                ? 'bg-[#34C759]/15 text-[#248A3D] dark:text-[#30D158]'
+                : m.dir === 'down'
+                ? 'bg-[#FF3B30]/15 text-[#D70015] dark:text-[#FF453A]'
+                : 'bg-black/[0.06] dark:bg-white/[0.1] text-[#6E6E73] dark:text-[#98989D]';
+              return `
+                <div class="transition-colors ${isExpanded ? 'bg-black/[0.02] dark:bg-white/[0.03]' : ''}">
+                  <button onclick="toggleMarketExpand('${escapeHtml(m.name)}')" class="w-full text-left px-4 py-3 flex items-center justify-between gap-3 hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
+                    <div class="min-w-0">
+                      <div class="font-semibold text-[15px] tracking-tight truncate">${m.name}</div>
+                      ${!isExpanded ? `<div class="text-[11px] text-[#6E6E73] dark:text-[#98989D] truncate max-w-[180px] sm:max-w-xs">${m.why || ''}</div>` : ''}
+                    </div>
+                    <div class="flex items-center gap-3 shrink-0">
+                      ${!isExpanded ? buildSparklineSVG(m.spark, m.dir) : ''}
+                      <div class="text-right min-w-[82px]">
+                        <div class="font-semibold text-sm tabular">${displayLevel}</div>
+                        <span class="inline-block px-1.5 py-0.5 rounded-md text-[11px] font-semibold tabular ${pillClass}">${glyph} ${m.change}</span>
+                      </div>
+                    </div>
+                  </button>
+                  ${isExpanded ? `
+                    <div class="px-4 pb-4 pt-1 space-y-2.5">
+                      ${buildExpandedChartSVG(m.spark, m.dir, m.name)}
+                      <p class="text-xs text-[#6E6E73] dark:text-[#98989D] leading-relaxed bg-[#F2F2F7] dark:bg-[#2C2C2E] p-3 rounded-xl">
+                        <strong class="text-[#1D1D1F] dark:text-[#F5F5F7]">Why it moved:</strong> ${m.why || ''}
+                      </p>
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleMarketExpand(name) {
+      state.expandedMarket = state.expandedMarket === name ? null : name;
+      renderMarkets();
+    }
+
+    function toggleBreadth() {
+      document.getElementById('breadth-content').classList.toggle('hidden');
+      document.getElementById('breadth-chevron').classList.toggle('rotate-180');
+    }
+
+    function renderCalendar() {
+      const upCount = CALENDAR_EVENTS.filter(e => e.type === 'upcoming').length;
+      const passCount = CALENDAR_EVENTS.filter(e => e.type === 'passed').length;
+      const upBtn = document.getElementById('cal-btn-upcoming');
+      const passBtn = document.getElementById('cal-btn-passed');
+      const activeCls = 'bg-white dark:bg-[#3A3A3C] text-[#1D1D1F] dark:text-white shadow-sm';
+      const inactiveCls = 'text-[#6E6E73] dark:text-[#98989D]';
+
+      upBtn.textContent = `Upcoming (${upCount})`;
+      passBtn.textContent = `Passed (${passCount})`;
+      upBtn.className = `px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all tabular ${state.calendarView === 'upcoming' ? activeCls : inactiveCls}`;
+      passBtn.className = `px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all tabular ${state.calendarView === 'passed' ? activeCls : inactiveCls}`;
+
+      const items = CALENDAR_EVENTS.filter(e => e.type === state.calendarView);
+      document.getElementById('calendar-list').innerHTML = items.map(e => `
+        <div class="py-3.5 first:pt-1 last:pb-1 space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-semibold text-[#007AFF] tabular">${e.date}</span>
+            ${e.surprise ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${e.surprise.toLowerCase().includes('hawkish') || e.surprise.toLowerCase().includes('above') ? 'bg-[#FF3B30]/15 text-[#D70015] dark:text-[#FF453A]' : 'bg-[#34C759]/15 text-[#248A3D] dark:text-[#30D158]'}">${e.surprise}</span>` : ''}
+          </div>
+          <div class="font-semibold text-sm">${e.event}</div>
+          <p class="text-xs text-[#6E6E73] dark:text-[#98989D]">${e.why || ''}</p>
+          <div class="text-xs"><span class="font-medium text-[#6E6E73] dark:text-[#98989D]">Consensus:</span> ${e.consensus || 'Not yet published'}</div>
+          ${e.outcome ? `
+            <div class="mt-1.5 p-2.5 rounded-xl bg-[#F2F2F7] dark:bg-[#2C2C2E] text-xs leading-relaxed">
+              <strong class="font-semibold">Outcome:</strong> ${e.outcome}
+              ${e.url ? `<a href="${e.url}" target="_blank" rel="noopener noreferrer" class="text-[#007AFF] hover:underline ml-1">${e.source || 'Source'} ↗</a>` : ''}
+            </div>
+          ` : ''}
+        </div>
+      `).join('');
+    }
+
+    function renderSections() {
+      document.getElementById('sections-container').innerHTML = SECTIONS.map(s => `
+        <article id="spy-${s.id}" data-spy="${s.spyLabel || s.title}" class="spy-section space-y-3.5">
+          <div class="space-y-1">
+            <h2 class="text-xl font-bold tracking-tight">${s.title}</h2>
+            <p class="text-sm text-[#6E6E73] dark:text-[#98989D] leading-relaxed">${s.summary || ''}</p>
+          </div>
+
+          ${(s.cards && s.cards.length) ? `
+            <div class="space-y-3">
+              ${s.cards.map(c => `
+                <div class="apple-card rounded-2xl p-5 space-y-3">
+                  <div class="flex items-start justify-between gap-3">
+                    <h3 class="text-base font-bold tracking-tight leading-snug">${c.headline}</h3>
+                    <button onclick="openLogSheet('${c.id}')" data-idea-id="${c.id}" class="log-idea-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#007AFF]/12 text-[#007AFF] hover:bg-[#007AFF]/20 transition-colors shrink-0">
+                      + Log idea
+                    </button>
+                  </div>
+                  <p class="text-sm leading-relaxed text-[#6E6E73] dark:text-[#98989D]">${c.body || ''}</p>
+                  <div class="flex flex-wrap items-center gap-2">
+                    ${c.theme ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] bg-[#AF52DE]/12 text-[#AF52DE] font-medium">Theme: ${c.theme}</span>` : ''}
+                    ${renderAccessPills(c.source, c.access, c.url, c.headline)}
+                  </div>
+                  ${c.soWhat ? `
+                    <div class="p-3.5 rounded-xl bg-[#007AFF]/8 border border-[#007AFF]/15 border-l-4 border-l-[#007AFF] text-xs sm:text-[13px] leading-relaxed">
+                      <span class="font-bold text-[#007AFF] uppercase tracking-wider text-[10px] block mb-0.5">So what · Two-Hop Chain</span>
+                      ${c.soWhat}
+                    </div>
+                  ` : ''}
+                </div>
+              `).join('')}
+            </div>
+          ` : ''}
+
+          ${(s.quickHits && s.quickHits.length) ? `
+            <div class="apple-card rounded-2xl overflow-hidden">
+              <button onclick="toggleQuickHits('${s.id}')" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
+                <span class="text-xs font-semibold text-[#6E6E73] dark:text-[#98989D] tabular">Also worth a look (${s.quickHits.length})</span>
+                <svg id="qh-chev-${s.id}" class="w-4 h-4 text-[#8E8E93] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+              <div id="qh-body-${s.id}" class="hidden px-4 pb-3.5 pt-1 hairline-t divide-y divide-black/[0.05] dark:divide-white/[0.07]">
+                ${s.quickHits.map(q => `
+                  <div class="py-2.5 first:pt-1.5 last:pb-0 flex items-start justify-between gap-3">
+                    <div class="space-y-1.5 text-xs sm:text-[13px] leading-snug">
+                      <p>${q.text}</p>
+                      ${renderAccessPills(q.source, q.access, q.url, q.text)}
+                    </div>
+                    <button onclick="openLogSheet('${q.id}')" data-idea-id="${q.id}" class="log-idea-btn px-2.5 py-1 rounded-full text-[11px] font-semibold bg-[#007AFF]/12 text-[#007AFF] hover:bg-[#007AFF]/20 transition-colors shrink-0">
+                      + Log
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+        </article>
+      `).join('');
+    }
+
+    function renderSignalCards() {
+      const container = document.getElementById('signal-cards-container');
+      if (!SIGNAL_CARDS.length) {
+        container.innerHTML = `<div class="apple-card rounded-2xl p-5 text-xs text-[#6E6E73] dark:text-[#98989D]">No new themes cleared the Signal Card bar today — see Edge Signals below for early radar.</div>`;
+        return;
+      }
+      container.innerHTML = SIGNAL_CARDS.map(sig => `
+        <div class="apple-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex items-start justify-between gap-3">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A]">Strength: ${sig.strength || 'Building'}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#AF52DE]/15 text-[#AF52DE] tabular">Horizon: ${sig.horizon || '1–3 years'}</span>
+              </div>
+              <h3 class="text-lg font-bold tracking-tight">${sig.title}</h3>
+            </div>
+            <button onclick="openLogSheet('${sig.id}')" data-idea-id="${sig.id}" class="log-idea-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#007AFF]/12 text-[#007AFF] hover:bg-[#007AFF]/20 transition-colors shrink-0">
+              + Log idea
+            </button>
+          </div>
+
+          <p class="text-sm leading-relaxed text-[#6E6E73] dark:text-[#98989D]">
+            <strong class="text-[#1D1D1F] dark:text-[#F5F5F7]">Signal:</strong> ${sig.signal}
+          </p>
+
+          <div class="p-3.5 rounded-xl bg-[#AF52DE]/8 border border-[#AF52DE]/20 border-l-4 border-l-[#AF52DE] space-y-1">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-[#AF52DE]">Two-Hop Causal Chain</div>
+            <p class="text-sm leading-relaxed">${sig.twoHop}</p>
+          </div>
+
+          ${sig.pricedIn ? `
+            <div class="p-3.5 rounded-xl bg-[#F2F2F7] dark:bg-[#2C2C2E] border border-black/[0.06] dark:border-white/[0.08] space-y-1">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-[#6E6E73] dark:text-[#98989D]">What's Priced In?</div>
+              <p class="text-sm leading-relaxed">${sig.pricedIn}</p>
+            </div>
+          ` : ''}
+
+          ${(sig.basket && sig.basket.length) ? `
+            <div class="space-y-2">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-[#8E8E93]">Basket Sketch</div>
+              <div class="flex flex-wrap gap-1.5">
+                ${sig.basket.map(b => `
+                  <span class="px-2.5 py-1 rounded-lg text-xs font-mono font-medium ${b.type === 'loser' ? 'bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A]' : 'bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158]'}">${b.label}</span>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3 rounded-xl bg-[#34C759]/8 border border-[#34C759]/20">
+              <strong class="text-[#248A3D] dark:text-[#30D158] block mb-0.5">Confirm</strong>
+              ${sig.confirm || ''}
+            </div>
+            <div class="p-3 rounded-xl bg-[#FF3B30]/8 border border-[#FF3B30]/20">
+              <strong class="text-[#D70015] dark:text-[#FF453A] block mb-0.5">Kill</strong>
+              ${sig.kill || ''}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderEdgeSignals() {
+      const colorMap = {
+        blue: 'bg-[#007AFF]/12 text-[#007AFF]',
+        purple: 'bg-[#AF52DE]/12 text-[#AF52DE]',
+        green: 'bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158]',
+        orange: 'bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A]',
+        red: 'bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A]'
+      };
+      document.getElementById('edge-signals-list').innerHTML = EDGE_SIGNALS.map(e => `
+        <div class="py-3 first:pt-1 last:pb-1 flex items-start justify-between gap-3">
+          <div class="space-y-1">
+            <span class="inline-block px-2 py-0.5 rounded-full text-[10px] font-semibold ${colorMap[e.color] || colorMap.blue}">${e.cat}</span>
+            <p class="text-xs sm:text-[13px] leading-relaxed">${e.text}</p>
+          </div>
+          <button onclick="openLogSheet('${e.id}')" data-idea-id="${e.id}" class="log-idea-btn px-2.5 py-1 rounded-full text-[11px] font-semibold bg-[#007AFF]/12 text-[#007AFF] hover:bg-[#007AFF]/20 transition-colors shrink-0 mt-1">
+            + Log
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function renderIdeas() {
+      const statuses = ['All', 'New', 'Researching', 'In basket', 'Dropped'];
+      document.getElementById('ideas-filter-bar').innerHTML = statuses.map(st => {
+        const active = state.ideasFilter === st;
+        return `<button onclick="setIdeasFilter('${st}')" class="px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all ${
+          active
+            ? 'bg-[#1D1D1F] text-white dark:bg-white dark:text-black'
+            : 'bg-black/[0.05] dark:bg-white/[0.1] text-[#6E6E73] dark:text-[#98989D]'
+        }">${st}</button>`;
+      }).join('');
+
+      const filtered = state.ideasFilter === 'All'
+        ? state.ideas
+        : state.ideas.filter(i => i.status === state.ideasFilter);
+
+      const listEl = document.getElementById('ideas-list');
+      if (!filtered.length) {
+        listEl.innerHTML = `
+          <div class="apple-card rounded-2xl p-8 text-center text-sm text-[#6E6E73] dark:text-[#98989D]">
+            No ideas in "${state.ideasFilter}". Tap <strong>+ Log idea</strong> on any story or signal in Today to save it here.
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(idea => `
+        <div class="apple-card rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div class="space-y-0.5 min-w-0">
+              <div class="flex items-center gap-2 text-[11px] text-[#8E8E93] tabular">
+                <span>${idea.date}</span>
+                <span>·</span>
+                <span class="text-[#AF52DE] font-medium">${idea.theme}</span>
+              </div>
+              <h3 class="font-bold text-sm sm:text-base leading-snug">${idea.headline}</h3>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <select onchange="updateIdeaStatus('${idea.id}', this.value)" aria-label="Idea Status" class="text-xs font-medium rounded-lg px-2.5 py-1.5 bg-[#F2F2F7] dark:bg-[#2C2C2E] border border-black/[0.08] dark:border-white/[0.12] focus:outline-none focus:ring-2 focus:ring-[#007AFF]">
+                ${['New', 'Researching', 'In basket', 'Dropped'].map(s => `<option value="${s}" ${idea.status === s ? 'selected' : ''}>${s}</option>`).join('')}
+              </select>
+              <button onclick="deleteIdea('${idea.id}')" aria-label="Delete Idea" class="p-1.5 rounded-lg text-[#8E8E93] hover:text-[#FF3B30] hover:bg-[#FF3B30]/10 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M3 6h18M8 6V4h8v2m-9 0v14a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-[#6E6E73] dark:text-[#98989D] leading-relaxed">${idea.summary}</p>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2 pt-1">
+            <input type="text" value="${escapeHtml(idea.note || '')}" onchange="updateIdeaNote('${idea.id}', this.value)" placeholder="Add a research note..." class="flex-1 text-xs rounded-xl px-3 py-2 bg-[#F2F2F7] dark:bg-[#2C2C2E] focus:outline-none focus:ring-2 focus:ring-[#007AFF]" />
+            ${idea.url ? `<a href="${idea.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-[#007AFF] hover:underline shrink-0 px-1">${idea.source || 'Source'} ↗</a>` : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderWatchlist() {
+      document.getElementById('watchlist-count-badge').textContent = `${WATCHLIST_THEMES.length} / 20 Active`;
+      document.getElementById('dormant-label').textContent = `Dormant Archive (${DORMANT_THEMES.length} themes)`;
+
+      const stageColors = {
+        Emerging: 'bg-[#007AFF]/15 text-[#007AFF]',
+        Building: 'bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A]',
+        Consensus: 'bg-[#AF52DE]/15 text-[#AF52DE]',
+        Crowded: 'bg-[#FF3B30]/15 text-[#D70015] dark:text-[#FF453A]',
+        Broken: 'bg-black/10 text-[#6E6E73]'
+      };
+
+      document.getElementById('watchlist-active').innerHTML = WATCHLIST_THEMES.map(w => `
+        <div class="apple-card rounded-2xl p-5 space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <h2 class="text-lg font-bold tracking-tight">${w.theme}</h2>
+              <div class="text-[11px] text-[#8E8E93] mt-0.5 tabular">Added ${w.added} · Updated ${w.updated}</div>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-xs font-semibold ${stageColors[w.stage] || ''}">${w.stage}</span>
+          </div>
+
+          <div class="text-sm leading-relaxed">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93] block mb-0.5">Two-Hop Thesis</span>
+            ${w.thesis}
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            ${(w.tickers || []).map(t => `<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-[#F2F2F7] dark:bg-[#2C2C2E]">${t}</span>`).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3 rounded-xl bg-[#34C759]/8 border border-[#34C759]/20"><strong class="text-[#248A3D] dark:text-[#30D158] block mb-0.5">Confirm</strong>${w.confirm}</div>
+            <div class="p-3 rounded-xl bg-[#FF3B30]/8 border border-[#FF3B30]/20"><strong class="text-[#D70015] dark:text-[#FF453A] block mb-0.5">Kill</strong>${w.kill}</div>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[#FF9500]/10 border border-[#FF9500]/25 border-l-4 border-l-[#FF9500] text-xs leading-relaxed">
+            <span class="font-bold text-[#C93400] dark:text-[#FF9F0A] uppercase tracking-wider text-[10px] block mb-0.5">What's Pushing Back (Anti-Confirmation Bias)</span>
+            ${w.pushback}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderArchive() {
+      document.getElementById('archive-list').innerHTML = ARCHIVE_EDITIONS.map(ed => `
+        <div class="apple-card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <span class="text-xs font-semibold ${ed.active ? 'text-[#007AFF]' : 'text-[#8E8E93]'}">${ed.badge}</span>
+            <h3 class="font-bold text-base tabular">${ed.date}</h3>
+            <p class="text-xs sm:text-sm text-[#6E6E73] dark:text-[#98989D] leading-relaxed">${ed.summary}</p>
+          </div>
+          <button onclick="${ed.active ? "switchTab('today')" : `showToast('Loaded preview for ${ed.date}')`}" class="px-4 py-2 rounded-xl text-xs font-semibold shrink-0 transition-colors ${
+            ed.active
+              ? 'bg-[#007AFF] text-white hover:bg-[#0062CC]'
+              : 'bg-black/[0.05] dark:bg-white/[0.1] hover:bg-black/[0.09] dark:hover:bg-white/[0.16]'
+          }">
+            ${ed.active ? 'Open Edition' : 'Preview'}
+          </button>
+        </div>
+      `).join('');
+    }
+
+    // ------------------------------------------------------------------
+    // 6. SCROLL-SPY PILL BAR & GPU PROGRESS BAR
+    // ------------------------------------------------------------------
+    function initScrollSpy() {
+      const sections = Array.from(document.querySelectorAll('.spy-section'));
+      const bar = document.getElementById('scroll-spy-bar');
+      const progressEl = document.getElementById('reading-progress');
+      let activeSpyId = sections[0] ? sections[0].id : null;
+
+      bar.innerHTML = sections.map((sec, idx) => `
+        <a href="#${sec.id}" data-target="${sec.id}" class="spy-pill px-3 py-1 rounded-full text-xs font-medium whitespace-nowrap transition-colors ${
+          idx === 0
+            ? 'bg-[#007AFF] text-white shadow-sm'
+            : 'bg-black/[0.05] dark:bg-white/[0.1] text-[#6E6E73] dark:text-[#98989D] hover:text-[#1D1D1F] dark:hover:text-white'
+        }">${sec.dataset.spy}</a>
+      `).join('');
+
+      const pills = Array.from(bar.querySelectorAll('.spy-pill'));
+
+      const observer = new IntersectionObserver((entries) => {
+        if (state.activeTab !== 'today') return;
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (id === activeSpyId) continue;
+            activeSpyId = id;
+
+            pills.forEach(pill => {
+              const isActive = pill.dataset.target === id;
+              pill.className = `spy-pill px-3 py-1 rounded-full text-xs font-medium whitespace-nowrap transition-colors ${
+                isActive
+                  ? 'bg-[#007AFF] text-white shadow-sm'
+                  : 'bg-black/[0.05] dark:bg-white/[0.1] text-[#6E6E73] dark:text-[#98989D] hover:text-[#1D1D1F] dark:hover:text-white'
+              }`;
+              if (isActive) {
+                const targetLeft = pill.offsetLeft - (bar.clientWidth / 2) + (pill.clientWidth / 2);
+                bar.scrollLeft = Math.max(0, targetLeft);
+              }
+            });
+            break;
+          }
+        }
+      }, { rootMargin: '-115px 0px -65% 0px', threshold: 0 });
+
+      sections.forEach(sec => observer.observe(sec));
+
+      let scrollTicking = false;
+      window.addEventListener('scroll', () => {
+        if (scrollTicking) return;
+        scrollTicking = true;
+        requestAnimationFrame(() => {
+          if (state.activeTab !== 'today') {
+            progressEl.style.transform = 'scaleX(0)';
+          } else {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const ratio = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+            progressEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
+          }
+          scrollTicking = false;
+        });
+      }, { passive: true });
+    }
+
+    // ------------------------------------------------------------------
+    // 7. SLIDE-UP iOS SHEET FOR "+ LOG IDEA"
+    // ------------------------------------------------------------------
+    function getIdeaPayloadById(id) {
+      const sig = SIGNAL_CARDS.find(s => s.id === id);
+      if (sig) {
+        return {
+          id,
+          date: EDITION_META.date,
+          headline: sig.title,
+          theme: sig.theme || 'Signals Engine',
+          summary: sig.signal,
+          source: 'Signals Engine',
+          url: sig.url || ''
+        };
+      }
+      for (const s of SECTIONS) {
+        const card = (s.cards || []).find(c => c.id === id);
+        if (card) {
+          return {
+            id,
+            date: EDITION_META.date,
+            headline: card.headline,
+            theme: card.theme || s.title,
+            summary: card.body,
+            source: card.source,
+            url: card.url
+          };
+        }
+        const qh = (s.quickHits || []).find(q => q.id === id);
+        if (qh) {
+          return {
+            id,
+            date: EDITION_META.date,
+            headline: qh.text,
+            theme: s.title,
+            summary: qh.text,
+            source: qh.source,
+            url: qh.url
+          };
+        }
+      }
+      const edge = EDGE_SIGNALS.find(e => e.id === id);
+      if (edge) {
+        return {
+          id,
+          date: EDITION_META.date,
+          headline: edge.text.split('—')[0].trim(),
+          theme: edge.cat,
+          summary: edge.text,
+          source: 'Edge Signals',
+          url: ''
+        };
+      }
+      return null;
+    }
+
+    function openLogSheet(id) {
+      if (state.ideas.some(i => i.id === id)) {
+        showToast('Already saved in Ideas');
+        return;
+      }
+      const payload = getIdeaPayloadById(id);
+      if (!payload) return;
+
+      state.pendingIdea = payload;
+      state.sheetStatus = 'New';
+
+      document.getElementById('sheet-theme').textContent = payload.theme;
+      document.getElementById('sheet-source').textContent = payload.source;
+      document.getElementById('sheet-headline').textContent = payload.headline;
+      document.getElementById('sheet-note').value = '';
+      selectSheetStatus('New');
+
+      const root = document.getElementById('log-sheet-root');
+      const backdrop = document.getElementById('log-sheet-backdrop');
+      const panel = document.getElementById('log-sheet-panel');
+
+      root.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        backdrop.classList.remove('opacity-0');
+        panel.classList.remove('translate-y-full');
+      });
+    }
+
+    function closeLogSheet() {
+      const root = document.getElementById('log-sheet-root');
+      const backdrop = document.getElementById('log-sheet-backdrop');
+      const panel = document.getElementById('log-sheet-panel');
+
+      backdrop.classList.add('opacity-0');
+      panel.classList.add('translate-y-full');
+      setTimeout(() => {
+        root.classList.add('hidden');
+        state.pendingIdea = null;
+      }, 280);
+    }
+
+    function selectSheetStatus(status) {
+      state.sheetStatus = status;
+      document.querySelectorAll('.sheet-status-btn').forEach(btn => {
+        const active = btn.dataset.status === status;
+        btn.className = `sheet-status-btn py-1.5 rounded-lg text-xs font-semibold transition-all ${
+          active
+            ? 'bg-white dark:bg-[#3A3A3C] text-[#1D1D1F] dark:text-white shadow-sm'
+            : 'text-[#6E6E73] dark:text-[#98989D]'
+        }`;
+      });
+    }
+
+    function confirmLogIdea() {
+      if (!state.pendingIdea) return;
+      const note = document.getElementById('sheet-note').value.trim();
+      const newIdea = { ...state.pendingIdea, note, status: state.sheetStatus };
+      state.ideas.unshift(newIdea);
+      state.lastAddedIdeaId = newIdea.id;
+      saveIdeas();
+      closeLogSheet();
+      showToast('Saved to Ideas', true);
+    }
+
+    function undoLastIdea() {
+      if (!state.lastAddedIdeaId) return;
+      state.ideas = state.ideas.filter(i => i.id !== state.lastAddedIdeaId);
+      state.lastAddedIdeaId = null;
+      saveIdeas();
+      showToast('Undone');
+    }
+
+    // ------------------------------------------------------------------
+    // 8. GENERAL INTERACTIONS
+    // ------------------------------------------------------------------
+    function switchTab(tab) {
+      state.activeTab = tab;
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${tab}`).classList.remove('hidden');
+
+      document.getElementById('scroll-spy-wrapper').classList.toggle('hidden', tab !== 'today');
+
+      document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tab;
+        btn.classList.toggle('text-[#007AFF]', isActive);
+        btn.classList.toggle('bg-[#007AFF]/12', isActive);
+        btn.classList.toggle('text-[#8E8E93]', !isActive);
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setMarketFilter(g) {
+      state.marketFilter = g;
+      state.expandedMarket = null;
+      renderMarkets();
+    }
+
+    function cycleTextScale() {
+      const scales = ['text-scale-sm', 'text-scale-md', 'text-scale-lg'];
+      const labels = ['A-', 'Aa', 'A+'];
+      document.documentElement.classList.remove(...scales);
+      state.textScaleIdx = (state.textScaleIdx + 1) % scales.length;
+      document.documentElement.classList.add(scales[state.textScaleIdx]);
+      document.getElementById('text-scale-btn').textContent = labels[state.textScaleIdx];
+      showToast(`Text size: ${labels[state.textScaleIdx]}`);
+    }
+
+    function openCommandPalette() {
+      const root = document.getElementById('cmd-palette-root');
+      const input = document.getElementById('cmd-input');
+      root.classList.remove('hidden');
+      input.value = '';
+      renderCommandResults('');
+      setTimeout(() => input.focus(), 50);
+    }
+
+    function closeCommandPalette() {
+      document.getElementById('cmd-palette-root').classList.add('hidden');
+    }
+
+    function renderCommandResults(query) {
+      const q = query.trim().toLowerCase();
+      const items = [
+        ...MARKETS.map(m => ({ type: 'Market', title: `${m.name} (${m.level})`, sub: `${m.group} · ${m.change}`, action: () => { switchTab('today'); setMarketFilter(m.group); state.expandedMarket = m.name; renderMarkets(); document.getElementById('spy-markets').scrollIntoView({ behavior: 'smooth' }); } })),
+        ...SECTIONS.map(s => ({ type: 'Section', title: s.title, sub: (s.summary || '').slice(0, 65) + '…', action: () => { switchTab('today'); setTimeout(() => document.getElementById(`spy-${s.id}`).scrollIntoView({ behavior: 'smooth' }), 60); } })),
+        ...WATCHLIST_THEMES.map(w => ({ type: 'Watchlist', title: w.theme, sub: `${w.stage} · ${(w.tickers || []).join(', ')}`, action: () => switchTab('watchlist') }))
+      ];
+
+      const matches = q ? items.filter(i => (i.title + ' ' + i.sub).toLowerCase().includes(q)) : items.slice(0, 8);
+      window._cmdMatches = matches;
+
+      document.getElementById('cmd-results').innerHTML = matches.length ? matches.map((m, idx) => `
+        <button onclick="executeCommand(${idx})" class="w-full text-left px-4 py-3 hover:bg-black/[0.04] dark:hover:bg-white/[0.06] flex items-center justify-between gap-3 transition-colors">
+          <div class="min-w-0">
+            <div class="text-sm font-semibold truncate">${m.title}</div>
+            <div class="text-xs text-[#6E6E73] dark:text-[#98989D] truncate">${m.sub}</div>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-black/[0.06] dark:bg-white/[0.1] text-[#6E6E73] dark:text-[#98989D] shrink-0">${m.type}</span>
+        </button>
+      `).join('') : `<div class="px-4 py-6 text-center text-xs text-[#8E8E93]">No matches for "${escapeHtml(query)}"</div>`;
+    }
+
+    function executeCommand(idx) {
+      const item = window._cmdMatches && window._cmdMatches[idx];
+      closeCommandPalette();
+      if (item && item.action) item.action();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openCommandPalette();
+      } else if (e.key === 'Escape') {
+        closeCommandPalette();
+        closeLogSheet();
+      }
+    });
+
+    function setCalendarView(v) {
+      state.calendarView = v;
+      renderCalendar();
+    }
+
+    function setIdeasFilter(st) {
+      state.ideasFilter = st;
+      renderIdeas();
+    }
+
+    function toggleQuickHits(secId) {
+      const body = document.getElementById(`qh-body-${secId}`);
+      const chev = document.getElementById(`qh-chev-${secId}`);
+      body.classList.toggle('hidden');
+      chev.classList.toggle('rotate-180');
+    }
+
+    function toggleDormant() {
+      document.getElementById('dormant-content').classList.toggle('hidden');
+      document.getElementById('dormant-chevron').classList.toggle('rotate-180');
+    }
+
+    function syncLogButtons() {
+      const savedIds = new Set(state.ideas.map(i => i.id));
+      document.querySelectorAll('.log-idea-btn').forEach(btn => {
+        const id = btn.dataset.ideaId;
+        const isSaved = savedIds.has(id);
+        const isCompact = id.startsWith('edge-') || id.startsWith('qh-');
+        if (isSaved) {
+          btn.textContent = 'Logged ✓';
+          btn.className = `log-idea-btn ${isCompact ? 'px-2.5 py-1 text-[11px]' : 'px-3 py-1.5 text-xs'} rounded-full font-semibold bg-[#34C759]/15 text-[#248A3D] dark:text-[#30D158] shrink-0`;
+        } else {
+          btn.textContent = isCompact ? '+ Log' : '+ Log idea';
+          btn.className = `log-idea-btn ${isCompact ? 'px-2.5 py-1 text-[11px]' : 'px-3 py-1.5 text-xs'} rounded-full font-semibold bg-[#007AFF]/12 text-[#007AFF] hover:bg-[#007AFF]/20 transition-colors shrink-0`;
+        }
+      });
+    }
+
+    function updateIdeaStatus(id, status) {
+      const item = state.ideas.find(i => i.id === id);
+      if (item) {
+        item.status = status;
+        saveIdeas();
+        showToast(`Status → ${status}`);
+      }
+    }
+
+    function updateIdeaNote(id, note) {
+      const item = state.ideas.find(i => i.id === id);
+      if (item) {
+        item.note = note;
+        saveIdeas();
+      }
+    }
+
+    function deleteIdea(id) {
+      state.ideas = state.ideas.filter(i => i.id !== id);
+      saveIdeas();
+      showToast('Removed from Ideas');
+    }
+
+    function updateIdeasBadge() {
+      document.getElementById('ideas-badge').textContent = state.ideas.length;
+    }
+
+    function exportIdeasCSV() {
+      const headers = ['Date', 'Headline', 'Theme', 'Status', 'Note', 'Source', 'URL', 'Summary'];
+      const rows = state.ideas.map(i => [
+        i.date, i.headline, i.theme, i.status, i.note || '', i.source || '', i.url || '', i.summary
+      ].map(v => `"${String(v).replace(/"/g, '""')}"`).join(','));
+
+      const csv = [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `daily-brief-ideas-${EDITION_META.date}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Exported Ideas CSV');
+    }
+
+    function toggleDarkMode() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('daily_brief_theme', isDark ? 'dark' : 'light');
+      document.getElementById('theme-color-meta').setAttribute('content', isDark ? '#000000' : '#F5F5F7');
+    }
+
+    function showToast(msg, withUndo = false) {
+      const container = document.getElementById('toast-container');
+      container.innerHTML = `
+        <div class="toast-enter flex items-center gap-3 px-4 py-2.5 rounded-full text-xs font-semibold bg-[#1D1D1F] text-white dark:bg-[#F5F5F7] dark:text-black shadow-xl">
+          <span>${msg}</span>
+          ${withUndo ? `<button onclick="undoLastIdea()" class="text-[#0A84FF] dark:text-[#007AFF] font-bold hover:underline">Undo</button>` : ''}
+        </div>
+      `;
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { container.innerHTML = ''; }, withUndo ? 4000 : 2200);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    // ------------------------------------------------------------------
+    // 9. INITIALISE
+    // ------------------------------------------------------------------
+    (async function init() {
+      const savedTheme = localStorage.getItem('daily_brief_theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+        document.getElementById('theme-color-meta').setAttribute('content', '#000000');
+      }
+
+      await loadLiveEdition();
+
+      renderHeaderAndTopLine();
+      renderFreshnessPill();
+      renderMarkets();
+      renderCalendar();
+      renderSections();
+      renderSignalCards();
+      renderEdgeSignals();
+      renderWatchlist();
+      renderArchive();
+      renderIdeas();
+      updateIdeasBadge();
+      syncLogButtons();
+      initScrollSpy();
+      switchTab('today');
+    })();
+  </script>
+</body>
+</html>
