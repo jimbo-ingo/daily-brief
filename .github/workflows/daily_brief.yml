@@ -35,6 +35,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/today.json data/editions/ data/watchlist.json
+          for p in data/today.json data/editions data/watchlist.json data/archive.json; do
+            [ -e "$p" ] && git add "$p"
+          done
           git diff --staged --quiet || git commit -m "Daily Brief $(date +'%Y-%m-%d')"
           git push
