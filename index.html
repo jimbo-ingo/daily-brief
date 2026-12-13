@@ -211,6 +211,17 @@
     <!-- TAB 1: TODAY                                                     -->
     <!-- ================================================================ -->
     <section id="tab-today" class="tab-panel space-y-6">
+      <!-- ARCHIVE BANNER (shown only when viewing a past edition) -->
+      <div id="archive-banner" class="hidden apple-card rounded-2xl px-4 py-3 flex items-center justify-between gap-3 border-l-4 border-l-[#007AFF] bg-[#007AFF]/5">
+        <div class="text-xs leading-snug min-w-0">
+          <span class="font-bold text-[#007AFF] uppercase tracking-wider text-[10px] block">Archived Edition</span>
+          <span id="archive-banner-label" class="font-medium text-[#1D1D1F] dark:text-[#F5F5F7] truncate block"></span>
+        </div>
+        <button onclick="returnToLatestEdition()" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-[#007AFF] text-white hover:bg-[#0062CC] transition-colors shrink-0">
+          Back to Latest →
+        </button>
+      </div>
+
       <!-- Hero Date Header ("Today's Pulse") + Freshness & Signals Jump Pills -->
       <div class="space-y-2">
         <div class="flex flex-wrap items-center gap-2">
@@ -263,47 +274,18 @@
 
         <!-- Collapsible Market Breadth & Theme ETFs Disclosure -->
         <div class="apple-card rounded-2xl overflow-hidden">
-          <button onclick="toggleBreadth()" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-[#007AFF]"></span>
-              <span class="text-xs font-semibold">Market Breadth &amp; Theme ETFs</span>
-              <span class="text-[11px] text-[#8E8E93] hidden sm:inline">· ASX 200 movers &amp; thematic baskets</span>
+          <button onclick="toggleBreadth()" class="w-full px-4 py-3 flex items-center justify-between gap-2 text-left hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="w-2 h-2 rounded-full bg-[#007AFF] shrink-0"></span>
+              <span class="text-xs font-semibold shrink-0">Market Breadth &amp; Theme ETFs</span>
+              <span id="breadth-summary-hint" class="text-[11px] text-[#8E8E93] truncate">· ASX 200 movers &amp; thematic baskets</span>
             </div>
-            <svg id="breadth-chevron" class="w-4 h-4 text-[#8E8E93] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <svg id="breadth-chevron" class="w-4 h-4 text-[#8E8E93] transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path d="M6 9l6 6 6-6"></path>
             </svg>
           </button>
           <div id="breadth-content" class="hidden px-4 pb-4 pt-2 hairline-t space-y-3.5 text-xs">
-            <div>
-              <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93] mb-1.5">Notable ASX 200 Movers</div>
-              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 tabular">
-                <div class="p-2.5 rounded-xl bg-[#34C759]/10">
-                  <div class="font-semibold">NextDC (NXT)</div>
-                  <div class="text-[#248A3D] dark:text-[#30D158] font-bold">▲ +16.7% <span class="font-normal opacity-75">Thu</span></div>
-                </div>
-                <div class="p-2.5 rounded-xl bg-[#FF3B30]/10">
-                  <div class="font-semibold">BHP Group</div>
-                  <div class="text-[#D70015] dark:text-[#FF453A] font-bold">▼ −3.9% <span class="font-normal opacity-75">Fri</span></div>
-                </div>
-                <div class="p-2.5 rounded-xl bg-[#FF3B30]/10">
-                  <div class="font-semibold">Rio Tinto</div>
-                  <div class="text-[#D70015] dark:text-[#FF453A] font-bold">▼ −2.8% <span class="font-normal opacity-75">Fri</span></div>
-                </div>
-                <div class="p-2.5 rounded-xl bg-[#FF3B30]/10">
-                  <div class="font-semibold">Newmont (NEM)</div>
-                  <div class="text-[#D70015] dark:text-[#FF453A] font-bold">▼ −5.0% <span class="font-normal opacity-75">Fri</span></div>
-                </div>
-              </div>
-            </div>
-            <div>
-              <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93] mb-1.5">Theme ETF Pulse (Weekly)</div>
-              <div class="flex flex-wrap gap-1.5 tabular">
-                <span class="px-2.5 py-1 rounded-lg bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158] font-medium">Semis (Fri) ▲ +4.2%</span>
-                <span class="px-2.5 py-1 rounded-lg bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A] font-medium">Neoclouds ▼ −15.8%</span>
-                <span class="px-2.5 py-1 rounded-lg bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A] font-medium">Energy / Oil ▼ −4.9%</span>
-                <span class="px-2.5 py-1 rounded-lg bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158] font-medium">AU Small Caps vs ASX200 ▲ +1.3% rel</span>
-              </div>
-            </div>
+            <!-- Rendered by JS -->
           </div>
         </div>
       </div>
@@ -336,12 +318,29 @@
           <h2 class="text-lg font-bold tracking-tight">Week in Review</h2>
           <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#007AFF]/12 text-[#007AFF]">Sunday Edition</span>
         </div>
-        <p class="text-sm leading-relaxed text-[#6E6E73] dark:text-[#98989D]">
+        <p id="sunday-review-summary" class="text-sm leading-relaxed text-[#6E6E73] dark:text-[#98989D]">
           Global markets were whipsawed by a hawkish Fed hiking into a 3.7% inflation print and fresh doubts over leveraged AI data-centre financing, pulling both the S&amp;P 500 and ASX 200 down more than 3%. Late-week relief came from plunging crude oil (−7.5%) and a sharp Friday rebound in semiconductors (+4.2%), leaving next week's ECB, BoE, and BoJ meetings as the final macro hurdle of 2026.
         </p>
-        <div class="p-3.5 rounded-xl bg-[#FF9500]/10 border border-[#FF9500]/25 border-l-4 border-l-[#FF9500] text-xs leading-relaxed">
+        <div id="sunday-review-pushback-wrap" class="p-3.5 rounded-xl bg-[#FF9500]/10 border border-[#FF9500]/25 border-l-4 border-l-[#FF9500] text-xs leading-relaxed">
           <span class="font-bold text-[#C93400] dark:text-[#FF9F0A] uppercase tracking-wider text-[10px] block mb-0.5">What's Pushing Back (Watchlist Check)</span>
-          The West Virginia AI data-centre financing pause is the clearest disconfirming signal yet that higher-for-longer rates can stall greenfield neocloud builds, even while permitted ASX assets (NextDC) attract strategic M&amp;A.
+          <span id="sunday-review-pushback">The West Virginia AI data-centre financing pause is the clearest disconfirming signal yet that higher-for-longer rates can stall greenfield neocloud builds, even while permitted ASX assets (NextDC) attract strategic M&amp;A.</span>
+        </div>
+      </div>
+
+      <!-- DEEP READS & PODCASTS -->
+      <div id="spy-deep-reads" data-spy="Deep Reads" class="spy-section apple-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold tracking-tight flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-[#5856D6]"></span>
+              Deep Reads &amp; Podcasts
+            </h2>
+            <p class="text-xs text-[#6E6E73] dark:text-[#98989D]">Standout research notes, think-tank papers &amp; podcast episodes</p>
+          </div>
+          <span id="deep-reads-count" class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#5856D6]/12 text-[#5856D6] tabular shrink-0"></span>
+        </div>
+        <div id="deep-reads-list" class="divide-y divide-black/[0.06] dark:divide-white/[0.08]">
+          <!-- Rendered by JS -->
         </div>
       </div>
 
@@ -838,36 +837,128 @@
 
     let DORMANT_THEMES = [];
 
-    const ARCHIVE_EDITIONS = [
+    let BREADTH_DATA = {
+      asx_date: '2026-12-11',
+      asx_count: 193,
+      advancers: 23,
+      decliners: 162,
+      asx_top: [
+        { code: 'CTD', name: 'Corporate Travel Management', sector: 'Consumer Discretionary', level: 4.75, chg: 5.56 },
+        { code: 'ZIM', name: 'Zimplats Holdings', sector: 'Materials', level: 13.35, chg: 2.69 },
+        { code: 'APE', name: 'Eagers Automotive', sector: 'Consumer Discretionary', level: 14.76, chg: 2.43 },
+        { code: 'CEN', name: 'Contact Energy', sector: 'Utilities', level: 7.55, chg: 1.48 }
+      ],
+      asx_bottom: [
+        { code: 'GQG', name: 'GQG Partners', sector: 'Financials', level: 0.43, chg: -11.34 },
+        { code: 'CIA', name: 'Champion Iron', sector: 'Materials', level: 1.79, chg: -10.30 },
+        { code: 'EOS', name: 'Electro Optic Systems', sector: 'Industrials', level: 6.61, chg: -9.95 },
+        { code: 'MSB', name: 'Mesoblast', sector: 'Healthcare', level: 1.63, chg: -9.19 }
+      ],
+      highs: [
+        { code: 'RWC', name: 'Reliance Worldwide Corporation', sector: 'Industrials', level: 5.12, chg: 0.0 }
+      ],
+      lows: [
+        { code: 'GQG', name: 'GQG Partners', sector: 'Financials', level: 0.43, chg: -11.34 },
+        { code: 'MSB', name: 'Mesoblast', sector: 'Healthcare', level: 1.63, chg: -9.19 },
+        { code: 'IGO', name: 'IGO', sector: 'Materials', level: 4.5, chg: -5.26 },
+        { code: 'NIC', name: 'Nickel Industries', sector: 'Materials', level: 0.55, chg: -5.17 }
+      ],
+      sectors: [
+        { name: 'Consumer Staples', count: 7, chg: -0.13, m1: -8.23, m3: 2.16 },
+        { name: 'Utilities', count: 7, chg: -0.34, m1: 3.01, m3: 6.43 },
+        { name: 'Consumer Discretionary', count: 15, chg: -0.98, m1: -4.64, m3: 5.84 },
+        { name: 'Information Technology', count: 7, chg: -1.67, m1: 5.29, m3: 19.78 },
+        { name: 'Financials', count: 35, chg: -2.29, m1: -4.41, m3: 0.15 },
+        { name: 'Materials', count: 46, chg: -3.68, m1: -3.24, m3: -7.53 }
+      ],
+      themes: [
+        { name: 'Semiconductors', ticker: 'SMH', level: 427.03, date: '2026-12-11', chg: 3.27, m1: -15.77, m3: -21.14 },
+        { name: 'China internet', ticker: 'KWEB', level: 22.39, date: '2026-12-11', chg: 3.27, m1: -5.41, m3: -9.46 },
+        { name: 'Robotics and AI', ticker: 'BOTZ', level: 29.62, date: '2026-12-11', chg: 1.54, m1: -8.10, m3: -14.79 },
+        { name: 'US aerospace & defence', ticker: 'ITA', level: 73.34, date: '2026-12-11', chg: 1.27, m1: 0.14, m3: 1.50 },
+        { name: 'Uranium', ticker: 'URA', level: 28.67, date: '2026-12-11', chg: 0.70, m1: -14.77, m3: -32.05 },
+        { name: 'Water', ticker: 'PHO', level: 75.70, date: '2026-12-11', chg: 0.53, m1: -1.84, m3: 10.17 },
+        { name: 'Software', ticker: 'IGV', level: 97.09, date: '2026-12-11', chg: -0.65, m1: -5.03, m3: -8.96 }
+      ],
+      source: 'Yahoo Finance via yfinance; ASX 200 members from Wikipedia'
+    };
+
+    let DEEP_READS = [
+      {
+        id: 'dr-lowy-aukus',
+        title: 'Drones give Australia a stronger hand in AUKUS',
+        source: 'Lowy Institute',
+        type: 'Think Tank',
+        access: 'Free',
+        url: 'https://www.lowyinstitute.org/the-interpreter/drones-give-australia-a-stronger-hand-in-aukus',
+        takeaway: 'Explains how uncrewed surface and undersea platforms shift Australia from a capital-constrained hardware buyer to a coalition maritime autonomy supplier.'
+      },
+      {
+        id: 'dr-trivium-cewc',
+        title: 'Politburo & CEWC signal shift from bazooka stimulus to stabilisation',
+        source: 'Trivium China',
+        type: 'Newsletter',
+        access: 'Free',
+        url: 'https://triviumchina.com/2026/12/07/politburo-indicates-shift-from-stimulus-to-stabilization/',
+        takeaway: 'Dissects the removal of "countercyclical adjustment" wording and Beijing\'s new focus on AI-related employment risk ahead of the 21st Party Congress.'
+      },
+      {
+        id: 'dr-jpm-eye',
+        title: 'Eye on the Market: Powering AI data centres under tighter capital',
+        source: 'JPMorgan Eye on the Market',
+        type: 'Research Note',
+        access: 'Free',
+        url: 'https://www.jpmorgan.com/insights/global-research/markets/eye-on-the-market',
+        takeaway: 'Examines grid-interconnect wait times, gas-turbine bottlenecks, and why debt cost discipline separates power-secured Tier-1 operators from leveraged greenfield builds.'
+      },
+      {
+        id: 'dr-oddlots-dc',
+        title: 'Odd Lots: Inside the neocloud credit and grid bottleneck squeeze',
+        source: 'Odd Lots',
+        type: 'Podcast',
+        access: 'Free',
+        url: 'https://www.bloomberg.com/oddlots',
+        takeaway: 'Traces how higher risk-free rates and utility substation delays are repricing project-financed GPU clusters versus established hyperscale REITs.'
+      }
+    ];
+
+    let SUNDAY_REVIEW = {
+      summary: 'Global markets were whipsawed by a hawkish Fed hiking into a 3.7% inflation print and fresh doubts over leveraged AI data-centre financing, pulling both the S&P 500 and ASX 200 down more than 3%. Late-week relief came from plunging crude oil (−7.5%) and a sharp Friday rebound in semiconductors (+4.2%), leaving next week\'s ECB, BoE, and BoJ meetings as the final macro hurdle of 2026.',
+      pushback: 'The West Virginia AI data-centre financing pause is the clearest disconfirming signal yet that higher-for-longer rates can stall greenfield neocloud builds, even while permitted ASX assets (NextDC) attract strategic M&A.'
+    };
+
+    let ARCHIVE_EDITIONS = [
       {
         id: '2026-12-13',
         date: 'Sunday, 13 December 2026',
-        badge: 'Current Edition · Sunday Review',
-        active: true,
+        badge: 'Sunday Review',
+        file: 'data/editions/2026-12-13.json',
         summary: 'Fed hikes 25 bps & signals two 2027 hikes; West Virginia AI DC financing pause splits neoclouds vs NextDC M&A raid; Brent crude slides 7.5% to US$84.77; MYEFO cuts AU GDP to 1.5%.'
       },
       {
         id: '2026-12-12',
         date: 'Saturday, 12 December 2026',
         badge: 'US Close Edition',
-        active: false,
+        file: 'data/editions/2026-12-12.json',
         summary: 'Semiconductors rebound +4.2% on Friday after Thursday\'s AI-funding rout; Brent crude drops 6% on US House Iran war vote; ASX 200 suffers 2nd-worst session of 2026 (−2.44%) on MYEFO and cyberattacks.'
       },
       {
         id: '2026-12-11',
         date: 'Friday, 11 December 2026',
-        badge: 'Weekday Edition',
-        active: false,
+        badge: 'Daily Edition',
+        file: 'data/editions/2026-12-11.json',
         summary: 'US November CPI prints in line (+3.7% y/y headline, +2.9% core); Goodman Group & Digital Realty raid NextDC up to ~19.9% at A$12.25; China CEWC pivots from stimulus to stabilisation.'
       },
       {
         id: '2026-12-10',
         date: 'Thursday, 10 December 2026',
-        badge: 'Weekday Edition',
-        active: false,
+        badge: 'Daily Edition',
+        file: 'data/editions/2026-12-10.json',
         summary: 'FOMC hikes 25 bps to 4.00%–4.25% and shocks markets with two 2027 hike dots; VIX spikes 26.5% to 26.23 as 95% of S&P 500 stocks decline.'
       }
     ];
+
+    let LATEST_EDITION_CACHE = null;
 
     // ------------------------------------------------------------------
     // 2. STATE & LOCALSTORAGE
@@ -895,6 +986,9 @@
       ideasFilter: 'All',
       freshnessMode: 'close',
       textScaleIdx: 1,
+      latestEditionId: EDITION_META.date,
+      currentEditionId: EDITION_META.date,
+      isViewingArchive: false,
       ideas: loadIdeas(),
       pendingIdea: null,
       sheetStatus: 'New',
@@ -921,27 +1015,77 @@
     }
 
     // ------------------------------------------------------------------
-    // 3. LIVE GITHUB PAGES JSON LOADER (with silent fallback)
+    // 3. LIVE GITHUB PAGES JSON LOADER & ARCHIVE SWITCHER
     // ------------------------------------------------------------------
+    function buildFallbackEditionSnapshot() {
+      return {
+        date: EDITION_META.date,
+        displayDate: EDITION_META.displayDate,
+        badge: EDITION_META.badge,
+        freshnessMode: state.freshnessMode,
+        topLine: TOP_LINE,
+        markets: MARKETS,
+        breadth: BREADTH_DATA,
+        calendar: CALENDAR_EVENTS,
+        sections: SECTIONS,
+        deepReads: DEEP_READS,
+        signalCards: SIGNAL_CARDS,
+        edgeSignals: EDGE_SIGNALS,
+        sundayReview: SUNDAY_REVIEW
+      };
+    }
+
+    function applyEditionData(data, { isLatest = true } = {}) {
+      if (!data || typeof data !== 'object') return;
+      if (data.date) EDITION_META.date = data.date;
+      if (data.displayDate) EDITION_META.displayDate = data.displayDate;
+      if (data.badge) EDITION_META.badge = data.badge;
+      if (data.freshnessMode) state.freshnessMode = data.freshnessMode;
+      if (Array.isArray(data.topLine) && data.topLine.length) TOP_LINE = data.topLine;
+      if (Array.isArray(data.markets) && data.markets.length) MARKETS = data.markets;
+      if (data.breadth && typeof data.breadth === 'object') BREADTH_DATA = data.breadth;
+      if (Array.isArray(data.calendar) && data.calendar.length) CALENDAR_EVENTS = data.calendar;
+      if (Array.isArray(data.sections) && data.sections.length) SECTIONS = data.sections;
+      if (Array.isArray(data.deepReads)) DEEP_READS = data.deepReads;
+      if (Array.isArray(data.signalCards)) SIGNAL_CARDS = data.signalCards;
+      if (Array.isArray(data.edgeSignals) && data.edgeSignals.length) EDGE_SIGNALS = data.edgeSignals;
+      SUNDAY_REVIEW = (data.sundayReview && typeof data.sundayReview === 'object') ? data.sundayReview : null;
+
+      state.currentEditionId = data.date || EDITION_META.date;
+      state.isViewingArchive = !isLatest;
+      state.expandedMarket = null;
+    }
+
     async function loadLiveEdition() {
       const bust = `?t=${Date.now()}`;
       try {
         const res = await fetch(`./data/today.json${bust}`);
         if (res.ok) {
           const data = await res.json();
-          if (data.date) EDITION_META.date = data.date;
-          if (data.displayDate) EDITION_META.displayDate = data.displayDate;
-          if (data.badge) EDITION_META.badge = data.badge;
-          if (data.freshnessMode) state.freshnessMode = data.freshnessMode;
-          if (Array.isArray(data.topLine) && data.topLine.length) TOP_LINE = data.topLine;
-          if (Array.isArray(data.markets) && data.markets.length) MARKETS = data.markets;
-          if (Array.isArray(data.calendar) && data.calendar.length) CALENDAR_EVENTS = data.calendar;
-          if (Array.isArray(data.sections) && data.sections.length) SECTIONS = data.sections;
-          if (Array.isArray(data.signalCards)) SIGNAL_CARDS = data.signalCards;
-          if (Array.isArray(data.edgeSignals) && data.edgeSignals.length) EDGE_SIGNALS = data.edgeSignals;
+          LATEST_EDITION_CACHE = data;
+          state.latestEditionId = data.date || EDITION_META.date;
+          applyEditionData(data, { isLatest: true });
         }
       } catch (e) {
-        // Running locally/in Canvas Preview without data/today.json — use built-in edition
+        // Running locally without data/today.json — use built-in edition
+      }
+
+      if (!LATEST_EDITION_CACHE) {
+        LATEST_EDITION_CACHE = buildFallbackEditionSnapshot();
+        state.latestEditionId = LATEST_EDITION_CACHE.date;
+      }
+
+      try {
+        const aRes = await fetch(`./data/archive.json${bust}`);
+        if (aRes.ok) {
+          const aData = await aRes.json();
+          const list = Array.isArray(aData) ? aData : aData.editions;
+          if (Array.isArray(list) && list.length) {
+            ARCHIVE_EDITIONS = list;
+          }
+        }
+      } catch (e) {
+        // Fallback to built-in archive list
       }
 
       try {
@@ -954,11 +1098,71 @@
       } catch (e) {
         // Fallback to built-in watchlist
       }
+
+      const params = new URLSearchParams(window.location.search);
+      const requestedEdition = params.get('edition');
+      if (requestedEdition && requestedEdition !== state.latestEditionId) {
+        const match = ARCHIVE_EDITIONS.find(e => e.id === requestedEdition);
+        await openArchiveEdition(requestedEdition, match ? match.file : '', { silentUrl: true });
+      }
+    }
+
+    async function openArchiveEdition(editionId, filePath = '', { silentUrl = false } = {}) {
+      if (!editionId) return;
+      if (editionId === state.latestEditionId && LATEST_EDITION_CACHE) {
+        returnToLatestEdition();
+        return;
+      }
+      const cleanPath = (filePath || `data/editions/${editionId}.json`).replace(/^\.?\//, '');
+      try {
+        const res = await fetch(`./${cleanPath}?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        applyEditionData(data, { isLatest: false });
+        if (!silentUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          url.searchParams.set('edition', editionId);
+          window.history.replaceState({}, '', url.toString());
+        }
+        renderAllTodayViews();
+        switchTab('today');
+        showToast(`Loaded edition: ${EDITION_META.displayDate}`);
+      } catch (e) {
+        showToast(`Edition ${editionId} is not available in data/editions/`);
+      }
+    }
+
+    function returnToLatestEdition() {
+      if (!LATEST_EDITION_CACHE) return;
+      applyEditionData(LATEST_EDITION_CACHE, { isLatest: true });
+      if (window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.delete('edition');
+        window.history.replaceState({}, '', url.toString());
+      }
+      renderAllTodayViews();
+      switchTab('today');
+      showToast('Back to latest edition');
     }
 
     // ------------------------------------------------------------------
     // 4. CHART & ACCESS HELPERS
     // ------------------------------------------------------------------
+    function safeUrl(u) {
+      const s = String(u || '').trim();
+      return /^https?:\/\//i.test(s) ? s : '#';
+    }
+
+    function normalizeAccessClient(access) {
+      const raw = String(access || '').trim().toLowerCase();
+      if (raw === 'paywalled') return 'Paywalled';
+      if (raw === 'nyt') return 'NYT';
+      if (raw === 'apple news+') return 'Apple News+';
+      if (raw === 'pressreader') return 'PressReader';
+      if (raw === 'gmail') return 'Gmail';
+      return 'Free';
+    }
+
     function buildSparklineSVG(data, dir) {
       const ptsArr = Array.isArray(data) && data.length > 1 ? data : [1, 1];
       const w = 62, h = 22, pad = 2;
@@ -1014,21 +1218,24 @@
     }
 
     function renderAccessPills(source, access, url, headline) {
-      const acc = access || 'Free';
+      const acc = normalizeAccessClient(access);
       const badgeStyles = {
         'Free': 'bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158]',
         'Apple News+': 'bg-[#FF2D55]/12 text-[#D70015] dark:text-[#FF375F]',
         'NYT': 'bg-black/[0.07] dark:bg-white/[0.14] text-[#1D1D1F] dark:text-[#F5F5F7]',
-        'Paywalled': 'bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A]'
+        'Paywalled': 'bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A]',
+        'PressReader': 'bg-[#007AFF]/12 text-[#007AFF]',
+        'Gmail': 'bg-[#5856D6]/12 text-[#5856D6]'
       };
       const cls = badgeStyles[acc] || badgeStyles['Free'];
       const freeSearchUrl = `https://news.google.com/search?q=${encodeURIComponent(headline || '')}`;
+      const href = safeUrl(url);
 
       return `
         <div class="inline-flex flex-wrap items-center gap-1.5">
-          <a href="${url || '#'}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-black/[0.05] dark:bg-white/[0.1] hover:text-[#007AFF] transition-colors">
-            <span>${source || 'Source'}</span>
-            <span class="px-1.5 py-0.2 rounded-full text-[10px] font-semibold ${cls}">${acc}</span>
+          <a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-black/[0.05] dark:bg-white/[0.1] hover:text-[#007AFF] transition-colors">
+            <span>${escapeHtml(source || 'Source')}</span>
+            <span class="px-1.5 py-0.2 rounded-full text-[10px] font-semibold ${cls}">${escapeHtml(acc)}</span>
             <span class="opacity-60">↗</span>
           </a>
           ${acc === 'Paywalled' ? `
@@ -1150,6 +1357,171 @@
       document.getElementById('breadth-chevron').classList.toggle('rotate-180');
     }
 
+    function fmtPct(val) {
+      if (typeof val !== 'number' || Number.isNaN(val)) return '—';
+      const sign = val > 0 ? '+' : val < 0 ? '−' : '';
+      return `${sign}${Math.abs(val).toFixed(2)}%`;
+    }
+
+    function renderArchiveBanner() {
+      const banner = document.getElementById('archive-banner');
+      const label = document.getElementById('archive-banner-label');
+      if (!banner || !label) return;
+      if (state.isViewingArchive) {
+        banner.classList.remove('hidden');
+        label.textContent = `${EDITION_META.displayDate} (${EDITION_META.badge || 'Archived Edition'})`;
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderBreadth() {
+      const hintEl = document.getElementById('breadth-summary-hint');
+      const contentEl = document.getElementById('breadth-content');
+      const b = BREADTH_DATA;
+      if (!b || (!b.asx_top && !b.themes && !b.sectors && typeof b.advancers !== 'number')) {
+        if (hintEl) hintEl.textContent = '· ASX 200 movers & thematic baskets';
+        if (contentEl) {
+          contentEl.innerHTML = `<p class="text-xs text-[#6E6E73] dark:text-[#98989D]">Live market breadth data unavailable for this edition.</p>`;
+        }
+        return;
+      }
+
+      const adv = Number(b.advancers || 0);
+      const dec = Number(b.decliners || 0);
+      const total = Number(b.asx_count || (adv + dec));
+      const flat = Math.max(0, total - adv - dec);
+      const advPct = total > 0 ? (adv / total) * 100 : 0;
+      const decPct = total > 0 ? (dec / total) * 100 : 0;
+
+      if (hintEl) {
+        if (typeof b.advancers === 'number' && typeof b.decliners === 'number') {
+          hintEl.textContent = `· ${adv}▲ / ${dec}▼${b.asx_date ? ` · ${b.asx_date}` : ''}`;
+        } else {
+          hintEl.textContent = '· ASX 200 movers & thematic baskets';
+        }
+      }
+
+      const topMovers = (b.asx_top || []).slice(0, 4);
+      const bottomMovers = (b.asx_bottom || []).slice(0, 4);
+      const highs = (b.highs || []).slice(0, 6);
+      const lows = (b.lows || []).slice(0, 6);
+      const sectors = b.sectors || [];
+      const themes = b.themes || [];
+
+      contentEl.innerHTML = `
+        ${(typeof b.advancers === 'number' && typeof b.decliners === 'number') ? `
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-[#8E8E93] tabular">
+              <span>ASX 200 Breadth ${b.asx_date ? `(${escapeHtml(b.asx_date)})` : ''}</span>
+              <span>
+                <strong class="text-[#248A3D] dark:text-[#30D158]">${adv} ▲</strong>
+                ${flat ? ` · <span>${flat} —</span>` : ''}
+                · <strong class="text-[#D70015] dark:text-[#FF453A]">${dec} ▼</strong>
+              </span>
+            </div>
+            <div class="h-2 w-full rounded-full overflow-hidden bg-black/[0.06] dark:bg-white/[0.1] flex">
+              <div class="bg-[#34C759] h-full" style="width: ${advPct.toFixed(1)}%"></div>
+              <div class="bg-[#FF3B30] h-full ml-auto" style="width: ${decPct.toFixed(1)}%"></div>
+            </div>
+          </div>
+        ` : ''}
+
+        ${(topMovers.length || bottomMovers.length) ? `
+          <div class="space-y-2">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93]">ASX 200 Top Gainers &amp; Decliners</div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 tabular">
+              ${topMovers.map(m => `
+                <div class="p-2.5 rounded-xl bg-[#34C759]/10">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="font-bold text-xs">${escapeHtml(m.code)}</span>
+                    <span class="text-[#248A3D] dark:text-[#30D158] font-bold text-xs">▲ ${fmtPct(m.chg)}</span>
+                  </div>
+                  <div class="text-[11px] text-[#6E6E73] dark:text-[#98989D] truncate">${escapeHtml(m.name || '')}</div>
+                  ${m.level != null ? `<div class="text-[10px] text-[#8E8E93] mt-0.5">A$${Number(m.level).toFixed(2)}</div>` : ''}
+                </div>
+              `).join('')}
+              ${bottomMovers.map(m => `
+                <div class="p-2.5 rounded-xl bg-[#FF3B30]/10">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="font-bold text-xs">${escapeHtml(m.code)}</span>
+                    <span class="text-[#D70015] dark:text-[#FF453A] font-bold text-xs">▼ ${fmtPct(m.chg)}</span>
+                  </div>
+                  <div class="text-[11px] text-[#6E6E73] dark:text-[#98989D] truncate">${escapeHtml(m.name || '')}</div>
+                  ${m.level != null ? `<div class="text-[10px] text-[#8E8E93] mt-0.5">A$${Number(m.level).toFixed(2)}</div>` : ''}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${(highs.length || lows.length) ? `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${highs.length ? `
+              <div class="space-y-1">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93]">52-Week Highs (${(b.highs || []).length})</div>
+                <div class="flex flex-wrap gap-1 tabular">
+                  ${highs.map(h => `<span class="px-2 py-0.5 rounded-md bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158] font-medium text-[11px]">${escapeHtml(h.code)} ${fmtPct(h.chg)}</span>`).join('')}
+                </div>
+              </div>
+            ` : ''}
+            ${lows.length ? `
+              <div class="space-y-1">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93]">52-Week Lows (${(b.lows || []).length})</div>
+                <div class="flex flex-wrap gap-1 tabular">
+                  ${lows.map(l => `<span class="px-2 py-0.5 rounded-md bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A] font-medium text-[11px]">${escapeHtml(l.code)} ${fmtPct(l.chg)}</span>`).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        ` : ''}
+
+        ${sectors.length ? `
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93]">ASX 200 Sectors (1D / 1M)</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 tabular">
+              ${sectors.map(sec => {
+                const up = (sec.chg || 0) >= 0;
+                return `
+                  <div class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg bg-[#F2F2F7] dark:bg-[#2C2C2E]">
+                    <span class="truncate font-medium">${escapeHtml(sec.name)}</span>
+                    <div class="flex items-center gap-2 shrink-0 text-[11px]">
+                      <span class="font-bold ${up ? 'text-[#248A3D] dark:text-[#30D158]' : 'text-[#D70015] dark:text-[#FF453A]'}">${fmtPct(sec.chg)}</span>
+                      ${typeof sec.m1 === 'number' ? `<span class="text-[#8E8E93]">1M ${fmtPct(sec.m1)}</span>` : ''}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${themes.length ? `
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-[#8E8E93]">Theme ETFs (1D / 1M)</div>
+            <div class="flex flex-wrap gap-1.5 tabular">
+              ${themes.map(t => {
+                const up = (t.chg || 0) >= 0;
+                const cls = up
+                  ? 'bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158]'
+                  : 'bg-[#FF3B30]/12 text-[#D70015] dark:text-[#FF453A]';
+                return `
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg font-medium ${cls}">
+                    <span>${escapeHtml(t.name)}</span>
+                    <span class="font-mono text-[10px] opacity-80">${escapeHtml(t.ticker || '')}</span>
+                    <span class="font-bold">${up ? '▲' : '▼'} ${fmtPct(t.chg)}</span>
+                    ${typeof t.m1 === 'number' ? `<span class="text-[10px] opacity-75">(1M ${fmtPct(t.m1)})</span>` : ''}
+                  </span>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${b.source ? `<div class="text-[10px] text-[#8E8E93] pt-0.5">Source: ${escapeHtml(b.source)}</div>` : ''}
+      `;
+    }
+
     function renderCalendar() {
       const upCount = CALENDAR_EVENTS.filter(e => e.type === 'upcoming').length;
       const passCount = CALENDAR_EVENTS.filter(e => e.type === 'passed').length;
@@ -1176,15 +1548,37 @@
           ${e.outcome ? `
             <div class="mt-1.5 p-2.5 rounded-xl bg-[#F2F2F7] dark:bg-[#2C2C2E] text-xs leading-relaxed">
               <strong class="font-semibold">Outcome:</strong> ${e.outcome}
-              ${e.url ? `<a href="${e.url}" target="_blank" rel="noopener noreferrer" class="text-[#007AFF] hover:underline ml-1">${e.source || 'Source'} ↗</a>` : ''}
+              ${e.url ? `<a href="${escapeHtml(safeUrl(e.url))}" target="_blank" rel="noopener noreferrer" class="text-[#007AFF] hover:underline ml-1">${escapeHtml(e.source || 'Source')} ↗</a>` : ''}
             </div>
           ` : ''}
         </div>
       `).join('');
     }
 
+    function formatQuickHitPubs(quickHits) {
+      const seen = new Set();
+      const pubs = [];
+      for (const q of quickHits || []) {
+        const name = (q && q.source ? String(q.source) : '').replace(/\s*\(via [^)]*\)/gi, '').trim();
+        if (!name) continue;
+        const key = name.toLowerCase();
+        if (!seen.has(key)) {
+          seen.add(key);
+          pubs.push(name);
+        }
+      }
+      if (!pubs.length) return { preview: '', full: '' };
+      const shown = pubs.slice(0, 5).join(', ');
+      return {
+        preview: pubs.length > 5 ? `${shown}…` : shown,
+        full: pubs.join(', ')
+      };
+    }
+
     function renderSections() {
-      document.getElementById('sections-container').innerHTML = SECTIONS.map(s => `
+      document.getElementById('sections-container').innerHTML = SECTIONS.map(s => {
+        const pubs = formatQuickHitPubs(s.quickHits);
+        return `
         <article id="spy-${s.id}" data-spy="${s.spyLabel || s.title}" class="spy-section space-y-3.5">
           <div class="space-y-1">
             <h2 class="text-xl font-bold tracking-tight">${s.title}</h2>
@@ -1219,9 +1613,12 @@
 
           ${(s.quickHits && s.quickHits.length) ? `
             <div class="apple-card rounded-2xl overflow-hidden">
-              <button onclick="toggleQuickHits('${s.id}')" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
-                <span class="text-xs font-semibold text-[#6E6E73] dark:text-[#98989D] tabular">Also worth a look (${s.quickHits.length})</span>
-                <svg id="qh-chev-${s.id}" class="w-4 h-4 text-[#8E8E93] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <button onclick="toggleQuickHits('${s.id}')" class="w-full px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors">
+                <div class="flex items-center gap-1.5 min-w-0">
+                  <span class="text-xs font-semibold text-[#6E6E73] dark:text-[#98989D] tabular shrink-0">Also worth a look (${s.quickHits.length})</span>
+                  ${pubs.preview ? `<span class="text-[11px] text-[#8E8E93] truncate" title="${escapeHtml(pubs.full)}">· ${escapeHtml(pubs.preview)}</span>` : ''}
+                </div>
+                <svg id="qh-chev-${s.id}" class="w-4 h-4 text-[#8E8E93] transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path d="M6 9l6 6 6-6"></path>
                 </svg>
               </button>
@@ -1241,7 +1638,75 @@
             </div>
           ` : ''}
         </article>
-      `).join('');
+      `;
+      }).join('');
+    }
+
+    function renderSundayReview() {
+      const box = document.getElementById('spy-sunday-review');
+      if (!box) return;
+      if (!SUNDAY_REVIEW || !SUNDAY_REVIEW.summary) {
+        box.classList.add('hidden');
+        return;
+      }
+      box.classList.remove('hidden');
+      const sumEl = document.getElementById('sunday-review-summary');
+      const pbWrap = document.getElementById('sunday-review-pushback-wrap');
+      const pbEl = document.getElementById('sunday-review-pushback');
+      if (sumEl) sumEl.textContent = SUNDAY_REVIEW.summary;
+      if (pbWrap && pbEl) {
+        if (SUNDAY_REVIEW.pushback) {
+          pbWrap.classList.remove('hidden');
+          pbEl.textContent = SUNDAY_REVIEW.pushback;
+        } else {
+          pbWrap.classList.add('hidden');
+        }
+      }
+    }
+
+    function renderDeepReads() {
+      const countEl = document.getElementById('deep-reads-count');
+      const listEl = document.getElementById('deep-reads-list');
+      if (!listEl) return;
+
+      if (countEl) {
+        countEl.textContent = `${DEEP_READS.length} ${DEEP_READS.length === 1 ? 'pick' : 'picks'}`;
+      }
+
+      if (!DEEP_READS.length) {
+        listEl.innerHTML = `<p class="py-2 text-xs text-[#6E6E73] dark:text-[#98989D]">No standout research notes or podcasts highlighted in this edition.</p>`;
+        return;
+      }
+
+      const typeStyles = {
+        'Podcast': 'bg-[#AF52DE]/12 text-[#AF52DE]',
+        'Think Tank': 'bg-[#5856D6]/12 text-[#5856D6]',
+        'Research Note': 'bg-[#34C759]/12 text-[#248A3D] dark:text-[#30D158]',
+        'Newsletter': 'bg-[#FF9500]/15 text-[#C93400] dark:text-[#FF9F0A]'
+      };
+
+      listEl.innerHTML = DEEP_READS.map(d => {
+        const typeLabel = d.type || 'Research Note';
+        const cls = typeStyles[typeLabel] || 'bg-black/[0.06] dark:bg-white/[0.12] text-[#6E6E73] dark:text-[#98989D]';
+        const href = safeUrl(d.url);
+        return `
+          <div class="py-3.5 first:pt-1 last:pb-1 flex items-start justify-between gap-3">
+            <div class="space-y-1.5 min-w-0">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${cls}">${escapeHtml(typeLabel)}</span>
+              </div>
+              <a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" class="block font-semibold text-sm leading-snug hover:text-[#007AFF] transition-colors">
+                ${escapeHtml(d.title || 'Untitled')}
+              </a>
+              ${d.takeaway ? `<p class="text-xs text-[#6E6E73] dark:text-[#98989D] leading-relaxed">${escapeHtml(d.takeaway)}</p>` : ''}
+              ${renderAccessPills(d.source, d.access, d.url, d.title)}
+            </div>
+            <button onclick="openLogSheet('${d.id}')" data-idea-id="${d.id}" class="log-idea-btn px-2.5 py-1 rounded-full text-[11px] font-semibold bg-[#007AFF]/12 text-[#007AFF] hover:bg-[#007AFF]/20 transition-colors shrink-0 mt-1">
+              + Log
+            </button>
+          </div>
+        `;
+      }).join('');
     }
 
     function renderSignalCards() {
@@ -1377,7 +1842,7 @@
           <p class="text-xs sm:text-sm text-[#6E6E73] dark:text-[#98989D] leading-relaxed">${idea.summary}</p>
           <div class="flex flex-col sm:flex-row sm:items-center gap-2 pt-1">
             <input type="text" value="${escapeHtml(idea.note || '')}" onchange="updateIdeaNote('${idea.id}', this.value)" placeholder="Add a research note..." class="flex-1 text-xs rounded-xl px-3 py-2 bg-[#F2F2F7] dark:bg-[#2C2C2E] focus:outline-none focus:ring-2 focus:ring-[#007AFF]" />
-            ${idea.url ? `<a href="${idea.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-[#007AFF] hover:underline shrink-0 px-1">${idea.source || 'Source'} ↗</a>` : ''}
+            ${idea.url ? `<a href="${escapeHtml(safeUrl(idea.url))}" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-[#007AFF] hover:underline shrink-0 px-1">${escapeHtml(idea.source || 'Source')} ↗</a>` : ''}
           </div>
         </div>
       `).join('');
@@ -1428,29 +1893,62 @@
     }
 
     function renderArchive() {
-      document.getElementById('archive-list').innerHTML = ARCHIVE_EDITIONS.map(ed => `
-        <div class="apple-card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div class="space-y-1">
-            <span class="text-xs font-semibold ${ed.active ? 'text-[#007AFF]' : 'text-[#8E8E93]'}">${ed.badge}</span>
-            <h3 class="font-bold text-base tabular">${ed.date}</h3>
-            <p class="text-xs sm:text-sm text-[#6E6E73] dark:text-[#98989D] leading-relaxed">${ed.summary}</p>
+      const container = document.getElementById('archive-list');
+      if (!ARCHIVE_EDITIONS.length) {
+        container.innerHTML = `<div class="apple-card rounded-2xl p-6 text-xs text-[#6E6E73] dark:text-[#98989D]">No archived editions indexed yet.</div>`;
+        return;
+      }
+      container.innerHTML = ARCHIVE_EDITIONS.map(ed => {
+        const isCurrent = ed.id === state.currentEditionId;
+        const isLatest = ed.id === state.latestEditionId;
+        const badgeText = isLatest ? `Latest · ${ed.badge || 'Daily Edition'}` : (ed.badge || 'Daily Edition');
+        return `
+          <div class="apple-card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-semibold ${isCurrent ? 'text-[#007AFF]' : 'text-[#8E8E93]'}">${escapeHtml(badgeText)}</span>
+                ${isCurrent ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#007AFF]/12 text-[#007AFF]">Viewing</span>` : ''}
+              </div>
+              <h3 class="font-bold text-base tabular">${escapeHtml(ed.date || ed.id)}</h3>
+              ${ed.summary ? `<p class="text-xs sm:text-sm text-[#6E6E73] dark:text-[#98989D] leading-relaxed">${escapeHtml(ed.summary)}</p>` : ''}
+            </div>
+            <button onclick="${isCurrent ? "switchTab('today')" : `openArchiveEdition('${escapeHtml(ed.id)}', '${escapeHtml(ed.file || '')}')`}" class="px-4 py-2 rounded-xl text-xs font-semibold shrink-0 transition-colors ${
+              isCurrent
+                ? 'bg-[#007AFF] text-white hover:bg-[#0062CC]'
+                : 'bg-black/[0.05] dark:bg-white/[0.1] hover:bg-black/[0.09] dark:hover:bg-white/[0.16]'
+            }">
+              ${isCurrent ? 'Viewing Now' : 'Open Edition'}
+            </button>
           </div>
-          <button onclick="${ed.active ? "switchTab('today')" : `showToast('Loaded preview for ${ed.date}')`}" class="px-4 py-2 rounded-xl text-xs font-semibold shrink-0 transition-colors ${
-            ed.active
-              ? 'bg-[#007AFF] text-white hover:bg-[#0062CC]'
-              : 'bg-black/[0.05] dark:bg-white/[0.1] hover:bg-black/[0.09] dark:hover:bg-white/[0.16]'
-          }">
-            ${ed.active ? 'Open Edition' : 'Preview'}
-          </button>
-        </div>
-      `).join('');
+        `;
+      }).join('');
+    }
+
+    function renderAllTodayViews() {
+      renderArchiveBanner();
+      renderHeaderAndTopLine();
+      renderFreshnessPill();
+      renderMarkets();
+      renderBreadth();
+      renderCalendar();
+      renderSections();
+      renderSundayReview();
+      renderDeepReads();
+      renderSignalCards();
+      renderEdgeSignals();
+      renderArchive();
+      syncLogButtons();
+      initScrollSpy();
     }
 
     // ------------------------------------------------------------------
     // 6. SCROLL-SPY PILL BAR & GPU PROGRESS BAR
     // ------------------------------------------------------------------
     function initScrollSpy() {
-      const sections = Array.from(document.querySelectorAll('.spy-section'));
+      if (window._spyObserver) {
+        window._spyObserver.disconnect();
+      }
+      const sections = Array.from(document.querySelectorAll('.spy-section')).filter(s => !s.classList.contains('hidden'));
       const bar = document.getElementById('scroll-spy-bar');
       const progressEl = document.getElementById('reading-progress');
       let activeSpyId = sections[0] ? sections[0].id : null;
@@ -1491,28 +1989,44 @@
       }, { rootMargin: '-115px 0px -65% 0px', threshold: 0 });
 
       sections.forEach(sec => observer.observe(sec));
+      window._spyObserver = observer;
 
-      let scrollTicking = false;
-      window.addEventListener('scroll', () => {
-        if (scrollTicking) return;
-        scrollTicking = true;
-        requestAnimationFrame(() => {
-          if (state.activeTab !== 'today') {
-            progressEl.style.transform = 'scaleX(0)';
-          } else {
-            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-            const ratio = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
-            progressEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
-          }
-          scrollTicking = false;
-        });
-      }, { passive: true });
+      if (!window._scrollProgressBound) {
+        let scrollTicking = false;
+        window.addEventListener('scroll', () => {
+          if (scrollTicking) return;
+          scrollTicking = true;
+          requestAnimationFrame(() => {
+            if (state.activeTab !== 'today') {
+              progressEl.style.transform = 'scaleX(0)';
+            } else {
+              const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+              const ratio = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+              progressEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
+            }
+            scrollTicking = false;
+          });
+        }, { passive: true });
+        window._scrollProgressBound = true;
+      }
     }
 
     // ------------------------------------------------------------------
     // 7. SLIDE-UP iOS SHEET FOR "+ LOG IDEA"
     // ------------------------------------------------------------------
     function getIdeaPayloadById(id) {
+      const dr = DEEP_READS.find(d => d.id === id);
+      if (dr) {
+        return {
+          id,
+          date: EDITION_META.date,
+          headline: dr.title,
+          theme: dr.type || 'Deep Reads',
+          summary: dr.takeaway || dr.title,
+          source: dr.source || 'Deep Reads',
+          url: dr.url || ''
+        };
+      }
       const sig = SIGNAL_CARDS.find(s => s.id === id);
       if (sig) {
         return {
@@ -1692,6 +2206,7 @@
       const items = [
         ...MARKETS.map(m => ({ type: 'Market', title: `${m.name} (${m.level})`, sub: `${m.group} · ${m.change}`, action: () => { switchTab('today'); setMarketFilter(m.group); state.expandedMarket = m.name; renderMarkets(); document.getElementById('spy-markets').scrollIntoView({ behavior: 'smooth' }); } })),
         ...SECTIONS.map(s => ({ type: 'Section', title: s.title, sub: (s.summary || '').slice(0, 65) + '…', action: () => { switchTab('today'); setTimeout(() => document.getElementById(`spy-${s.id}`).scrollIntoView({ behavior: 'smooth' }), 60); } })),
+        ...DEEP_READS.map(d => ({ type: 'Deep Read', title: d.title, sub: `${d.type || 'Research'} · ${d.source || ''}`, action: () => { switchTab('today'); setTimeout(() => document.getElementById('spy-deep-reads').scrollIntoView({ behavior: 'smooth' }), 60); } })),
         ...WATCHLIST_THEMES.map(w => ({ type: 'Watchlist', title: w.theme, sub: `${w.stage} · ${(w.tickers || []).join(', ')}`, action: () => switchTab('watchlist') }))
       ];
 
@@ -1752,7 +2267,7 @@
       document.querySelectorAll('.log-idea-btn').forEach(btn => {
         const id = btn.dataset.ideaId;
         const isSaved = savedIds.has(id);
-        const isCompact = id.startsWith('edge-') || id.startsWith('qh-');
+        const isCompact = id.startsWith('edge-') || id.startsWith('qh-') || id.startsWith('dr-');
         if (isSaved) {
           btn.textContent = 'Logged ✓';
           btn.className = `log-idea-btn ${isCompact ? 'px-2.5 py-1 text-[11px]' : 'px-3 py-1.5 text-xs'} rounded-full font-semibold bg-[#34C759]/15 text-[#248A3D] dark:text-[#30D158] shrink-0`;
@@ -1843,19 +2358,10 @@
 
       await loadLiveEdition();
 
-      renderHeaderAndTopLine();
-      renderFreshnessPill();
-      renderMarkets();
-      renderCalendar();
-      renderSections();
-      renderSignalCards();
-      renderEdgeSignals();
+      renderAllTodayViews();
       renderWatchlist();
-      renderArchive();
       renderIdeas();
       updateIdeasBadge();
-      syncLogButtons();
-      initScrollSpy();
       switchTab('today');
     })();
   </script>
