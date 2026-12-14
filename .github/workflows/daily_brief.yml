@@ -2,12 +2,26 @@ name: Publish Daily Brief
 
 on:
   schedule:
-    # 6:15am Sydney time (19:15 UTC during AEDT, 20:15 UTC during AEST)
-    - cron: '15 19 * * *'
-    - cron: '15 20 * * *'
-    # 8:25am US Close Patch (Oct–Apr AEDT = 21:25 UTC, Tue–Sat)
-    - cron: '25 21 * * 2-6'
+    # Off-peak minutes (:17/:47) + catch-up slots so dropped/delayed GitHub crons never miss a morning.
+    # should_run() is idempotent and skips immediately once today's edition exists.
+    # AEDT (UTC+11): 6:17am, 6:47am, 7:17am, 7:47am, 8:17am Sydney
+    # AEST (UTC+10): 5:17am/5:47am (skipped), 6:17am, 6:47am, 7:17am Sydney
+    - cron: '17 19 * * *'
+    - cron: '47 19 * * *'
+    - cron: '17 20 * * *'
+    - cron: '47 20 * * *'
+    - cron: '17 21 * * *'
+    # US Close Patch (AEDT Tue–Sat = Mon–Fri 21:27 & 21:57 UTC, primary + catch-up)
+    - cron: '27 21 * * 1-5'
+    - cron: '57 21 * * 1-5'
   workflow_dispatch: # Allows manual runs from the Actions tab anytime
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-daily-brief
+  cancel-in-progress: false
 
 jobs:
   build-brief:
@@ -38,5 +52,5 @@ jobs:
           for p in data/today.json data/editions data/watchlist.json data/archive.json; do
             [ -e "$p" ] && git add "$p"
           done
-          git diff --staged --quiet || git commit -m "Daily Brief $(date +'%Y-%m-%d')"
+          git diff --staged --quiet || git commit -m "Daily Brief $(TZ='Australia/Sydney' date +'%Y-%m-%d')"
           git push

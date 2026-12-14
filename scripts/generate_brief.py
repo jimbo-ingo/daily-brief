@@ -101,14 +101,34 @@ ACCESS_CANONICAL = {
 }
 
 
-def should_run() -> str:
-    """Returns 'full', 'patch', or 'skip' based on Sydney time (handles DST)."""
+def should_run(now: datetime | None = None, editions_dir: str = "data/editions") -> str:
+    """Returns 'full', 'patch', or 'skip' based on Sydney time (DST-aware, idempotent across catch-up crons)."""
     if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         return "full"
-    hour = NOW.hour
-    if hour == 6:
-        return "full"
-    if hour == 8 and NOW.month in (10, 11, 12, 1, 2, 3, 4):
+
+    dt = now or NOW
+    today_str = dt.strftime("%Y-%m-%d")
+    edition_path = Path(editions_dir) / f"{today_str}.json"
+    already_published = edition_path.exists()
+    already_patched = False
+    if already_published:
+        try:
+            existing = json.loads(edition_path.read_text(encoding="utf-8"))
+            already_patched = bool(existing.get("patchedAt")) or existing.get("badge") == "US Close Edition"
+        except Exception:
+            already_patched = False
+
+    hour = dt.hour
+    offset = dt.utcoffset()
+    is_aedt = bool(offset and offset.total_seconds() == 11 * 3600)
+    is_us_close_day = dt.weekday() in (1, 2, 3, 4, 5)  # Tue–Sat Sydney
+
+    if not already_published:
+        if 6 <= hour <= 9:
+            return "full"
+        return "skip"
+
+    if is_aedt and is_us_close_day and hour in (8, 9) and not already_patched:
         return "patch"
     return "skip"
 
@@ -883,6 +903,7 @@ markets (updated array of market objects), calendar (updated array).
     updated["displayDate"] = DISPLAY_DATE
     updated["badge"] = patch.get("badge") or "US Close Edition"
     updated["freshnessMode"] = "close"
+    updated["patchedAt"] = NOW.isoformat(timespec="seconds")
     if patch.get("topLine"):
         updated["topLine"] = patch["topLine"]
     if patch.get("markets"):
