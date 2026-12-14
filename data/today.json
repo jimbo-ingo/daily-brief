@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-13",
-  "displayDate": "Sunday, 13 December 2026",
-  "badge": "Sunday Review",
+  "date": "2026-12-14",
+  "displayDate": "Monday, 14 December 2026",
+  "badge": "Daily Edition",
   "freshnessMode": "close",
   "topLine": [
     {
-      "bold": "Physical bottlenecks and credit discipline puncture the AI neocloud bubble:",
-      "text": "Nvidia's shift from outright hardware sales to rental contracts, coupled with ERCOT disqualifying 18 speculative data-centre queues and severe high-voltage electrician shortages, signals that grid constraints and debt limits are displacing chip availability as the critical governor of compute scaling."
+      "bold": "Domestic plumbing stress meets mortgage fatigue:",
+      "text": "Widespread digital banking and POS outages over the weekend forced emergency cash runs ahead of the Christmas trading crunch, compounding macro gloom as preliminary capital city housing clearance rates stalled below 50% for a second consecutive week under sustained high borrowing costs."
     },
     {
-      "bold": "Global central bank divergence widens as services inflation resists monetary restraint:",
-      "text": "Money markets have flipped to price a 25 basis point Bank of England rate hike to 4.25% despite zero UK growth, while Morgan Stanley models extended Federal Reserve tightening into 2027 following stubborn 3.7% US headline CPI and upgraded NY Fed trend growth projections."
+      "bold": "US exceptionalism re-arms the dollar:",
+      "text": "Hawkish rhetoric from Federal Reserve officials and solid domestic macro resilience have dismantled consensus 'Sell America' trades, sending the greenback higher and widening transatlantic yield spreads while emerging-market sovereigns absorb tightening FX liquidity."
     },
     {
-      "bold": "Fiscal and sovereign balance sheets pivot towards baseload defence and collateral security:",
-      "text": "Canberra committed $7 billion in equity to Snowy Hydro while slashing consumer battery rebates, France took final investment decision on six EPR2 nuclear reactors, and the Texas Comptroller deployed $500 million of state rainy-day reserves directly into physical vaulted gold."
+      "bold": "AI scaling hits terrestrial and geopolitical walls:",
+      "text": "TSMC expanded its foundry market share to a record 74% even as commodity NAND spot prices plunged 20%, while Washington slapped sweeping export controls on quantum cryogenic equipment and physical data centre builds ran headlong into severe high-voltage electrician deficits."
     }
   ],
   "markets": [
     {
       "group": "Australia",
       "name": "ASX 200",
-      "level": 8874.8,
-      "change": -2.44,
+      "level": "8,874.8",
+      "change": "-2.44%",
       "dir": "down",
-      "why": "Heavy capitulation across Materials (-3.68%) and Financials (-2.29%) following Canberra's MYEFO fiscal downgrade and resource price declines.",
+      "why": "Heavy selling across materials (-3.7%) and financials (-2.3%) dragged the index lower as global risk sentiment soured post-FOMC firming.",
       "spark": [
         8741.2,
         8731.9,
@@ -43,32 +43,32 @@
     {
       "group": "Australia",
       "name": "AUD/USD",
-      "level": 0.6526,
-      "change": 0.51,
-      "dir": "up",
-      "why": "Modest consolidation as US dollar softened slightly following congressional stopgap budget passage.",
+      "level": "0.6526",
+      "change": "0.00%",
+      "dir": "flat",
+      "why": "Held steady over the weekend after previous session declines driven by broad US dollar strength and falling base metal prices.",
       "spark": [
-        0.7138,
-        0.7112,
-        0.6946,
-        0.6959,
-        0.6972,
-        0.7019,
-        0.7,
-        0.687,
-        0.6713,
-        0.6636,
+        0.7126,
+        0.7034,
+        0.6929,
+        0.6985,
+        0.6983,
+        0.703,
+        0.6968,
+        0.6843,
+        0.6656,
+        0.6648,
         0.6586,
         0.6526
       ]
     },
     {
       "group": "Australia",
-      "name": "Australian 10-year yield",
-      "level": 4.698,
-      "change": -2.0,
+      "name": "AU 10Y Yield",
+      "level": "4.698%",
+      "change": "-2.0 bps",
       "dir": "down",
-      "why": "Sovereign yields tracked broader global fixed income higher earlier in the week before easing slightly on equity sell-off.",
+      "why": "Commonwealth bond yields consolidated lower alongside softening domestic housing indicators and auction clearance rates dropping below 50%.",
       "spark": [
         5.332,
         5.293,
@@ -87,10 +87,10 @@
     {
       "group": "US",
       "name": "S&P 500",
-      "level": 7066.17,
-      "change": 0.28,
+      "level": "7,066.2",
+      "change": "+0.28%",
       "dir": "up",
-      "why": "Large-cap index stabilised late Friday as Senate passed stopgap funding, averting an immediate government shutdown.",
+      "why": "Modest technical rebound following midweek selling, supported by defensive sectors and mega-cap tech stabilisation.",
       "spark": [
         7591.7,
         7650.5,
@@ -102,17 +102,17 @@
         7376.9,
         7416.6,
         7201.1,
-        7405.98,
-        7066.17
+        7406.0,
+        7066.2
       ]
     },
     {
       "group": "US",
       "name": "Nasdaq Composite",
-      "level": 23587.96,
-      "change": 1.09,
+      "level": "23,588.0",
+      "change": "+1.09%",
       "dir": "up",
-      "why": "Tech rebound led by semiconductors (+3.27% on SMH) offsetting enterprise software and neocloud multiple compression.",
+      "why": "Semiconductor recovery lifted tech benchmarks after TSMC market share metrics reaffirmed robust hyperscaler accelerator orders.",
       "spark": [
         26081.7,
         26522.5,
@@ -125,16 +125,16 @@
         24509.8,
         23733.5,
         24773.0,
-        23587.96
+        23588.0
       ]
     },
     {
       "group": "US",
-      "name": "US 10-year yield",
-      "level": 4.883,
-      "change": -4.6,
+      "name": "US 10Y Yield",
+      "level": "4.883%",
+      "change": "-4.6 bps",
       "dir": "down",
-      "why": "Benchmark yields retreated from weekly highs near 4.93% after headline November CPI met consensus at 3.7%.",
+      "why": "Treasury duration caught a bid after the New York Fed announced plans to resume Treasury bill reserve management purchases.",
       "spark": [
         4.944,
         4.998,
@@ -152,11 +152,11 @@
     },
     {
       "group": "US",
-      "name": "US dollar index",
-      "level": 105.51,
-      "change": -0.15,
+      "name": "US Dollar (DXY)",
+      "level": "105.51",
+      "change": "-0.15%",
       "dir": "down",
-      "why": "Greenback trimmed weekly gains as risk sentiment improved following US fiscal stopgap resolution.",
+      "why": "Consolidated near multi-month highs as markets digested hawkish commentary from Fed Governor Lisa Cook and Kevin Warsh.",
       "spark": [
         99.46,
         100.6,
@@ -175,10 +175,10 @@
     {
       "group": "US",
       "name": "VIX",
-      "level": 23.25,
-      "change": -11.36,
+      "level": "23.25",
+      "change": "-11.36%",
       "dir": "down",
-      "why": "Volatility collapsed sharply from above 26 as weekend fiscal shutdown risks evaporated in Washington.",
+      "why": "Implied volatility retreated from elevated levels as immediate headline risk from the Senate government shutdown averted by a stopgap bill.",
       "spark": [
         15.84,
         14.87,
@@ -197,10 +197,10 @@
     {
       "group": "Asia",
       "name": "Nikkei 225",
-      "level": 57564.61,
-      "change": -3.76,
+      "level": "57,564.6",
+      "change": "-3.76%",
       "dir": "down",
-      "why": "Heavy rout as Bank of Japan Diet testimony reinforced commitment to ongoing policy rate normalisation.",
+      "why": "Tokyo equities slumped on foreign institutional rotation and concerns surrounding Bank of Japan liquidity management pilots.",
       "spark": [
         64214.5,
         64011.3,
@@ -213,18 +213,18 @@
         59662.0,
         57011.6,
         61609.9,
-        57564.61
+        57564.6
       ]
     },
     {
       "group": "Asia",
       "name": "Hang Seng",
-      "level": 22227.41,
-      "change": -0.88,
+      "level": "22,227.4",
+      "change": "-0.88%",
       "dir": "down",
-      "why": "Muted market reaction to CEWC readout as property developer liquidity concerns lingered.",
+      "why": "Platform tech fell after President Xi singled out delivery app fees and price wars for regulatory intervention.",
       "spark": [
-        25274.9,
+        25275.0,
         24604.3,
         24510.1,
         24280.6,
@@ -235,16 +235,16 @@
         23508.2,
         21966.0,
         22536.6,
-        22227.41
+        22227.4
       ]
     },
     {
       "group": "Asia",
       "name": "CSI 300",
-      "level": 3989.75,
-      "change": -0.73,
+      "level": "3,989.8",
+      "change": "-0.73%",
       "dir": "down",
-      "why": "Mainland equities slipped below 4,000 threshold despite state directives for SOEs to acquire excess housing stock.",
+      "why": "Mainland equities slipped below 4,000 as investors waited for bilateral signals from the Trump-Xi Miami G20 meeting.",
       "spark": [
         3890.3,
         4064.7,
@@ -257,60 +257,60 @@
         4016.6,
         3994.5,
         4018.9,
-        3989.75
+        3989.8
       ]
     },
     {
       "group": "Asia",
       "name": "USD/CNY",
-      "level": 6.6762,
-      "change": -0.03,
+      "level": "6.6762",
+      "change": "0.00%",
       "dir": "flat",
-      "why": "People's Bank of China maintained tight fixing guidance following US-China trade truce extension.",
+      "why": "The onshore yuan traded tightly anchored by People's Bank of China daily fixings heading into G20 trade talks.",
       "spark": [
-        6.7112,
+        6.706,
         6.7111,
         6.7045,
         6.692,
-        6.6909,
-        6.668,
-        6.6701,
-        6.6703,
-        6.6665,
+        6.6779,
+        6.666,
+        6.6731,
+        6.6704,
+        6.677,
         6.664,
-        6.6548,
+        6.6701,
         6.6762
       ]
     },
     {
       "group": "Europe",
       "name": "Stoxx 600",
-      "level": 643.67,
-      "change": -0.64,
+      "level": "643.7",
+      "change": "-0.64%",
       "dir": "down",
-      "why": "Automotive and industrial exporters dragged European bourses lower amid geopolitical trade friction.",
+      "why": "European equities weakened under transatlantic rate divergence and persistent cross-border banking fragmentation.",
       "spark": [
         639.1,
-        641.93,
-        638.08,
-        630.25,
-        640.16,
-        635.77,
-        646.75,
-        656.52,
-        650.72,
-        626.03,
-        656.67,
-        643.67
+        641.9,
+        638.1,
+        630.3,
+        640.2,
+        635.8,
+        646.8,
+        656.5,
+        650.7,
+        626.0,
+        656.7,
+        643.7
       ]
     },
     {
       "group": "Europe",
       "name": "FTSE 100",
-      "level": 10790.9,
-      "change": -0.79,
+      "level": "10,790.9",
+      "change": "-0.79%",
       "dir": "down",
-      "why": "UK equities pressured as money markets flipped to price a 25bp Bank of England rate hike this week.",
+      "why": "Weaker energy producers and resource majors offset slight sterling softening in London trade.",
       "spark": [
         10650.4,
         10739.0,
@@ -329,10 +329,10 @@
     {
       "group": "Europe",
       "name": "EUR/USD",
-      "level": 1.0762,
-      "change": -1.19,
+      "level": "1.0762",
+      "change": "-1.19%",
       "dir": "down",
-      "why": "Single currency dropped sharply against the dollar as Italian pushback fractured EU carbon transition consensus.",
+      "why": "The euro dropped sharply as widening rate differentials against the US dollar prompted aggressive cross-currency selling.",
       "spark": [
         1.161,
         1.148,
@@ -351,10 +351,10 @@
     {
       "group": "Commodities",
       "name": "Gold (US$/oz)",
-      "level": 3743.7,
-      "change": -0.06,
+      "level": "3,743.7",
+      "change": "-0.06%",
       "dir": "flat",
-      "why": "Bullion held firm near historic highs, underpinned by the Texas Comptroller's landmark $500m physical reserve allocation.",
+      "why": "Bullion held around US$3,740 as high real yields countered geopolitical safe-haven hedging around Middle East tensions.",
       "spark": [
         4351.9,
         4376.4,
@@ -372,11 +372,11 @@
     },
     {
       "group": "Commodities",
-      "name": "Brent crude (US$/bbl)",
-      "level": 84.77,
-      "change": -6.0,
+      "name": "Brent Crude (US$/bbl)",
+      "level": "83.04",
+      "change": "-7.92%",
       "dir": "down",
-      "why": "Crude plunged after the IEA's monthly report forecast widening 2027 surpluses and progress on a holiday Ukraine ceasefire.",
+      "why": "Crude plunged after Saudi-US diplomatic overtures reduced immediate Iran strike risks while OPEC quota compliance cracked in Iraq.",
       "spark": [
         105.68,
         99.25,
@@ -389,16 +389,16 @@
         91.95,
         95.44,
         91.63,
-        84.77
+        83.04
       ]
     },
     {
       "group": "Commodities",
       "name": "Copper (US$/lb)",
-      "level": 5.389,
-      "change": -1.57,
+      "level": "5.464",
+      "change": "-0.20%",
       "dir": "down",
-      "why": "Red metal softened as warehouse inventories expanded and industrial demand in China remained cautious.",
+      "why": "Drifted lower on dollar strength and inventory builds across Chinese bonded warehouses.",
       "spark": [
         6.33,
         6.7595,
@@ -411,16 +411,16 @@
         5.6595,
         5.517,
         5.578,
-        5.389
+        5.464
       ]
     },
     {
       "group": "Commodities",
-      "name": "Iron ore 62% (US$/t)",
-      "level": 90.39,
-      "change": -0.65,
+      "name": "Iron Ore 62% (US$/t)",
+      "level": "90.39",
+      "change": "-0.65%",
       "dir": "down",
-      "why": "Seaborne fines slid towards $90 as Chinese steel mill margins contracted despite property destocking initiatives.",
+      "why": "Slumped near US$90 support as Chinese steel mill profit margins narrowed and winter construction curtails demand.",
       "spark": [
         98.68,
         97.57,
@@ -439,28 +439,28 @@
     {
       "group": "Crypto",
       "name": "Bitcoin (US$)",
-      "level": 47756.15,
-      "change": 1.76,
+      "level": "48,253",
+      "change": "+1.37%",
       "dir": "up",
-      "why": "Digital asset found support around $47k following the avertance of a US federal shutdown, tracking risk recovery.",
+      "why": "Edged higher over the weekend, stabilising above US$48,000 following recent sharp deleveraging in digital asset markets.",
       "spark": [
-        81676.3,
-        81562.5,
-        82941.0,
-        80006.7,
-        78248.5,
-        75747.6,
-        71343.0,
-        62987.3,
-        59747.8,
-        59535.7,
-        46408.9,
-        47756.15
+        82546.3,
+        82141.5,
+        84012.0,
+        80805.1,
+        76677.3,
+        74584.6,
+        68249.3,
+        61901.8,
+        60378.2,
+        59621.6,
+        47403.4,
+        48252.9
       ]
     }
   ],
   "breadth": {
-    "fetched_at_utc": "2026-12-12T11:12:11+00:00",
+    "fetched_at_utc": "2026-12-13T09:08:41+00:00",
     "source": "Yahoo Finance via yfinance; ASX 200 members from Wikipedia",
     "errors": [],
     "asx_date": "2026-12-11",
@@ -848,180 +848,133 @@
       }
     ]
   },
-  "calendar": [
-    {
-      "type": "macro",
-      "date": "2026-12-10",
-      "event": "US CPI (November)",
-      "why": "Gauges underlying inflation persistence and sets discount rate expectations across global risk assets.",
-      "consensus": "Headline +3.7% YoY, Core +3.9% YoY",
-      "outcome": "Headline +3.7% YoY, Core sticky",
-      "surprise": "In line on headline, but core services stubbornness supported extended Fed hawkish posture.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "type": "macro",
-      "date": "2026-12-11",
-      "event": "Australia Mid-Year Economic and Fiscal Outlook (MYEFO)",
-      "why": "Updates federal fiscal trajectory and borrowing requirements heading into an election year.",
-      "consensus": "Narrowing deficit via commodity receipts",
-      "outcome": "Underlying deficit widened; $6.3b CGT revenue downgrade",
-      "surprise": "Deficit expanded unexpectedly as property downturn hit CGT collections, eliminating fiscal headroom.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaV9EY2k2VHRYSDR5dm5NbXJKRk96S0FSQWtnNDI0cFBkemNqM1Y4bmVSUDZnS2wzZXUzTGF6bS1BUlJTSU9INkVUTjdfbEkzVHZJTHRIT3gzQ05pbC1pS2Q1TTVlSWZST1VPZ1d4a3dwUGpFNVFPQnoxODNqaElkNGpGT3ZlUTMwY1ZaZzJ2M2RRRUNsMzluZzRWMVR0cnhMcm5OTXBuQW5pYzdBcWYyX3NTbVdPU2VMRy1Z?oc=5",
-      "source": "AFR"
-    },
-    {
-      "type": "macro",
-      "date": "2026-12-11",
-      "event": "China Central Economic Work Conference (CEWC) Conclusion",
-      "why": "Sets binding macroeconomic targets, fiscal deficit quotas, and industrial priorities for 2027.",
-      "consensus": "Reaffirmation of 5% GDP target with piecemeal stimulus",
-      "outcome": "Consumption prioritized; SOEs ordered to buy unsold housing; AI job displacement flagged",
-      "surprise": "Explicit policy language addressing AI-driven white-collar unemployment risks.",
-      "url": "https://www.scmp.com/plus/economy/china-economy/article/3377736/central-economic-work-conference-readout",
-      "source": "SCMP"
-    },
-    {
-      "type": "macro",
-      "date": "2026-12-15",
-      "event": "China Industrial Production & Retail Sales (November)",
-      "why": "Validates whether recent SOE property inventory absorption directives have stabilized domestic demand.",
-      "consensus": "Industrial Production +5.1% YoY, Retail Sales +4.4% YoY"
-    },
-    {
-      "type": "macro",
-      "date": "2026-12-16",
-      "event": "Australia Labour Force Survey (November)",
-      "why": "Primary input determining whether the RBA can ease or must keep cash rates restrictive.",
-      "consensus": "Unemployment rate steady at 4.1%, +25,000 net employment change"
-    },
-    {
-      "type": "macro",
-      "date": "2026-12-16",
-      "event": "S&P Global Flash PMIs (US, Eurozone, UK, Japan)",
-      "why": "High-frequency reading of global manufacturing and services momentum into year-end.",
-      "consensus": "US Composite 52.8, Eurozone Composite 48.9, UK Services 50.4"
-    },
-    {
-      "type": "central-bank",
-      "date": "2026-12-17",
-      "event": "Bank of England Interest Rate Decision (MPC)",
-      "why": "Critical stagflation test; money markets abruptly priced a 25bp hike despite stagnant GDP growth.",
-      "consensus": "Split decision; 25bp hike to 4.25% now favored 60/40 over hold"
-    },
-    {
-      "type": "central-bank",
-      "date": "2026-12-18",
-      "event": "Bank of Japan Monetary Policy Decision",
-      "why": "Determines pacing of Japanese rate normalization and global yen carry trade unwinds.",
-      "consensus": "Hold at 0.50%, hawkish forward guidance signaling Q1 2027 hike"
-    },
-    {
-      "type": "earnings",
-      "date": "2026-12-21",
-      "event": "Nasdaq 100 Annual Reconstitution Implementation",
-      "why": "Massive passive index rebalancing: Anthropic enters the index while CoreWeave is deleted.",
-      "consensus": "Multi-billion dollar passive flow rotation from neocloud infrastructure into frontier AI"
-    },
-    {
-      "type": "macro",
-      "date": "2026-12-22",
-      "event": "US Core PCE Price Index (November)",
-      "why": "The Federal Reserve's preferred inflation gauge determining 2027 terminal rate expectations.",
-      "consensus": "+0.3% MoM, +3.1% YoY"
-    }
-  ],
+  "calendar": {
+    "upcoming": [
+      {
+        "type": "summit",
+        "date": "2026-12-14",
+        "event": "G20 Leaders Summit Opens in Miami",
+        "why": "Bilateral Trump-Xi meeting on trade tariffs and critical tech export controls takes centre stage.",
+        "consensus": "Transactional bilateral statements expected; low probability of tech détente."
+      },
+      {
+        "type": "macro",
+        "date": "2026-12-15",
+        "event": "China Industrial Production & Retail Sales (Nov)",
+        "why": "Crucial gauge of domestic consumer demand and manufacturing capacity utilisation amid ongoing price wars.",
+        "consensus": "Industrial output +5.1% y/y; Retail Sales +3.8% y/y."
+      },
+      {
+        "type": "central_bank",
+        "date": "2026-12-17",
+        "event": "Bank of Japan Policy Decision",
+        "why": "Markets watch for commentary on deposit tokenisation pilots and potential yield curve tweaks.",
+        "consensus": "Policy rate held steady at 0.50%."
+      },
+      {
+        "type": "index",
+        "date": "2026-12-21",
+        "event": "Anthropic Nasdaq 100 Index Inclusion",
+        "why": "First pure-play AI foundation model creator added to the benchmark, prompting mandatory passive ETF rebalancing.",
+        "consensus": "Passive tracking inflows estimated between US$1.5bn and US$2.0bn."
+      }
+    ],
+    "passed": [
+      {
+        "type": "macro",
+        "date": "2026-12-11",
+        "event": "US Continuing Resolution Averts Government Shutdown",
+        "why": "Preserves core DoD naval and AI software accounts while punting broad PBM healthcare reform into 2027.",
+        "outcome": "Passed Senate; funded through mid-March 2027.",
+        "surprise": "Exempted naval shipbuilding and defence autonomous systems from the broader discretionary spending freeze.",
+        "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+        "source": "Breaking Defense"
+      },
+      {
+        "type": "trade",
+        "date": "2026-12-12",
+        "event": "Canada-India Comprehensive Trade Agreement Finalised",
+        "why": "Resolves multi-year diplomatic impasse and reduces agricultural tariffs on Canadian pulse and grain exports.",
+        "outcome": "Bilateral accord executed in New Delhi.",
+        "surprise": "Direct tariff elimination on pulses, immediately squeezing competing Australian grain exporters.",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+        "source": "Reuters"
+      }
+    ]
+  },
   "sections": [
     {
       "id": "au-macro",
       "spyLabel": "AU Macro",
       "title": "Australian macro",
-      "summary": "Treasury faces mounting fiscal headwinds following the Mid-Year Economic and Fiscal Outlook (MYEFO), as a $6.3 billion slump in capital gains tax revenue from falling residential property valuations exposes structural budget deficits. Simultaneously, emerging household stress has pushed approximately 10,000 recent mortgage borrowers into negative equity, complicating the Reserve Bank of Australia's policy normalization trajectory.",
+      "summary": "Australian financial conditions face acute operational stress as cascading cyber disruptions prompt physical cash runs and retail bottlenecks ahead of the peak holiday trading week. Concurrently, softening residential auction clearance rates below 50% signal intensifying mortgage strain as domestic policy debate shifts to the structural consequences of prolonged high borrowing costs. Energy transition infrastructure projects are encountering heightened regional pushback, testing transmission investment timelines across regional grids.",
       "cards": [
         {
           "id": "au-macro-1",
-          "headline": "Capital gains tax receipts plunge $6.3b as residential property correction bites",
-          "body": "Federal budget receipts have absorbed a sharp $6.3 billion downgrade in capital gains tax collections following a deepening downturn in metropolitan property turnovers and asset values. The revenue erosion unveiled in the mid-year budget update has eliminated previous windfall surpluses, forcing fiscal authorities to confront structural deficits despite modest administrative efficiency savings across federal departments.",
-          "theme": "Fiscal Policy",
+          "headline": "Cyber disruptions trigger cash run and retail inventory strain across capitals",
+          "body": "Widespread digital outages across banking portals and retail point-of-sale infrastructure over the weekend triggered an unexpected surge in over-the-counter cash withdrawals and checkout delays at major chains including Woolworths. The incident forced Commonwealth Bank to implement emergency network remediations after both app and web platforms suffered connectivity disruptions. With payment processing fragility exposed just days before peak Christmas spending, Federal authorities have demanded immediate coordination between domestic enterprise operators and platform security vendors.",
+          "theme": "Financial Plumbing",
           "source": "AFR",
           "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaV9EY2k2VHRYSDR5dm5NbXJKRk96S0FSQWtnNDI0cFBkemNqM1Y4bmVSUDZnS2wzZXUzTGF6bS1BUlJTSU9INkVUTjdfbEkzVHZJTHRIT3gzQ05pbC1pS2Q1TTVlSWZST1VPZ1d4a3dwUGpFNVFPQnoxODNqaElkNGpGT3ZlUTMwY1ZaZzJ2M2RRRUNsMzluZzRWMVR0cnhMcm5OTXBuQW5pYzdBcWYyX3NTbVdPU2VMRy1Z?oc=5",
-          "soWhat": "Property turnover and price slumps compress CGT receipts -> Federal government lacks fiscal headroom for discretionary pre-election transfers -> State infrastructure bodies face intensified federal co-funding cancellations."
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS3NWSDNqTko2bmxjMEtDMTV0ZzF3OEhlVzRLeXU2TTJuU3JGZ1hTQUhKWkN2SjFrTmRDNlhUX3FsNVJLdXpZclZoazVUdzF1UDVVa2pCaXRHUFM3aGFSMndGQTR2UW5QblB6cTNpSGp6a2VkT09iZWc5QXM3MzF5RWE0YnZRRDFfTzZpemFNS1JnWTNfa0U2SVN2bjYtRXUwYW5zc1hqY1dOQldyMFJPaUZfQWVhWk0?oc=5",
+          "soWhat": "Payment gateway and core banking outages -> Branch ATM cash depletion and merchant inventory processing backlogs -> Armaguard and physical cash-in-transit logistics providers face urgent margin rebounds while non-bank digital PSPs face scrutiny."
         },
         {
           "id": "au-macro-2",
-          "headline": "Negative equity traps 10,000 mortgage holders amid post-peak price drops",
-          "body": "An estimated 10,000 Australian residential borrowers now hold mortgage balances that exceed the underlying market valuation of their homes, according to banking portfolio analyses. While systemic arrears remain insulated by tight national employment figures, the concentration of underwater loans among recent peak-cycle first-home buyers poses collateral risks for non-bank and regional lenders with high loan-to-value originations.",
-          "theme": "Household Debt",
+          "headline": "Capital city housing clearance rates stall below 50% as year-end market cools",
+          "body": "Preliminary auction clearance rates across Sydney and Melbourne failed to breach the 50% threshold for the second consecutive week, closing out 2026 on a pronounced soft note. Elevated standard variable mortgage rates and rigid debt-to-income servicing buffers continue to exhaust marginal household borrowing power, despite persistent rental supply deficits. Vendors are increasingly forced to accept aggressive price discounts or withdraw listings, pointing to further margin contraction for property transactions through early 2027.",
+          "theme": "Housing & Credit",
           "source": "AFR",
           "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3pJZ0NfOWJEdDJXX1FpdjQwUk1GNlptbUpKd1dheGszWGRWVDYtWklrTWVMOXBsRTBkWm9oTThIVElxNlMwNWFTZFlfUUloRV83bEVBek5jYmZDNW5BVnI0QTBaLXNTcVZTZnpzbFJETXhNb1FSaVFPdmRONzNkNHpwNTAwQ2JyZHdOMXBlYlVBMzFoNGNTd3ZCcUIxNmRVTF84VmRkQTdoWDZoMzd5Q0JKbw?oc=5",
-          "soWhat": "Asset values drop below mortgage principals for high-LVR cohorts -> Trapped borrowers cannot refinance to competitive rates or downsize without crystalising capital shortfalls -> Tier-two non-bank lenders absorb heightened provisioning costs and higher funding spreads."
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjB6WUJ6SUdKQ0dXbUVqUDBKbmF4aTZxVG5KTVJvbU5reU1reUE5TURiWE80bldwMFB1ZVhJWC1Xbk9EeGk1TkxIMUJ2SjNfUE5sRVVqTkxJQ0dEU1paNmJZdkQzRVl2d05uQjRYZTRicC16cGZiM1lJUDlyRnhXcHk0V05veTc4RkJvdV9kMUw0TVhGalJUVy01dFlEQWpLTVFhN24yTHVBcDFMVTROSUtVdHpYYmVYN2tTRkpJMVY?oc=5",
+          "soWhat": "Auction clearance rates slump below 50% -> Stretched balance sheets restrict trade-up buyer demand -> Tier-2 property development lenders face rising default risks while institutional build-to-rent operators secure cheaper land parcels."
         },
         {
           "id": "au-macro-3",
-          "headline": "Economic analysts critique MYEFO savings as inadequate for demand restraint",
-          "body": "Independent fiscal economists argue that Canberra's MYEFO update failed to lock in adequate fiscal consolidation, delivering modest savings alongside elevated infrastructure and project commitments. With the underlying cash deficit widening across the forward estimates, policy specialists warn that counter-cyclical fiscal policy is failing to actively assist the RBA in returning consumer price growth durably to target.",
-          "theme": "Macroeconomic Policy",
-          "source": "The Conversation",
+          "headline": "Renewable Energy Zone transmission line faces wave of regional landholder opposition",
+          "body": "A flagship New South Wales Renewable Energy Zone (REZ) high-voltage transmission development has drawn over 630 formal submissions, with the overwhelming majority demanding the overhead line route be scrapped or completely redesigned. Regional communities argue easement corridors bifurcate productive agricultural property and present heightened bushfire ignition hazards. The planning impasse threatens to delay renewable generation hookups and elevate transmission connection charges across the National Electricity Market.",
+          "theme": "Energy Infrastructure",
+          "source": "RenewEconomy",
           "access": "Free",
-          "url": "https://theconversation.com/the-governments-budget-savings-are-modest-it-could-have-done-more-298714",
-          "soWhat": "Fiscal policy maintains elevated net public spending into late cycle -> Aggregate demand remains elevated above non-inflationary capacity limits -> RBA is forced to maintain a restrictive terminal cash rate for longer, penalising indebted private capital spenders."
-        },
-        {
-          "id": "au-macro-4",
-          "headline": "e61 Institute highlights productivity penalties of onshore visa sequencing",
-          "body": "New empirical analysis from the e61 Institute reveals substantial economic and productivity misallocations arising from federal migration policies that privilege onshore visa conversions over direct skilled intake. The findings indicate that prioritising incumbent onshore applicants often locks human capital into lower-complexity service sectors, dampening aggregate multifactor productivity growth across the broader economy.",
-          "theme": "Labour & Migration",
-          "source": "e61 Institute",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TUG1NeG16ZkhCNkhyRUE2RHdyUVR4YXo1T0h6dXlBUmxmX0RSbS14bjNzOXNnREdWUUlnUEVSYTA5T1Izb2RnVUNNWUJfemlGNkhNNFlBaHNUNmVlWHJHU28xbWFpTDZIdlFDbEplN1N3VFU?oc=5",
-          "soWhat": "Visa processing rules favour established onshore graduates regardless of sector demand -> High-productivity technical industries face persistent specialist labour shortages -> Established service-sector incumbents capture cheap administrative labour while frontier tech firms face wage inflation."
+          "url": "https://reneweconomy.com.au/rez-transmission-line-attracts-632-submissions-mostly-from-opponents-who-want-it-scrapped/?utm_source=rss&utm_medium=rss&utm_campaign=rez-transmission-line-attracts-632-submissions-mostly-from-opponents-who-want-it-scrapped",
+          "soWhat": "Easement disputes stall transmission line planning permits -> Grid connection delays strand newly built solar and wind assets -> Incumbent gas-peaking plants capture elevated merchant prices while project finance debt yields spike."
         }
       ],
       "quickHits": [
         {
           "id": "qh-au-macro-1",
-          "text": "The Albanese government has reallocated $3.2 billion away from the Cheaper Home Batteries subsidy to refocus expenditure on smaller residential installations.",
-          "source": "RenewEconomy",
+          "text": "Commonwealth Bank restored app and net banking functionality after a weekend network fault disrupted account transfers and digital POS terminals nationwide.",
+          "source": "ABC News",
           "access": "Free",
-          "url": "https://reneweconomy.com.au/home-battery-rebate-slashed-by-3-2-billion-as-labor-returns-focus-to-smaller-systems/?utm_source=rss&utm_medium=rss&utm_campaign=home-battery-rebate-slashed-by-3-2-billion-as-labor-returns-focus-to-smaller-systems"
+          "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
         },
         {
           "id": "qh-au-macro-2",
-          "text": "Canberra has committed a further $7 billion in equity to Snowy Hydro 2.0 while booking offsetting savings from stalled Capacity Investment Scheme and solar thermal allocations.",
+          "text": "The national clean energy regulator confirmed home battery safety complaints remain under 1% of total installations despite explosive uptake driven by Federal rebate schemes.",
           "source": "RenewEconomy",
           "access": "Free",
-          "url": "https://reneweconomy.com.au/labor-pumps-7-billion-into-snowy-hydro-books-savings-from-solar-thermal-project-unused-cis/?utm_source=rss&utm_medium=rss&utm_campaign=labor-pumps-7-billion-into-snowy-hydro-books-savings-from-solar-thermal-project-unused-cis"
+          "url": "https://reneweconomy.com.au/regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs/?utm_source=rss&utm_medium=rss&utm_campaign=regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs"
         },
         {
           "id": "qh-au-macro-3",
-          "text": "Health and community groups express concern over further administrative savings and structural tightening imposed on the National Disability Insurance Scheme in MYEFO.",
-          "source": "Croakey Health Media",
+          "text": "Generative AI tools are drastically compressing cyberattack development costs, testing enterprise customer authentication and data protection budgets across corporate Australia.",
+          "source": "The Conversation",
           "access": "Free",
-          "url": "https://www.croakey.org/from-measuring-what-matters-to-yet-more-cuts-to-the-ndis/"
-        },
-        {
-          "id": "qh-au-macro-4",
-          "text": "Electric vehicle fringe benefits tax exemptions survived Treasury review intact, supporting ongoing corporate fleet transition despite vocal fiscal criticism.",
-          "source": "The Driven",
-          "access": "Free",
-          "url": "https://thedriven.io/2026/12/11/right-call-electric-vehicle-fringe-benefits-spared-from-budget-review-as-government-stares-down-critics/?utm_source=rss&utm_medium=rss&utm_campaign=right-call-electric-vehicle-fringe-benefits-spared-from-budget-review-as-government-stares-down-critics"
+          "url": "https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720"
         },
         {
           "id": "qh-au-macro-5",
-          "text": "Prime Minister Anthony Albanese called an emergency roundtable with tech leaders as severe supply-chain cyber disruptions at national retailers threaten domestic logistics stability.",
-          "source": "Reuters",
+          "text": "Australian consumer demand shifts toward gift cards and discounted vouchers as persistent cost-of-living drag reduces discretionary retail baskets.",
+          "source": "The Conversation",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5"
+          "url": "https://theconversation.com/love-a-christmas-gift-card-heres-why-retailers-love-them-even-more-298490"
         },
         {
           "id": "qh-au-macro-6",
-          "text": "Strategic analysts warn that prolonged IT outages across major supermarket supply chains threaten agricultural perishable margins more than retail shelf availability.",
-          "source": "ASPI The Strategist",
+          "text": "Domestic tourism operators in regional hubs report softening room yields as higher interest rates induce domestic travelers to curtail non-essential travel budgets.",
+          "source": "ABC News",
           "access": "Free",
-          "url": "https://www.aspistrategist.org.au/hack-a-supermarket-hurt-the-farm/"
+          "url": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054"
         }
       ]
     },
@@ -1029,98 +982,81 @@
       "id": "us-macro",
       "spyLabel": "US Macro",
       "title": "US macro",
-      "summary": "November headline CPI moderated slightly to 3.7% annualized, buoyed by declining crude energy costs, but sticky core services have prompted investment banks to model additional Federal Reserve rate increases for 2027. Meanwhile, the Federal Reserve Board finalized long-debated modernizations to the bank capital framework, recalibrating balance sheet constraints for domestic systemically important institutions.",
+      "summary": "US monetary policy messaging remains hawkish following recent rate adjustments, with Federal Reserve officials warning that sticky services inflation leaves open the door for further policy firming. At the same time, the incoming administration is signaling a sharp break from orthodox global economic integration, warning corporate leadership that automation windfalls must be shared with domestic labor. In financial plumbing, the New York Fed is preparing to resume reserve management purchases to prevent repo market liquidity frictions.",
       "cards": [
         {
           "id": "us-macro-1",
-          "headline": "US headline inflation prints at 3.7% as gas declines offset services stickiness",
-          "body": "The US Consumer Price Index registered a 3.7% year-on-year increase in November, easing moderately from prior prints primarily due to broad-based wholesale declines in gasoline and heating fuel. However, shelter and non-energy services price pressures remained pervasive, underscoring persistent underlying inflation dynamics that challenge financial markets' expectations for an imminent monetary easing cycle.",
-          "theme": "Inflation & Prices",
-          "source": "WSJ",
-          "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
-          "soWhat": "November CPI shows persistent core service stickiness -> Federal Reserve faces sustained inflation risks despite falling fuel input costs -> Fixed-income duration assets suffer renewed discount rate drag while cash-rich corporate balance sheets benefit."
+          "headline": "Fed officials warn inflation persistence could demand additional policy tightening",
+          "body": "Federal Reserve policymakers, led by Governor Lisa Cook, underscored that the central bank’s fight against inflation remains incomplete, signaling that rate hikes may still be required if services inflation fails to moderate. The remarks follow market volatility after the Federal Open Market Committee delivered a rate hike, unsettling equity benchmarks and pushing short-term Treasury yields higher. Financial markets have been forced to price out near-term easing expectations, realigning capital allocations around a structurally higher policy plateau.",
+          "theme": "Monetary Policy",
+          "source": "Reuters",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+          "soWhat": "Hawkish Fed rhetoric threatens further policy tightening -> Short-duration borrowing costs push higher -> Highly leveraged commercial real estate sponsors face severe refinancing deficits while cash-rich short-duration funds capture yield."
         },
         {
           "id": "us-macro-2",
-          "headline": "Regulators issue finalized bank capital rules to modernize prudential framework",
-          "body": "The Federal Reserve Board, alongside the FDIC and OCC, formally published the final rule modernizing bank regulatory capital requirements, concluding multi-year revisions to the Basel III endgame implementation. The modernized framework softens initial capital hike thresholds on operational risk while preserving robust core Tier 1 requirements for the largest domestic banking institutions.",
-          "theme": "Financial Regulation",
-          "source": "Federal Reserve",
+          "headline": "Vance declares end of globalism in aggressive address to Business Roundtable CEOs",
+          "body": "Addressing senior corporate executives ahead of the Miami G20 summit, Vice President JD Vance declared the era of globalization definitively over, urging companies to localize supply chains and distribute automation gains directly to domestic blue-collar workers. Vance warned that failure to share productivity benefits from artificial intelligence and advanced manufacturing could spark widespread political and social retribution. The address marks a decisive policy shift within the White House toward economic nationalism and managed trade pacts.",
+          "theme": "Trade & Labor Policy",
+          "source": "AP News",
           "access": "Free",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-          "soWhat": "Prudential agencies dilute initial operational risk capital surcharges -> Large US commercial banks preserve excess lending capacity and capital return flexibility -> Non-bank private credit funds face stiffer fee and yield competition from resurgent bank syndicates."
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUpKQjU0YzZhYjVJNk1jaU41ak5RaGpDRWh2YUFkamZ6RFduV1lydmNlUlcwSGJ3ZGI3YlZNZ3UwLVB3NDBWdDBlMmJLcHVhQW05OXJ3RUxWaVMtNXhWVlZTeDZGWU9ZSHBkem1BdS1tMkp6VUxNYVJseXo3Mlh3VTRtQ1VFZVFhTU1ITDJWWTJGMXRrMUVtYlE0TlVBTDg?oc=5",
+          "soWhat": "White House demands domestic profit-sharing and reshoring -> Multinationals face margin compression from higher localized capex -> Domestic industrial automation integrators gain while import-dependent consumer brands see margin erosion."
         },
         {
           "id": "us-macro-3",
-          "headline": "NY Fed DSGE model lifts medium-term growth projections and slows disinflation pace",
-          "body": "The Federal Reserve Bank of New York released its December 2026 DSGE model update, materially revising upward real economic growth projections while forecasting a markedly slower descent for inflation towards the 2% target. The model suggests structural productivity enhancements and sustained consumer demand are offsetting tighter nominal policy rates, elevating the neutral policy rate estimate.",
-          "theme": "Economic Forecasting",
-          "source": "Liberty Street Economics",
+          "headline": "New York Fed to resume reserve management Treasury purchases to secure repo stability",
+          "body": "The Federal Reserve Bank of New York announced plans to restart purchases of Treasury bills for reserve management purposes, aiming to keep banking system reserve balances comfortably above minimum comfortable levels. The operation seeks to preempt year-end liquidity squeezes in overnight repurchase agreement markets, where dealer balance sheet constraints regularly drive repo rate spikes. The move demonstrates the central bank's determination to maintain control over interest rate implementation even while keeping the headline policy rate elevated.",
+          "theme": "Central Bank Plumbing",
+          "source": "Reuters",
           "access": "Free",
-          "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/",
-          "soWhat": "Central bank macroeconomic model upgrades trend growth while slowing disinflation trajectory -> FOMC staff raise estimates of the neutral equilibrium rate (r*) -> US dollar funding rates remain elevated internationally, pressuring heavily indebted emerging market sovereigns."
-        },
-        {
-          "id": "us-macro-4",
-          "headline": "Morgan Stanley models extended Fed tightening trajectory into 2027",
-          "body": "Following the Federal Reserve's recent rate hike and stubborn inflation metrics, Morgan Stanley macro strategists have updated their baseline scenario to reflect further policy rate increases in 2027. Macro strategists note that resilient consumer balance sheets and elevated fiscal transfers continue to insulate aggregate demand from nominal monetary restraint, requiring higher terminal rates to cool labor shortages.",
-          "theme": "Monetary Policy",
-          "source": "Morgan Stanley",
-          "access": "Free",
-          "url": "https://www.morganstanley.com/ideas/thoughts-on-the-market",
-          "soWhat": "Wall Street strategists shift consensus towards additional 2027 tightening -> Corporate refinancing costs remain repriced higher across the credit curve -> Low-margin, highly leveraged middle-market enterprises face distress while short-duration credit vehicles outperform."
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXJiZktSSi1MRHRzMTZEc0JlQzdwelpMN2VHM0tMc3F4UG91YnlRZFlrMUFEMlVKb1I4aUdVSW9zN0dLWGZHUTZ4cmNKdnVtaXh0QVk2M2xzT2VVNDVTeUU0VjhLV3M0ZEZHZ3dzdkJXLVZNNHJidlNnMjg1Wkw0WlM3QXhEcDQwNnlnZzctN25NUQ?oc=5",
+          "soWhat": "NY Fed resumes T-bill reserve management operations -> Bank reserve buffers expand to absorb liquidity drain -> Primary dealer repo financing spreads compress, favoring short-term money market funds over speculative duration trades."
         }
       ],
       "quickHits": [
         {
           "id": "qh-us-macro-1",
-          "text": "Maryland declared a state of emergency after automated, AI-driven cyberattacks struck state unemployment benefit portals across at least 25 jurisdictions.",
+          "text": "Apollo Chief Economist Torsten Slok reported US employment data for 20- to 24-year-olds shows zero empirical evidence of an AI-induced hiring shock, refuting structural displacement fears.",
+          "source": "Apollo Daily Spark",
+          "access": "Free",
+          "url": "https://www.apolloacademy.com/wealth/insights-news/insights/daily-spark/no-sign-of-an-ai-jobs-shock-for-20-24-year-olds"
+        },
+        {
+          "id": "qh-us-macro-2",
+          "text": "Kevin Warsh indicated market turbulence following recent monetary tightening is acceptable as long as it restores long-term price stability and real credit allocation.",
+          "source": "WSJ",
+          "access": "Paywalled",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFN1TW1VTWhKdjdQSVlDdHJvSjV4VzFLd2hWbzRCWTJXUzBTUFFCNGVkTTgxbXREeHUtRHk2RHBpalZkWjQyOWdPSjBwMkFPNC1vUkJad1g5VVgyWXZGNm9raFkyMlVJMUJjTjk2SjFoMVZPUUI3aXhKeV9fSkhoTEVDSk1yRmkya1RRTDNsNURZczhTT1ZxQjhhOF85NVdq?oc=5"
+        },
+        {
+          "id": "qh-us-macro-3",
+          "text": "The WSJ Dollar Index advanced 0.46% on the week to 99.96 as higher US Treasury yields reasserted the greenback's carry-trade appeal across global foreign exchange pairs.",
+          "source": "WSJ",
+          "access": "Paywalled",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5"
+        },
+        {
+          "id": "qh-us-macro-4",
+          "text": "A Brookings policy blueprint outlines alternative fiscal and regulatory growth pillars for 2027 to address widening US federal budget deficits and supply-side constraints.",
+          "source": "Brookings",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6YXk3N2h1d2doS1lDSWp5aktJZEZCWXJaS2lmbE12SlRYd1lTOVFONkpyalNnZWNmcE5yVWtrMVFudXA1VHNDNXZ3UWkwam9mR053clpiYXFpUlhSejhKRWVHYnA3d1hKVUMtY2pSZnlWbWs?oc=5"
+        },
+        {
+          "id": "qh-us-macro-5",
+          "text": "Maryland declared a state of emergency after suspected AI-orchestrated cyberattacks disrupted state unemployment claims systems across at least 25 US states.",
           "source": "NYT",
           "access": "NYT",
           "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
         },
         {
-          "id": "qh-us-macro-2",
-          "text": "Legal counsel for Fed Governor Lisa Cook raised procedural concerns ahead of a closed-door administration inquiry targeting her position on the Board.",
-          "source": "NYT",
-          "access": "NYT",
-          "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html"
-        },
-        {
-          "id": "qh-us-macro-3",
-          "text": "The US Senate passed a stopgap spending measure by an 85-14 vote, averting a federal government shutdown and extending funding into March.",
+          "id": "qh-us-macro-6",
+          "text": "Visa CEO Ryan McInerney was elected chair of the Business Roundtable as America's largest employers prepare to navigate divided government and intensifying trade restrictions.",
           "source": "Axios",
           "access": "Free",
-          "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
-        },
-        {
-          "id": "qh-us-macro-4",
-          "text": "Apollo's Torsten Slok notes that labor market demand has pivoted toward experienced human capital as domain judgment becomes the critical scarce skill in automated workflows.",
-          "source": "Apollo Daily Spark",
-          "access": "Free",
-          "url": "https://www.apolloacademy.com/wealth/insights-news/insights/daily-spark/experienced-workers-are-in-higher-demand-as-judgment-becomes-the-scarce-skill"
-        },
-        {
-          "id": "qh-us-macro-5",
-          "text": "Brookings research indicates that household income instability across the US labor market has expanded, driven by widening variance in non-standard work hours.",
-          "source": "Brookings",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRE9nWHBheTNweUxiWXZFWERXcmNtSFZldlY5SUs0YnJ0NS1oazFlTU9pRktuV1BnWW5UdGNhbWR5djB4V1NhZlNQSVFjaDJ2WWZxb0RaS3ltTEUxNDlZaGdqLVlvcWZHbnRyeHhPNE0tUlBTMGt3dGc2VVhWdDc0Zk1SaUhnUlhETDhsWGU5UDk?oc=5"
-        },
-        {
-          "id": "qh-us-macro-6",
-          "text": "Corporate debt issuance to finance frontier AI computing clusters has begun rattling investment-grade credit spreads amid expanding balance sheet leverage.",
-          "source": "Reuters",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5"
-        },
-        {
-          "id": "qh-us-macro-7",
-          "text": "Indeed Hiring Lab data reveals that the historical optimism premium among immigrant jobseekers has dissipated as overall US hiring cooling takes hold.",
-          "source": "Indeed Hiring Lab",
-          "access": "Free",
-          "url": "https://hiringlab.indeed.com/2026/12/11/the-immigrant-optimism-premium-fades/"
+          "url": "https://www.axios.com/2026/12/13/visa-ceo-ryan-mcinerney-business-roundtable-chair"
         }
       ]
     },
@@ -1128,98 +1064,81 @@
       "id": "china",
       "spyLabel": "China",
       "title": "China macro and politics",
-      "summary": "Beijing concluded its annual Central Economic Work Conference (CEWC), prioritizing domestic consumption expansion and financial stability while issuing explicit warnings regarding AI-driven employment disruption. In real estate, the State Council directed central state-owned enterprises to accelerate the acquisition of unsold housing inventories, even as Washington and Beijing agreed to maintain their bilateral trade truce ahead of the Miami G20 summit.",
+      "summary": "President Xi Jinping has arrived in Florida for the G20 summit, setting the stage for high-stakes bilateral negotiations with Donald Trump amid escalating tech restrictions. Domestically, Beijing is tightening oversight of platform giants and auto original equipment manufacturers while managing the economic fallout of deep price wars across the electric vehicle and consumer delivery sectors. Geopolitical frictions remain elevated as Washington weighs tighter export controls on advanced AI processors.",
       "cards": [
         {
           "id": "china-1",
-          "headline": "Central Economic Work Conference sets domestic consumption and stability as 2027 anchors",
-          "body": "China's leadership closed its annual CEWC meeting in Beijing, establishing domestic demand expansion as the overriding economic objective for 2027 while stressing the imperative of preventing systemic financial blow-ups. Notably, the policy readout explicitly highlighted the necessity to monitor and mitigate the employment impact of rapid artificial intelligence adoption across manufacturing and administrative sectors.",
-          "theme": "Economic Policy",
+          "headline": "Xi arrives in Miami for G20 showdown with Trump as bilateral AI talks stall",
+          "body": "President Xi Jinping landed in Miami accompanied by a high-ranking delegation, including Vice-Premier He Lifeng and Foreign Minister Wang Yi, to attend the G20 summit and hold his fourth bilateral meeting with Donald Trump this year. The summit takes place against a fragile trade truce battered by Washington's tightening export curbs on advanced semiconductors and allegations of backdoor access. Official US-China bilateral talks on artificial intelligence guardrails have stalled heading into the meeting, limiting the scope for concrete breakthroughs.",
+          "theme": "Geopolitics & Trade",
           "source": "SCMP",
           "access": "Free",
-          "url": "https://www.scmp.com/plus/economy/china-economy/article/3377736/central-economic-work-conference-readout",
-          "soWhat": "CEWC identifies AI employment displacement as an emerging social stability threat -> State planners redirect fiscal subsidies toward human-retaining service industries -> High-volume enterprise software automation vendors face administrative deployment reviews."
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+          "soWhat": "US-China AI talks stall ahead of presidential summit -> Technical export restrictions harden into permanent embargoes -> Domestic Chinese ASIC designers like Huawei Ascend gain enterprise captive share while US hardware exporters face lost revenue."
         },
         {
           "id": "china-2",
-          "headline": "State Council directs SOEs to absorb unsold residential stock in sector overhaul",
-          "body": "Chinese regulatory authorities have ordered state-owned enterprises to step in and absorb excess residential property inventories to accelerate the transition toward a new real estate operating model. The initiative aims to alleviate liquidity pressures on private developers and stabilize municipal land revenue bases by converting surplus private developments into state-managed affordable housing.",
-          "theme": "Property Sector",
-          "source": "Bloomberg",
-          "access": "Paywalled",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-          "soWhat": "Central state firms instructed to buy distressed private housing inventory -> Local municipal balance sheets offload non-performing land and project exposure -> Well-capitalised state developers gain dominant residential market share over distressed private peers."
+          "headline": "Beijing summons US automakers over connected-vehicle restrictions and supply chain rhetoric",
+          "body": "Chinese regulatory authorities summoned General Motors and other US automakers operating in China, issuing pointed warnings over US legislation restricting Chinese connected-vehicle hardware and software. Officials cautioned foreign carmakers that profiting from Chinese manufacturing capacity while lobbying for protectionist barriers in Washington would destabilize bilateral trade. The move signals Beijing's readiness to target foreign automotive joint-venture operations if US tech exclusions escalate.",
+          "theme": "Automotive & Regulation",
+          "source": "CnEVPost",
+          "access": "Free",
+          "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
+          "soWhat": "Beijing summons foreign automakers over US connected-vehicle curbs -> Retaliatory component audits and data localization rules loom -> Western automakers face market share erosion in China while local NEV champions consolidate domestic sales."
         },
         {
           "id": "china-3",
-          "headline": "Bilateral trade truce extended ahead of high-stakes Trump-Xi summit in Florida",
-          "body": "The US and China have formally agreed to extend their existing trade truce, preserving reciprocal tariff exemptions and stability commitments ahead of the upcoming G20 leaders' gathering in Miami. While the extension averts an immediate escalation in cross-border duties, US trade officials emphasized ongoing scrutiny over industrial subsidies, prompting Beijing to reaffirm commitments to balance trade flows.",
-          "theme": "Trade Relations",
-          "source": "Reuters",
+          "headline": "Xi targets platform economy over commissions, pricing pressure, and algorithmic coercion",
+          "body": "In a pointed policy intervention, President Xi highlighted three systemic deficiencies within China's digital platform economy: predatory merchant commissions, coerced price cutting, and exploitative algorithmic inducement. The leadership commentary signals a renewed phase of targeted platform oversight aimed at protecting courier wages and small merchant margins. Platforms such as Meituan and Taobao face mounting pressure to reform algorithmic performance metrics even as fierce retail discounting persists across the economy.",
+          "theme": "Platform Regulation",
+          "source": "Pekingnology",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-          "soWhat": "Washington and Beijing maintain current tariff standstill prior to G20 -> Immediate supply chain disruptions for consumer electronics and components are deferred -> Transpacific logistics and container shipping operators enjoy near-term volume stability."
-        },
-        {
-          "id": "china-4",
-          "headline": "Brookings outlines Beijing's expanding retaliatory toolkit against Western technology controls",
-          "body": "A comprehensive analysis by the Brookings Institution demonstrates that Beijing has developed sophisticated, non-tariff retaliatory mechanisms to counter US and European export controls. Moving beyond mineral export quotas, China's new countermeasures focus on targeted intellectual property scrutiny, anti-monopoly investigations of Western conglomerates, and precision critical chemical restrictions.",
-          "theme": "Geopolitics & Sanctions",
-          "source": "Brookings",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dUVDaS1GMTVFZFRJY014QlI4QVdRdnMyM3ZvSlF0SEUybXF0OHRZNFVCV0hoZ0ZibURzeFJ4UGN0Y1h0N2xlNjBfM3VyWXJ0VkhGWkRISnZITXN6UUpsSFduc2pUaE1MUHhlUWxWeFUzNVRaMnhNRmpR?oc=5",
-          "soWhat": "Beijing institutionalises targeted regulatory retaliation beyond raw critical minerals -> Western multinational equipment manufacturers face unpredictable administrative licensing and IP bottlenecks in-country -> Domestic Chinese industrial substitute suppliers capture accelerated market share."
+          "url": "https://www.pekingnology.com/p/xi-jinping-singles-out-three-problems",
+          "soWhat": "Xi targets platform fees and algorithmic wage pressure -> Regulatory compliance costs and baseline delivery pay guarantees increase -> Delivery gig workers secure higher net take-home pay while digital platform margins face structural compression."
         }
       ],
       "quickHits": [
         {
           "id": "qh-china-1",
-          "text": "Caixin analysis indicates that China's latest housing measures focus heavily on mopping up existing unsold commercial stock rather than stimulating new private building starts.",
-          "source": "Caixin",
+          "text": "Nicholas Burns warned that aggressive congressional semiconductor bans on exports to China risk triggering direct commercial retaliation against Western supply chains.",
+          "source": "Bloomberg",
           "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGRyV3lLNXI5ckpjbk55bkJlOWxlVkc4eHJXMXhhRUszS21EOTloaEhKbnBZSzQ2dVkzSWtnWTZjLU5SeVNvOWNjMXhEblhjQ25OcDhsME5iN19kbUhpN0t5M0ZaLTlPUmlnX09nZl84TW9uWk9vUzN1TmFiWU41LXp0RThLMlZRQlpVMjhHQkxKc3MtWGhXYzBRS25FSTQxbmZOMFhxWXFHMGFtaEh2bFFVTkxGdnVZSmVJQmtSSlZZdHFZbnhGNVhvQ2g?oc=5"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video"
         },
         {
           "id": "qh-china-2",
-          "text": "Bill Bishop highlights the CEWC's explicit emphasis on 'socialist political economy with Chinese characteristics' to navigate structural domestic imbalances.",
-          "source": "Sinocism",
+          "text": "A Lowy Institute analysis argues Beijing cannot rely on US military restraint holding in the Western Pacific if territorial flashpoints escalate into direct force.",
+          "source": "Lowy Institute",
           "access": "Free",
-          "url": "https://sinocism.com/p/central-economic-work-conference-b4f"
+          "url": "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding"
         },
         {
           "id": "qh-china-3",
-          "text": "The Ministry of Commerce warned it will enact countermeasures if the US Congress proceeds with defence legislation containing sweeping new AI and semiconductor restrictions.",
-          "source": "SCMP",
+          "text": "ChinaTalk warns that fixating on AI-driven nuclear risks overlooks critical human failure modes and command vulnerabilities in high-tension defense systems.",
+          "source": "ChinaTalk",
           "access": "Free",
-          "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
+          "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai"
         },
         {
           "id": "qh-china-4",
-          "text": "Chinese authorities summoned General Motors and other American automakers to warn against corporate lobbying that could destabilize bilateral trade ties.",
-          "source": "CnEVPost",
-          "access": "Free",
-          "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/"
-        },
-        {
-          "id": "qh-china-5",
-          "text": "CSIS research shows China's growing industrial manufacturing surplus is increasingly displacing local production in Southeast Asian economies, heightening regional trade frictions.",
+          "text": "CSIS analysis documents how Chinese industrial excess capacity is reshaping Southeast Asian trade flows and complicating intra-regional industrial policy.",
           "source": "CSIS",
           "access": "Free",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRU81OUszLUhMSUFuTXJFcWd5Vkd5RGZpb2VkWDQyMTJJQjJxcGgyNHpvdlpvYU0xMjRtTXNxd3daUXVFcVRoWGV3RFpvcFBsOWUzNmhQX0dXQmJRNUQ4dEg5Z3U1eFNRYVpKX092VjQzVlE0ZGlwdkt6NFhBaS1uTEdseWlfaVJIUTJJM1ZBeWxZNERuTmVydDd3T2cwYjR5LVM4NWlmaWJtV1pYOE9pemlYWlJfTnNx?oc=5"
         },
         {
-          "id": "qh-china-6",
-          "text": "Former Prime Minister Kevin Rudd warned that President Xi Jinping is consolidating internal authority through institutional purges ahead of the 2027 Party Congress.",
-          "source": "Defence Connect",
+          "id": "qh-china-5",
+          "text": "Chinese carmakers are substituting visible sticker discounts with zero-interest financing packages and bundled perks to evade regulatory scrutiny over prolonged price wars.",
+          "source": "SCMP",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNVpDbEZraEVMUHBTSkFvRW1oS3VjWnoxUVRtZmFSZThRcEFMRGJtLWY4dlJrYXpoZU9WZ2I0QTZXcDREc0J3WVJDcXhVOTJSSFFwTDlnS01HNWk2SU1ucHVsZ2pmUzNlSm9JQzg3MTVINTQ4TTQtYkNvMThEQWs4Z3dHQ1BhVkxxOUMyMk8wMklwQmRrVmVCMGN1OUo3UzI5MXhsVU4wYlpXcHQzRjE1VTllUmsxeFdNa0xob0JVLVg1SHBLVTVZeUp5cldGM3ExdkE?oc=5"
+          "url": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks"
         },
         {
-          "id": "qh-china-7",
-          "text": "Bridgewater's onshore China investment funds faced sharp performance drawdowns, exposing vulnerabilities in its quantitative 'all-weather' diversification framework.",
-          "source": "Reuters",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeUkwcXFWUldoSUo4WG9aYU1yMjJjWEVmcHNhbXFyZk1nYXYwZ0dwbGE1a3ZhVVNCRGwwZnZ0bDZ1clVpS0c3bVpuWjNUdEJfNU40UHVuWXJlZ3EtTUUySmlkaXE2eGloengyeUpaUC1zTkViOUZleXlQcGxDUVFIS0IxU21sdC1tMWp5RzRHTU9NNldRTEpOVEQwQ3VLVDF4dGNENV9IUHlDZEQwWms2LVI3bVFzbTcxWG14NDNWMA?oc=5"
+          "id": "qh-china-6",
+          "text": "US and Chinese AI working groups remain deadlocked over compute export controls ahead of scheduled presidential dinners at the Miami G20 summit.",
+          "source": "FT",
+          "access": "Paywalled",
+          "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1"
         }
       ]
     },
@@ -1227,98 +1146,88 @@
       "id": "global",
       "spyLabel": "Global",
       "title": "Global macro",
-      "summary": "Global central banking policy diverged further as money markets aggressively priced a 25 basis point Bank of England rate hike to 4.25% amid UK services stagflation. Concurrently, European Union decarbonisation diplomacy stalled after Italy blocked the expansion of the emissions trading scheme, while the IMF concluded its flagship economic stabilization review for Egypt.",
+      "summary": "Global markets enter the final trading weeks of 2026 underpinned by a resurgence in the US dollar as 'Sell America' bets unwind across institutional portfolios. Bilateral trade pacts are accelerating as sovereign partners bypass stalled multilateral frameworks, highlighted by Canada-India and US-Vietnam commercial agreements. Meanwhile, OPEC production discipline faces internal stress as key member states debate output quotas against softening crude benchmarks.",
       "cards": [
         {
           "id": "global-1",
-          "headline": "Markets flip to price Bank of England rate hike to 4.25% despite stagnant UK growth",
-          "body": "Consensus market expectations for the Bank of England's December 17 policy decision have abruptly flipped from a hold to a 25 basis point rate hike to 4.25%. Persistently elevated wage momentum and sticky services inflation have outweighed signs of stagnant monthly GDP growth, forcing Threadneedle Street to prioritise price stability over output resilience.",
-          "theme": "Global Central Banking",
-          "source": "Reuters",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ?oc=5",
-          "soWhat": "Bank of England faces stubborn service inflation despite zero UK growth -> Monetary Policy Committee re-engages nominal rate hikes -> UK mortgage holders face sharp renewal step-ups while commercial property valuations endure further cap rate decompression."
+          "headline": "Dollar resurgence dismantles 'Sell America' consensus as global capital rushes to US yields",
+          "body": "Twelve months after institutional strategists predicted the decline of US dollar supremacy, the greenback is staging an aggressive rally across global currency pairs. Higher-for-longer US benchmark interest rates, widening transatlantic yield differentials, and domestic political disruptions across Europe have triggered massive capital rotation back into dollar cash equivalents. The move is squeezing emerging market sovereign debt issuers and forcing foreign central banks to defend their domestic currencies.",
+          "theme": "Currencies & Capital Flows",
+          "source": "Bloomberg",
+          "access": "Paywalled",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+          "soWhat": "Global capital rushes back into USD assets -> Foreign currency depreciation raises dollar debt servicing costs across EM sovereigns -> Domestic EM central banks are forced into defensive rate hikes, slowing domestic economic output."
         },
         {
           "id": "global-2",
-          "headline": "Meloni scuppers extension of EU emissions cap-and-trade scheme",
-          "body": "Italian Prime Minister Giorgia Meloni has led a coalition of member states to block the proposed expansion of the European Union's emissions trading system (ETS2) into transport and heating. The diplomatic veto reflects intensifying political resistance across southern and eastern Europe against consumer-facing energy transition costs amid broader deindustrialization anxieties.",
-          "theme": "Energy & Climate Policy",
-          "source": "FT",
-          "access": "Paywalled",
-          "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
-          "soWhat": "Italy blocks the extension of EU ETS2 carbon pricing -> Harmonised European carbon compliance pricing faces regulatory delay -> Heavy industrial emitters gain short-term compliance relief while renewable infrastructure financiers see green tariff premiums contract."
+          "headline": "Canada and India finalize comprehensive trade pact featuring agricultural tariff cuts",
+          "body": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi finalized a milestone free trade agreement, resolving two years of bilateral diplomatic friction through mutual agricultural tariff concessions and institutional investment pledges. The deal reduces trade barriers on Canadian pulses and farm goods while expanding Indian manufacturing and IT access to North American supply networks. The bilateral accord underscores a broader global pivot toward targeted plurilateral pacts as multilateral trade bodies remain paralyzed.",
+          "theme": "Global Trade",
+          "source": "Reuters",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+          "soWhat": "Canada and India lower agricultural trade barriers -> Canadian pulse and grain exporters secure preferred Indian market access -> Competing Australian and US grain growers face price discounting pressure in South Asian markets."
         },
         {
           "id": "global-3",
-          "headline": "IMF completes final reviews for Egypt, releasing $2.3b in concluding bailout tranche",
-          "body": "The International Monetary Fund's Executive Board has completed the eighth and final review under Egypt's Extended Fund Facility, unlocking approximately $2.3 billion in direct financing. The milestone marks the successful conclusion of Cairo's three-year structural adjustment program, which mandated aggressive currency devaluation, public subsidy rationalization, and state asset divestments.",
-          "theme": "Sovereign Debt & IMF",
-          "source": "IMF",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNmMtUDRvQUpZLXBIRnhKZXlwbkdIekNsZnNGdVBSaUZpeWdqYmYwcmg3dmtrek1XZTF0RHpLZjVoNFVtOTZtcTNzVllWRXZLZFhWU01FNUZhNU0tX2JCOEljQ0REeGlsaVZLZERXRUhxVzhrTFJSZjFjYWx4cmdUUENfYmhFamgtOEF4M09UdVI5MXB2OEFUZF92QWw4UmlIdmVvU1FLaVZFXzZVejF6aGVvSDIxcUt1VUZHUzEzazkxT196a0pIcnA1eG5OTlFsTWdlbVEwQQ?oc=5",
-          "soWhat": "Egypt completes final IMF review and unlocks $2.3 billion -> Foreign exchange liquidity normalises across Egyptian state banks -> Sovereign credit default spreads compress, enabling private Egyptian importers to clear backlogged industrial shipments."
-        },
-        {
-          "id": "global-4",
-          "headline": "BIS research warns of market discipline failures in autonomous algorithmic finance",
-          "body": "A working paper from the Bank for International Settlements warns that financial markets are ill-equipped to enforce discipline against algorithmic and autonomous AI systems. The study demonstrates that systemic model alignment failures and black-box feedback loops can trigger synchronized liquidity withdrawals, creating unprecedented transmission channels for systemic financial distress.",
-          "theme": "Systemic Risk & AI",
-          "source": "BIS",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05xaFhPdEcwRGJRVzdNOWVWamd6b1A5aWg3RUJVSHhWb0UtR0Fkd0hKaDVUVEEyUU9kUFQ4TDVsWWhsTmdPSlNTTDBwV1dnbnBiY1Z1N21QdEJjOHJsa0VJSkJrZ1RWamxueHhJTFhVaEUtcWpEU0J0cDlKcTU3Y0RoZ3hScUJzRXhpV1lFREJ3Wk5kSFNZaGtUOXk?oc=5",
-          "soWhat": "BIS identifies blind spots in automated algorithmic risk management -> Central bank macroprudential regulators mandate strict manual circuit breakers -> Traditional low-latency proprietary trading houses face higher capital requirements while compliance auditing consultancies benefit."
+          "headline": "Iraq commits to OPEC membership despite deep deadlock over oil export allocations",
+          "body": "The Iraqi oil ministry reiterated that Baghdad will remain a member of OPEC despite continuing friction with cartel leadership over its baseline production limits and export quotas. Baghdad has sought higher allowances to fund domestic post-reconstruction budgets, but Riyadh-led quotas continue to cap crude output in an effort to maintain price support. The protracted impasse highlights deepening compliance strain across the extended OPEC+ coalition as non-OPEC deepwater and shale supply continues to expand.",
+          "theme": "Energy Markets",
+          "source": "Bloomberg",
+          "access": "Paywalled",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
+          "soWhat": "OPEC quota deadlocks persist amid soft global demand -> Producer discipline frays as member states seek revenue volume -> Downstream energy refiners capture cheaper heavy sour feedstock while high-cost offshore exploration projects face margin cuts."
         }
       ],
       "quickHits": [
         {
           "id": "qh-global-1",
-          "text": "European finance ministers backed formal fiscal deficit censures against Bulgaria, paving the pathway toward the EU's first-ever excessive deficit fine.",
+          "text": "Vietnam agreed to eliminate tariffs on US industrial imports to zero under a bilateral trade pact finalized on the sidelines of the Miami G20 summit.",
           "source": "Reuters",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1ZKWWphOHVickJ4ZVA4Y04waGlpdy1tMi1ub2kzSzg3ZzJva21FR092ZU5RV2hDbS1WVmhCQ1pSMTFZUFNReTZRWExwVWZfUFpvLUdXcFJnazlsZmg2a3hORmU3LWVGNk9NcFhoZnNKR05wTWtpQkNWaC1yRHZyUC04d2hFcnNHSFY0emVhQXFNNjJWSm1KU1h1NGkwRWNQRmZqczlkNVlwd1Q4Y0VWMEtycGxTaHBSM0ktUG9WS2Q?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5"
         },
         {
           "id": "qh-global-2",
-          "text": "The United Kingdom's economy stalled across the latest monthly reporting period despite elevated enterprise investments in artificial intelligence infrastructure.",
-          "source": "WSJ",
-          "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdkFLV2NSUFpNeV9USjNPYmRwSENyaTVzN1UzczF3akw3TlZzZ1dEWlhCam0ydXRRbk5tX3ZzUzQwMExOc3ZReHdyRXk2Zmk5cUpoaktlRjVaQmYzZ0RqenZSaWRqRHU2SWF6ZE5DNEpzbXo5dkE?oc=5"
+          "text": "The IMF Executive Board concluded Article IV consultations and released a $1.2 billion loan tranche for Pakistan under its Extended Fund Facility arrangement.",
+          "source": "IMF blog",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMTExVmhaRFFQbmRxdG5uTjFzMXZPU0NYVF9zdjNQSVFPNVhSUVpmUERLNlJueWxTWDhWdm0tazU5dmc4UU8zOExRSWotSFFvRHpqS3JZeXczM1FZY05HM0RpblJ3OXBUZVVRZ0tEN2FuZUY3RUlFLWRfSFBxblhHUlU3MlFnQzRSQnNzNHdielF6Q1pPV2t6akNyX013d3luOU5QbHlkZkpIZ0xfQW5NOXRVOF9UMURxNVBRZFpESjVNSjRLdnFmWml1ckt6aVNPM0RDdGZCOTZLbkRu?oc=5"
         },
         {
           "id": "qh-global-3",
-          "text": "Nikkei Asia analysis demonstrates that China's overwhelming manufacturing dominance is closing traditional export-led industrial development paths for ASEAN neighbours.",
-          "source": "Nikkei Asia",
-          "access": "Paywalled",
-          "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
+          "text": "State Bank of India research projects India's 10-year sovereign bond yields will ease toward 7.10% by year-end and reach 6.75% to 7.00% by March 2027.",
+          "source": "Economic Times",
+          "access": "Free",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms"
         },
         {
           "id": "qh-global-4",
-          "text": "Bruegel research assesses that Europe's post-2014 defence spending surge has primarily financed fragmented national stockpiles rather than integrated European procurement.",
-          "source": "Bruegel",
+          "text": "The Bank for International Settlements released updated consumer price index datasets tracking divergence in inflation trajectories across the US, Singapore, and Europe.",
+          "source": "BIS publications",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzNqVnJmU21PX0ZzdklWRDZuaUxtcnJ5UFFPaVYwRTExLW9fM201X3psYmczYTF2V1dJczVSZGpqMTVSdXh1dE5iYUJMOGJ3b0gxMFVySGtqd052YVJpRWRSYWJIZWtyTDBLemhyQUJhbUN0RWtpVWxETjY5dUdQVVZyTDBrV285SHVRNU5feXpPVE1zbTV3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01bnpId2NBeVpWSU5vVHJjbmZOa1dSLTh3UXZHV3d2V19FUkZMTDlSdHFqc0RjcEEtc0FOQ2pCR0ZRMnlxUkZrd3lBeGRJb2VtVjhQN0MyTVY4SU5ocS1xTWdWa1NDU00xQWRDeksyd2hndw?oc=5"
         },
         {
           "id": "qh-global-5",
-          "text": "The Bank of Japan submitted its Semiannual Currency and Monetary Control report to the Diet, reiterating commitment to gradual monetary normalization.",
-          "source": "Bank of Japan",
-          "access": "Free",
-          "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm"
+          "text": "The Bank of Japan and leading domestic commercial lenders accelerated joint pilots on tokenized deposit rails to counter stablecoin adoption across corporate settlement channels.",
+          "source": "Nikkei Asia",
+          "access": "Paywalled",
+          "url": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits"
         },
         {
           "id": "qh-global-6",
-          "text": "Odd Lots explores how strategic state expropriations of critical semiconductor and supply-chain assets are ushering in an aggressive era of Western state capitalism.",
-          "source": "Odd Lots",
-          "access": "Free",
-          "url": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism"
+          "text": "European lenders struggle to achieve cross-border consolidation scale as domestic banking protectionism hampers cross-border mergers across the eurozone.",
+          "source": "The Economist",
+          "access": "Paywalled",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up"
         },
         {
           "id": "qh-global-7",
-          "text": "Diplomatic leaders from the US, Ukraine, and Russia reached a preliminary agreement on a temporary holiday ceasefire, damping immediate geopolitical risk premiums.",
+          "text": "Diplomatic leaders arriving at the Miami G20 summit prepare for transactional policy declarations from the host nation as multilateral consensus goals fade.",
           "source": "FT",
           "access": "Paywalled",
-          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1"
         }
       ]
     },
@@ -1326,98 +1235,98 @@
       "id": "tech-ai",
       "spyLabel": "Tech & AI",
       "title": "Tech and AI",
-      "summary": "Nvidia is overhauling its overseas sales model towards rented compute following intense congressional scrutiny over chip smuggling, while the US Commerce Department imposed new export controls across quantum cryogenic and design technologies. Meanwhile, the physical expansion of artificial intelligence infrastructure is slamming into severe skilled-trades bottlenecks, and enterprise buyers are using multi-model software harnesses to push back against frontier AI pricing.",
+      "summary": "TSMC expanded its dominance of cutting-edge semiconductor fabrication to a record 74% market share, underscoring the widening structural gulf between Taiwan and global rivals even as memory chip spot prices hit cyclical resistance. Simultaneously, the physical limits of artificial intelligence scaling are migrating from compute silicon to terrestrial bottlenecks, with skilled trade shortages threatening US data centre delivery and export controls expanding into quantum cryogenic supply chains.",
       "cards": [
         {
           "id": "tech-ai-1",
-          "headline": "Nvidia Shifts to Hardware Rentals for Neoclouds Amid Export Scrutiny",
-          "body": "Nvidia has moved to halt outright sales of advanced AI accelerators to regional cloud providers, pivoting to a compute rental model where the chipmaker retains equipment ownership. The abrupt strategic overhaul follows chief executive Jensen Huang's contentious classified appearance before the US House Intelligence Committee, where lawmakers questioned the company over chip diversion to Chinese entities. The rental structure aims to tighten chain-of-custody tracking across global data centres while offering balance-sheet relief to debt-laden neoclouds.",
-          "theme": "Semiconductors & Geopolitics",
-          "source": "The Information",
-          "access": "Paywalled",
-          "url": "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis",
-          "soWhat": "Nvidia shifting from outright accelerator sales to rental contracts -> Neoclouds lose asset collateral needed to secure debt financing -> Hyperscalers consolidate enterprise workloads while specialised GPU leasing platforms gain leverage."
+          "headline": "TSMC captures record 74% foundry share as NAND spot prices stumble",
+          "body": "TrendForce data indicates TSMC widened its global semiconductor foundry dominance to an unprecedented 74% in the third quarter, further distancing Samsung and SMIC amid relentless hyperscale AI accelerator demand. However, signs of divergence across the broader semiconductor cycle are mounting: NAND flash wafer spot prices plunged over 20% within seven days and conventional DRAM contract gains narrowed, prompting major memory producers including Micron and SK Hynix to review forward capital expenditure budgets.",
+          "theme": "Semiconductors",
+          "source": "TrendForce",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80amFJZVJFZXdLRjF6OG1McEtmaS1taHRwelRxcHBkR0U4VEpEUUxPRm1YamlfUXY0eWJKZnd2ckVyU3VWUkpsUkZwQVN0allTMDJfeGs3ZHZXUV94RGZpeHNpeGRHRlVzUjRoS25OX0pnazA1aWFBVHdWLWZQOVE?oc=5",
+          "soWhat": "TSMC monopolises advanced packaging and sub-3nm yields -> Hyperscalers face unyielding silicon fabrication premiums while commodity flash memory margins collapse -> Custom ASIC designers (e.g., Broadcom, Marvell) outperform merchant memory chipmakers caught in sudden inventory corrections."
         },
         {
           "id": "tech-ai-2",
-          "headline": "US Imposes Export Controls on Quantum Cryptography and Cryogenics",
-          "body": "The US Department of Commerce has issued an interim final rule establishing export licensing mandates on four critical quantum technologies, targeting large-scale helium dilution refrigeration, quantum computer-aided design software, and precision optical equipment. The regulations are designed to prevent geopolitical adversaries from acquiring hardware capable of breaking modern public-key encryption standards. The move restricts tech transfers to non-allied destinations and accelerates the timeline for commercial quantum firms to establish domestic supply chains.",
-          "theme": "Quantum & National Security",
-          "source": "Reuters",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFp6WHRQUVpHU0Fxb3p5NmtnbWFIZzV4amUwZmVZWWxHa0g0dE51ZEhjT1gyamdwazNtT1Z1dmJTOWR1emxRa3FBczB2cU15bEFsaG43ZEltX2ZualU3Y2NZUTVjNmtmQlRyQ0ZVWmxYSTl0M2RUR01PMXpacXh6TDE0dDlUX2pQRkZLUzFJVEF4RWlfbHlqTlh1ME9FeTgyMUNXSm9BZFlQRGJzdWlrdG4tNFhQLTdSeXljWFYwbWE?oc=5",
-          "soWhat": "US Commerce Department mandates export licenses for quantum cryogenics and design tools -> Global research labs face severe delays accessing helium-dilution refrigeration hardware -> Pure-play post-quantum cryptography software developers win accelerated enterprise upgrade contracts ahead of physical machine rollouts."
-        },
-        {
-          "id": "tech-ai-3",
-          "headline": "Data Centre Buildouts Hit Wall as High-Voltage Electricians Run Scarce",
-          "body": "AI infrastructure deployment is colliding with an acute shortage of certified industrial electricians and substation technicians across major US utility corridors. The scarcity of specialized labor has driven dramatic wage premiums, with top technicians securing unprecedented compensation packages as developers race to energise multi-gigawatt campuses. Analysis indicates that labor availability, rather than capital or silicon supply, has emerged as the primary determinant of data centre completion timelines.",
-          "theme": "AI Infrastructure",
+          "headline": "Skilled labour deficits emerge as prime constraint on US data centre expansion",
+          "body": "Research from SemiAnalysis reveals that physical data centre construction across the United States is running into severe labour constraints, particularly among certified high-voltage electricians and industrial balance-of-plant specialists. With mega-campus deployments exceeding multi-gigawatt thresholds, regional wage premiums are spiking to record levels, causing capex per megawatt to escalate rapidly and pushing grid-connection delivery dates out by multiple quarters.",
+          "theme": "Data Centre Infrastructure",
           "source": "SemiAnalysis",
           "access": "Free",
           "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-          "soWhat": "Industrial electrician and substation labor shortages bottleneck data centre grid interconnections -> Energisation schedules for multi-gigawatt AI clusters slip by 12 to 18 months -> Off-site prefabricated modular power skid manufacturers win out over traditional on-site electrical contractors."
+          "soWhat": "Data centre capacity targets collide with fixed regional supplies of licensed high-voltage electricians -> Construction timetables face rolling 6- to 12-month commissioning slippages -> Prefabricated modular power-skid fabricators and turnkey industrial engineering groups gain massive pricing power over raw commercial property developers."
+        },
+        {
+          "id": "tech-ai-3",
+          "headline": "Nvidia pivots to accelerator leasing model to stabilise regional neoclouds",
+          "body": "Nvidia Chief Executive Jensen Huang announced the chipmaker will begin directly renting GPU hardware to selected regional cloud infrastructure providers rather than relying exclusively on outright sales. The business model pivot offers a vital financial buffer to capital-constrained 'neoclouds' that are struggling under heavy debt loads incurred to purchase high-end servers, while securing long-term utilisation for Nvidia's hardware fleet.",
+          "theme": "Enterprise AI",
+          "source": "The Information",
+          "access": "Paywalled",
+          "url": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
+          "soWhat": "Nvidia shifts from selling chips outright to leasing capacity -> Capital-starved second-tier cloud providers avoid near-term balance-sheet insolvency but forfeit infrastructure margin control -> Tier-two AI software developers gain cheaper short-term compute access while private debt funds financing legacy hardware take immediate collateral haircuts."
         },
         {
           "id": "tech-ai-4",
-          "headline": "OpenAI Lags Enterprise Sales Targets as Corporate Switching Harnesses Spread",
-          "body": "OpenAI missed its fourth-quarter enterprise product revenue target by 42%, according to leaked financial documentation, even as the lab unveiled GPT-6.3 Astra to address performance criticisms and delayed its consumer hardware ambitions. Enterprise adoption has shifted heavily towards model-agnostic routing harnesses, enabling corporations such as Visa and Block to rotate inference workloads between competing frontier models dynamically based on pricing and latency rather than locking into single-vendor APIs.",
-          "theme": "Enterprise AI",
-          "source": "WSJ",
-          "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
-          "soWhat": "OpenAI misses quarterly enterprise revenue targets by 42% as open-source and rival frontier models improve -> Corporate IT buyers adopt dynamic model harnesses to eliminate single-vendor switching costs -> Neutral API orchestration and inference routing platforms capture margins from proprietary frontier labs."
+          "headline": "Washington slaps sweeping export licensing rules on quantum computing hardware",
+          "body": "The US Department of Commerce has imposed comprehensive export controls on advanced quantum technologies, introducing mandatory licensing requirements for four critical hardware categories including sub-Kelvin helium dilution refrigeration units, specialised quantum electronic design automation (EDA) software, and precision optical components. The regulatory clampdown is calibrated to prevent strategic adversaries from developing quantum computers capable of cracking existing public-key cryptographic standards.",
+          "theme": "Tech Geopolitics",
+          "source": "Reuters",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFp6WHRQUVpHU0Fxb3p5NmtnbWFIZzV4amUwZmVZWWxHa0g0dE51ZEhjT1gyamdwazNtT1Z1dmJTOWR1emxRa3FBczB2cU15bEFsaG43ZEltX2ZualU3Y2NZUTVjNmtmQlRyQ0ZVWmxYSTl0M2RUR01PMXpacXh6TDE0dDlUX2pQRkZLUzFJVEF4RWlfbHlqTlh1ME9FeTgyMUNXSm9BZFlQRGJzdWlrdG4tNFhQLTdSeXljWFYwbWE?oc=5",
+          "soWhat": "Export restrictions cut off foreign access to Western cryogenic cooling and quantum EDA tools -> Non-aligned research labs are forced to abandon superconducting qubits for domestic optical or trapped-ion pathways -> Western cryogenic component suppliers lose near-term export volumes while enterprise Post-Quantum Cryptography (PQC) cybersecurity vendors see immediate enterprise procurement spikes."
         }
       ],
       "quickHits": [
         {
           "id": "qh-tech-ai-1",
-          "text": "Anthropic's open roles in life sciences, healthcare, and biosecurity have surged sixfold since March, overtaking OpenAI in biomedical talent recruitment.",
-          "source": "Epoch AI",
+          "text": "Anthropic is scheduled to join the Nasdaq 100 index on 21 December, marking a historic public index milestone for a pure-play AI foundation model creator.",
+          "source": "Reuters",
           "access": "Free",
-          "url": "https://epoch.ai/data-insights/anthropic-life-sciences-hiring"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5"
         },
         {
           "id": "qh-tech-ai-2",
-          "text": "TSMC expanded its pure-play foundry market share to a record 74% in the third quarter of 2026, lifting global top-10 foundry revenues to $60.94 billion.",
-          "source": "TrendForce",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wWWdjQ0hUQVdZY3hxR3hielN0NkswRFQzWGFlWHFzQmlYVERNeERRSjdaQ01udUViS1hpNXpUVldVV0dxb05qOE5hSlJNSnlJS1k2WEZ1ZXlkdXB2bTJxeWpEY2Myd3I5VWoxX0o5ay1jcEo0?oc=5"
+          "text": "Chinese frontier AI labs are systematically migrating advanced training workloads onto Huawei Ascend clusters as Washington drafts restrictions targeting remote cloud compute access.",
+          "source": "DigiTimes Asia",
+          "access": "Paywalled",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1hRUDQzVFVBUEhNbDlGWWtHeUVLNjdqUThsV0RIMTJSUWtYWVhKWnNoOGh3ektXdnhzM2o2Zkp4SV9rY2xmWUtqb1VOSkxkWk9FZlpBUkpaRjZIMmw0OFotYWJac3BqMzVrSU5oZmk4WVM3cTZDbDY2bUxmN2g2cktFYW5EM3V3NWV1MDFQcw?oc=5"
         },
         {
           "id": "qh-tech-ai-3",
-          "text": "France's PROQCIMA initiative selected cat-qubit startup Alice & Bob for Phase 2 of its national sovereign fault-tolerant quantum computing development programme.",
-          "source": "The Quantum Insider",
+          "text": "SMIC's co-founder acknowledged mainland China has fallen five to six years behind TSMC in cutting-edge fabrication due to lithography tool bottlenecks and strict equipment sanctions.",
+          "source": "TrendForce",
           "access": "Free",
-          "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82NUhHMDBwQ0ptTDFZZG1oRThjcUhLVlAyd0hMZTVRc0NUYUlTMzhvWDZ0N09CcEJ3TE9pRFYzUFJWdVVpNTJFRTRRWklNUEJVY3ZRN2N0SVZ5MzdmbG1xMC1LLWppMlAyWmVsTjEtc2ZEUUltLVE?oc=5"
         },
         {
           "id": "qh-tech-ai-4",
-          "text": "Teradyne Robotics initiated patent litigation against Shenzhen Dobot and its European distributors over core collaborative robotics intellectual property.",
-          "source": "The Robot Report",
+          "text": "Prime Minister Anthony Albanese confirmed he will press global AI technology executives to deploy defensive countermeasures against a widening surge of automated cyber attacks striking Australian banks and retailers.",
+          "source": "ABC News",
           "access": "Free",
-          "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"
+          "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938"
         },
         {
           "id": "qh-tech-ai-5",
-          "text": "Anthropic will enter the Nasdaq 100 on 21 December while cloud infrastructure provider CoreWeave exits, marking a shift towards public AI model leaders over capital-heavy neo-infrastructure.",
+          "text": "Samsung Electronics is weighing a 300 billion won ($226 million) equity investment in domestic chip designer Rebellions to fast-track proprietary neural processing unit development.",
           "source": "Bloomberg",
           "access": "Paywalled",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says"
         },
         {
           "id": "qh-tech-ai-6",
-          "text": "Ex-SpaceX engineers raised $320 million for Karman to deploy 10-megawatt heat pumps capable of reducing AI data centre cooling energy consumption by 10%.",
-          "source": "TechCrunch",
-          "access": "Free",
-          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+          "text": "Micron began shipping automotive-grade LPDDR6 memory samples, providing the bandwidth necessary for next-generation on-device physical AI and autonomous driving compute stacks.",
+          "source": "DigiTimes Asia",
+          "access": "Paywalled",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ21lTXJQckZqYllDMmEtaUs2NDgtV2JUVVZYY29hQ0FLZUJvQmpldy16dlhRNE9ENG1RaGRxaE9aUGRQaS02VGxHWVNuYVpTUFljSy1XTHloaFBnSWREX0pTUXh4Q093blRGUWZpaFZrV2tVTFBaSkVPM1BYVEx5ZDQtSFlUNmFsTExibW9TQ1k4RU1WdWdtU2h6UU81bmhTdzBN?oc=5"
         },
         {
           "id": "qh-tech-ai-7",
-          "text": "Stratechery evaluates how tighter US semiconductor controls force a restructuring of platform gatekeeping and test the bounds of global chip auditing.",
-          "source": "Stratechery",
+          "text": "Former safety personnel from OpenAI and Anthropic are petitioning lawmakers to establish binding statutory limits on frontier model capabilities, citing commercial pressure compromising internal safety protocols.",
+          "source": "TechCrunch",
           "access": "Free",
-          "url": "https://stratechery.com/2026/apple-apps-and-ai/"
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
         }
       ]
     },
@@ -1425,98 +1334,98 @@
       "id": "defence",
       "spyLabel": "Defence",
       "title": "Defence, industry and geopolitics",
-      "summary": "Severe cyberattacks targeting Australia's grocery and logistics networks have spurred emergency reassessments of national economic resilience and critical infrastructure protection. Internationally, the Pentagon has committed US$606 million to autonomous combat logistics, while suspected industrial sabotage at a major Serbian munitions plant has further tightened European ammunition replenishment pipelines.",
+      "summary": "Legislative funding stopgaps in Washington have protected advanced defence artificial intelligence and naval construction programmes even as global munitions supply lines suffer acute shocks. Deadly explosions at a premier Serbian propellant complex and aggressive Saudi Arabian market purchases have intensified international competition for artillery ammunition, forcing Western militaries to confront severe physical ordnance shortages alongside classified cyber warfare updates.",
       "cards": [
         {
           "id": "defence-1",
-          "headline": "Cyber Disruptions Paralyse Australian Supply Chains, Forcing Resilience Overhaul",
-          "body": "Prolonged cyber incidents disabling online logistics at Woolworths and Australia Post have drained supermarket shelves across major Australian cities two weeks before Christmas, prompting calls from business and national security experts for households to prepare for systemic digital outages. The severity of the disruption has forced Canberra to reconsider emergency civil defence doctrines, with intelligence agencies treating coordinated cyber operations against civilian commercial distribution as active grey-zone coercion.",
-          "theme": "Critical Infrastructure",
-          "source": "AFR",
-          "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRHkzZ1RnWDFnTVNMeXZTeVRwdFJJQkRDRGJ1aU11S1NveUlqNUY3Mld1bGd2LW1lSUxSOEJMSzFudnlXdDZqX2hyaVdzWXMtdEdMbTY4SW54d1NtTFdyMk5Pak9ZUkpDQUJIcEQ5RmxxRVZLM293UFBWMk9YR2pDWjRNM2MzV0RVZmE2ZGdEZ3FyTWdIQmVnSGd0UURuaEdDUXE4Mg?oc=5",
-          "soWhat": "Sustained cyberattacks paralyse retail and postal logistics networks -> Centralised just-in-time delivery systems collapse under digital friction -> Offline-first enterprise inventory architectures and sovereign air-gapped logistics providers win emergency budget allocations."
+          "headline": "Senate passes funding stopgap ring-fencing DoD AI and naval shipbuilding",
+          "body": "The US Senate averted a looming federal government shutdown by passing a continuing resolution that preserves funding for core military priorities, specifically safeguarding emergency capital allocations for Pentagon autonomous systems, software integration, and naval fleet expansion. While standard federal agency budgets face spending freezes under the stopgap measure, defence lawmakers ensured continuity for autonomous uncrewed maritime surface vessels and next-generation nuclear submarine construction lines.",
+          "theme": "Defence Budgets",
+          "source": "Breaking Defense",
+          "access": "Free",
+          "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+          "soWhat": "Stopgap budget rules freeze broad procurement while exempting naval and autonomous programmes -> Legacy armoured vehicle modernisation faces funding delays -> Defence software integration primes and naval yards (e.g., General Dynamics, Huntington Ingalls) sustain cash flows relative to traditional land-system contractors."
         },
         {
           "id": "defence-2",
-          "headline": "US Army Awards $606 Million to Carnegie Robotics for Autonomous Transport Fleet",
-          "body": "The US Army has awarded a US$606 million production contract to Carnegie Robotics for its Autonomy Transport Vehicle System, representing the service's first full-scale procurement of self-driving combat logistics platforms. The system retrofits tactical transport vehicles with autonomous navigation to move forward supply pallets without exposed human drivers. The fielding addresses acute manpower shortfalls while mitigating casualty risks posed by pervasive first-person-view drone strikes against logistics corridors.",
-          "theme": "Autonomous Systems",
-          "source": "Breaking Defense",
-          "access": "Free",
-          "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
-          "soWhat": "US Army awards US$606 million for unmanned ground logistics vehicles -> Frontline drone swarms make crewed resupply convoys unviable amid acute military recruitment deficits -> Ruggedised autonomous navigation software and off-road sensor kit integrators capture expanding ground vehicle modernization budgets."
+          "headline": "Lethal blasts at Serbian munitions facility disrupt European propellant supply",
+          "body": "A catastrophic sequence of explosions at the Baric explosives manufacturing hub near Belgrade killed at least 13 workers and injured nearly 2,000, triggering an emergency security overhaul across regional industrial sites. The facility serves as one of Eastern Europe's most indispensable non-NATO producers of artillery propellants, nitrocellulose, and legacy Soviet-calibre ammunition, dealing an immediate blow to allied stockpiling initiatives and contract pipelines across the continent.",
+          "theme": "Munitions Supply",
+          "source": "FT",
+          "access": "Paywalled",
+          "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+          "soWhat": "Explosions take Baric's chemical propellant and casing production offline -> European ammunition consortiums face widened bottlenecks in sourcing intermediate chemical energetics -> Western propellant producers (such as Rheinmetall and Chemring) capture increased pricing leverage as artillery delivery backlogs push out to multi-year horizons."
         },
         {
           "id": "defence-3",
-          "headline": "Deadly Blasts at Serbian Ammunition Facility Deepen European Munitions Crisis",
-          "body": "Multiple catastrophic explosions ripped through a primary explosives and artillery plant near Belgrade, killing workers, injuring over 1,000, and forcing widespread community evacuations as Serbian officials opened a formal investigation into foreign sabotage. The complex represents a pivotal production node for 155mm propellant and artillery charges supplied to European partners, threatening to worsen an already strained Western munition supply chain contested by competing Ukrainian and Middle Eastern buyers.",
-          "theme": "Defence Supply Chains",
-          "source": "FT",
-          "access": "Paywalled",
-          "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
-          "soWhat": "Deadly explosions dismantle Serbia's primary ammunition and propellant production facility -> European shell replenishment programs face severe domestic energetic material shortfalls -> Non-NATO artillery producers and specialised chemical feedstock synthesizers secure multi-year pricing power."
+          "headline": "Pentagon signs off on classified cyber strategy to counter automated threats",
+          "body": "The Department of Defense has approved a classified overhaul of its national cyber strategy, representing the Pentagon's first top-to-bottom doctrine revision since 2023. Sources indicate the new framework formally codifies preemptive cyber offensive operations designed to neutralise hostile automated botnets and synthetic targeting architectures before they can disrupt civilian energy grids, port operations, or military command-and-control networks.",
+          "theme": "Cyber Warfare",
+          "source": "Defense One",
+          "access": "Free",
+          "url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+          "soWhat": "Pentagon doctrine pivots toward offensive preemption against autonomous state cyber threats -> Critical infrastructure operators face stringent, mandatory kinetic-grade cryptographic compliance mandates -> Government-accredited defence cybersecurity contractors capture expanding classified integration budgets at the expense of commercial-grade IT vendors."
         },
         {
           "id": "defence-4",
-          "headline": "Australian Industry Delivers First Virginia-Class Submarine Component Under AUKUS",
-          "body": "Australian manufacturers have delivered the first locally produced mechanical component destined for the US Virginia-class nuclear-powered attack submarine production line. The milestone coincided with the Australian Department of Defence unveiling its Defence Innovation, Science and Technology Strategy 2026, which establishes fast-tracked funding streams for domestic precision engineering companies seeking qualification into AUKUS Pillar I and II global supply networks.",
-          "theme": "AUKUS & Sovereign Industry",
-          "source": "Australian Defence Magazine",
+          "headline": "Saudi artillery buying spree strains European munitions procurement pipelines",
+          "body": "Ukrainian defence manufacturers warned that Saudi Arabia is actively sweeping available global spot supply in artillery ammunition and raw chemical charges, outbidding Western assistance funds to fortify its own stockpiles amid heightened Middle Eastern tensions. The kingdom's aggressive sovereign cash procurement has cleared out secondary merchant channels in Eastern Europe and Asia, significantly inflating unit costs for 155mm and 152mm shells.",
+          "theme": "Arms Procurement",
+          "source": "The War Zone",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTJSVWoycGZERXZuSTNvb1gzRnVtS3YxNXVGdHlrcnE1QW9maS14UlB5ZVgwQ0xaYWs4WG5Na19MSFJFY0NCN1F4Z3UwQnd5ZDNyX3RSX1owYW1ublFxR0hqcEg5R0hkcmcxSTJZS0d5U0hnbFF4QnI3MHpWNThNUmx0alFxaGhabzR6N3hid096RF9NV2NreVhGT29pN0l1YlhvXzd2MmZmMC16cmRtekQ4RVpZUzJ5YVE?oc=5",
-          "soWhat": "Australian industry delivers its first submarine component for the US Virginia-class supply line -> Strict nuclear-grade ITAR compliance requirements filter out commercial manufacturing competitors -> Precision sovereign metallurgy specialists and certified defense engineering shops lock in decades of allied naval lifecycle work."
+          "url": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
+          "soWhat": "Riyadh deploys liquid sovereign cash to outbid multinational procurement pools -> Global merchant artillery inventories dry up for attrition warfare in Eastern Europe -> Independent ammunition manufacturers across South Korea and Eastern Europe secure premium cash-upfront contracts while Western aid budgets suffer diminished purchasing power."
         }
       ],
       "quickHits": [
         {
           "id": "qh-defence-1",
-          "text": "Ukraine has equipped its Flamingo cruise missiles with terminal TV guidance and optical datalinks, demonstrating high-precision kinetic strikes against the Kerch Bridge.",
-          "source": "ASPI The Strategist",
+          "text": "Lowy Institute analysis warns Beijing that perceived American diplomatic restraint can rapidly invert into decisive military intervention if tested by force in the Indo-Pacific, drawing parallels to the 1982 Falklands conflict.",
+          "source": "Lowy Institute",
           "access": "Free",
-          "url": "https://www.aspistrategist.org.au/a-monster-fpv-ukraine-puts-tv-guidance-in-the-mighty-flamingo-cruise-missile/"
+          "url": "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding"
         },
         {
           "id": "qh-defence-2",
-          "text": "European regulations requiring traceable, green critical mineral supply chains are running up against Chinese capital control of Indonesian nickel refining.",
-          "source": "Lowy Institute",
+          "text": "ChinaTalk cautions against the 'Maginot Trap of Nuclear AI', arguing that hyper-focusing on hypothetical autonomous launch doomsday scenarios obscures the more immediate danger of human operational miscalculation during crises.",
+          "source": "ChinaTalk",
           "access": "Free",
-          "url": "https://www.lowyinstitute.org/the-interpreter/europe-s-hopes-for-clean-supply-chains-collides-with-indonesia-s-nickel"
+          "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai"
         },
         {
           "id": "qh-defence-3",
-          "text": "The British Army will pair Anduril's autonomous wingman drones with AH-64E Apache gunships under Project Nyx to provide standoff reconnaissance in hostile airspace.",
-          "source": "Defence Connect",
+          "text": "U.S. Space Command Commander Gen. Stephen Whiting highlighted accelerating orbital congestion and the urgent fielding of dedicated counter-space capabilities during a keynote address on space warfare.",
+          "source": "CSIS",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVBuajVYTGtqckY3dTJNTlZwVVA2b3VoNjFlUlhwVFI3NW5TMjJFRFBfS3gwX0Nad3NxX1FPbm0yNGIxQXZiTEYzWjFFLU1PVkNaeWNQZnd5X0JwLTlEX3kwdmhPa1JvSEpRMnQyU0l6VlFJdkd6V3djM1R5ZF9aRm1ZNEtFODl2OWQtMjZoWXh2MGx3VERPOXVWTzlTLUxDV0VqdzBOaGJXYV9uUHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWVR0bl9JZXB5UThzdXN4VERLSk04eHBzQndSVDdnbDA1aDRaZndaaS1FZEdQeWlnb2phTHZlTTNRVndIaVItZjlLTzFzb3RNVVhNNms0cG4yNy1UQXZZM0VNSFFGV2EzeC05TnIyblZISUEtY2ZrNTFSX3ROVlYyamVScWVRVjN0ZlhxYUdHRG9vOEJTcmJldXRlWjJaNXllZWtMeFlmTTh4MFkyWW5JN2dnUQ?oc=5"
         },
         {
           "id": "qh-defence-4",
-          "text": "Aggressive Saudi Arabian artillery shell purchases to counter regional Houthi threats are draining international spot markets, intensifying ammunition bottlenecks for Ukraine.",
-          "source": "The War Zone",
+          "text": "ASX-listed Innovaero secured an Australian Commonwealth UAS Test Facility grant alongside sales pipeline expansion for its sovereign uncrewed aerial tactical systems.",
+          "source": "ASX company announcements",
           "access": "Free",
-          "url": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns"
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177906"
         },
         {
           "id": "qh-defence-5",
-          "text": "Iran has threatened a two-year Strait of Hormuz transit ban for any commercial vessel docking at an Israeli port from 1 January, escalating Persian Gulf shipping risks.",
-          "source": "Splash247",
+          "text": "The Australian Defence Force deployed C-130J Hercules aircraft to Andersen Air Force Base in Guam to join multinational partner nations in conducting Operation Christmas Drop 26 across Micronesia.",
+          "source": "Australian Defence Force",
           "access": "Free",
-          "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFVZZjM3eE9odV90NmozSHZxZUVoVFFGVTc5OFFCTjlvNVVLaGNqRGdpV2k4RmZRc09KekEweC1kUXgzZEdkLWVZNHgtZU1DNTcxeXFyVUttRkZKcmxCYXFpb0V0eml2aUVHWlgxcDJnX2s5dDVMaXRVMDVxY0RTT3NIaFpTSUhLQjI4c3J3Rk1VZjZqTzlUaklseWRyRFA0azVvcjNLSlVIR21LU0twRUFHemNacWpLWGYzQTlfSQ?oc=5"
         },
         {
           "id": "qh-defence-6",
-          "text": "China's military academies are seeing rising exam score cutoffs as top high school science and engineering students increasingly favor PLA technical officer tracks.",
-          "source": "ChinaTalk",
+          "text": "Saudi Defence Minister Prince Khalid bin Salman travelled to Miami ahead of the G20 summit to urge President Donald Trump to de-escalate kinetic strike planning against Iran.",
+          "source": "Axios",
           "access": "Free",
-          "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens"
+          "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
         },
         {
           "id": "qh-defence-7",
-          "text": "A tactical critique of US naval architecture contends that fleet survivability against Chinese anti-ship ballistic missiles requires trading multi-role frigate complexity for distributed magazine depth and low signatures.",
-          "source": "War on the Rocks",
+          "text": "The Space Development Agency confirmed plans to expand the Proliferated Warfighter Space Architecture, preparing serial launches of tactical data transport satellites.",
+          "source": "SpaceNews",
           "access": "Free",
-          "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/"
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
         }
       ]
     },
@@ -1524,98 +1433,91 @@
       "id": "energy",
       "spyLabel": "Energy",
       "title": "Energy",
-      "summary": "Power grids face severe friction as ballooning artificial intelligence load forecasts collide with transmission buildout lags and regulatory pushback. In Australia, federal policy recalibrations are shifting capital towards core pumped hydro while state-level market interventions complicate capacity schemes, as European nuclear commits to long-cycle capital expenditure.",
+      "summary": "Global liquefied natural gas project sanctioning is accelerating across Australasia and Africa just as geopolitical risk premia ease on crude benchmarks. Domestically, community backlash against Renewable Energy Zone infrastructure is testing transmission delivery timelines, while power markets grapple with surging data-centre load and summer demand peaks.",
       "cards": [
         {
           "id": "energy-1",
-          "headline": "ERCOT Audit Reveals Vast Speculative Queue as Texas Data-Centre Power Demand Doubles",
-          "body": "The Electric Reliability Council of Texas (ERCOT) released an audit showing that Texas power demand could double by 2032, driven heavily by proposed data-centre interconnections. However, ERCOT disqualified 18 prospective projects after uncovering that the majority of planned facilities possessed no contracted end-use customer, exposing a massive volume of speculative 'phantom' capacity tying up transmission queues.",
-          "theme": "Grid Constraints & AI",
-          "source": "Utility Dive",
+          "headline": "ExxonMobil Prepares Final Approvals for Multi-Billion Dollar Mozambique and PNG LNG Projects",
+          "body": "ExxonMobil is advancing toward final investment decisions on two premier LNG export facilities in Mozambique and Papua New Guinea, according to reports. The Papua LNG venture alongside TotalEnergies targets roughly 5.4 million tonnes per annum, while the Rovuma LNG development in Mozambique aims to unlock deepwater gas reserves after years of regional security delays. The parallel progress highlights supermajor conviction in long-term Asian gas demand despite intermediate global liquefaction capacity additions.",
+          "theme": "Upstream LNG",
+          "source": "Reuters",
           "access": "Free",
-          "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
-          "soWhat": "Speculative data-centre interconnection filings clog grid study queues -> Transmission operators implement strict proof-of-customer hurdles and steep non-refundable connection deposits -> Well-capitalised hyperscalers with direct off-take balance sheets crowd out independent, speculative real-estate developers."
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
+          "soWhat": "Mega-project capital commitments -> Long-lead engineering and offshore procurement capacity locks out emerging developers -> Established Asian LNG off-takers secure flexible multi-decade baseload over spot exposed buyers."
         },
         {
           "id": "energy-2",
-          "headline": "EDF Board Reaches Final Investment Decision on Six EPR2 Nuclear Reactors in France",
-          "body": "The board of directors at Électricité de France (EDF) unanimously approved the final investment decision (FID) for the construction of three pairs of EPR2 nuclear reactors across the Penly, Gravelines, and Bugey sites. The monumental capital programme represents the cornerstone of France's long-term energy sovereignty strategy, committing tens of billions of euros to baseload atomic generation over the next two decades.",
-          "theme": "Nuclear Resurgence",
-          "source": "World Nuclear News",
+          "headline": "Community Pushback Against NSW Renewable Energy Zone Lines Stalls Grid Transition Timelines",
+          "body": "The proposed 500kV transmission corridor linking the Central-West Orana Renewable Energy Zone (REZ) has generated 632 formal public submissions, predominantly opposing proposed overhead alignments. Regional landowners and local councils have cited agricultural disruption, bushfire risk, and land fragmentation, calling for route scrapping or costly undergrounding. The friction underscores widening planning bottlenecks across the National Electricity Market (NEM) as developers attempt to connect gigawatt-scale wind and solar assets.",
+          "theme": "Grid Transmission",
+          "source": "RenewEconomy",
           "access": "Free",
-          "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
-          "soWhat": "France commits sovereign balance-sheet scale to six new EPR2 units -> Heavy civil construction and specialised nuclear forging supply chains face multi-year component backlogs -> Tier-1 European heavy-engineering suppliers lock in decade-long order books at the expense of competing non-nuclear infrastructure projects."
+          "url": "https://reneweconomy.com.au/rez-transmission-line-attracts-632-submissions-mostly-from-opponents-who-want-it-scrapped/?utm_source=rss&utm_medium=rss&utm_campaign=rez-transmission-line-attracts-632-submissions-mostly-from-opponents-who-want-it-scrapped",
+          "soWhat": "Planning objections escalate route assessment periods -> Capital connection delays strand upstream solar and wind assets -> Existing coal-fired generators secure higher dispatch margins and extended life extensions."
         },
         {
           "id": "energy-3",
-          "headline": "Canberra Directs $7 Billion into Snowy Hydro as Federal Capacity Investment Scheme Recalibrates",
-          "body": "The Australian federal government has committed an additional $7 billion in equity funding to Snowy Hydro to secure the completion of the expanded 2.2 GW Snowy 2.0 pumped hydro project. Simultaneously, Canberra was forced to schedule an extra Capacity Investment Scheme (CIS) tender after Queensland's newly elected LNP government vetoed proposed wholesale market mechanisms, underscoring growing friction between federal decarbonisation milestones and state political shifts.",
-          "theme": "Australian Energy Policy",
-          "source": "RenewEconomy",
-          "access": "Free",
-          "url": "https://reneweconomy.com.au/labor-pumps-7-billion-into-snowy-hydro-books-savings-from-solar-thermal-project-unused-cis/",
-          "soWhat": "Queensland vetoes federal market integration mechanisms -> Canberra shifts capital deployment towards wholly owned assets like Snowy 2.0 and standalone bilateral tenders -> Private renewable developers outside Queensland gain accelerated access to CIS underwrite tranches while Queensland merchant solar faces heightened curtailment risks."
+          "headline": "Iraq Reaffirms OPEC Membership Amid Protracted Export Quota Impasse",
+          "body": "Baghdad has confirmed it will remain within the OPEC fold despite intense disagreements over production ceilings and its push to monetise expanded northern and southern extraction capacity. Iraqi oil officials confirmed that ongoing negotiations seek higher baseline export allowances to support state budgets strained by reconstruction outlays. The tension highlights internal strains within the OPEC+ alliance as member states balance fiscal requirements against collective production discipline.",
+          "theme": "OPEC+ Dynamics",
+          "source": "Bloomberg",
+          "access": "Paywalled",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
+          "soWhat": "Baghdad preserves nominal OPEC unity -> Enforcement cracks permit covert incremental volume flows into Mediterranean markets -> Non-OPEC producers in the Americas capture marginal spot sales while Gulf states absorb market share loss."
         },
         {
           "id": "energy-4",
-          "headline": "IEA Warns AI and Clean Tech Demand Mask Global Downstream Oil Headwinds in December Report",
-          "body": "The International Energy Agency (IEA) released its December 2026 Oil Market Report, projecting global supply surpluses heading into 2027 despite Middle East tanker route tensions. While accelerated clean technology adoption and rapid electric vehicle uptake in Europe and Asia are muting transport fuel demand growth, surging power demand from computational infrastructure is driving divergent regional utility gas consumption.",
-          "theme": "Global Oil Markets",
-          "source": "IEA news",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
-          "soWhat": "Transport fuel demand plateaus faster than refinery adjustments -> Refining margins for distillate and gasoline compress internationally -> Diversified upstream operators with dedicated petrochemical or domestic gas integration outperform pure-play downstream refiners."
+          "headline": "PJM Power Grid Struggles Under AI Data Centre Load as Congestion Prices Surge",
+          "body": "The PJM Interconnection, serving 65 million consumers across 13 US eastern states, is facing record capacity constraints driven by hyperscale artificial intelligence data centre buildouts in Northern Virginia. Capacity auction clearing prices have climbed sharply as legacy coal plant retirements outpace grid connections for replacement generation. Regional regulators and industrial consumers warn that rising reliability riders and congestion surcharges will materially elevate retail power bills over the next three regulatory cycles.",
+          "theme": "Grid Reliability",
+          "source": "NYT",
+          "access": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+          "soWhat": "Hyperscale compute demand outstrips queue clearance -> Grid operators face reserve margin deficits -> Behind-the-meter generation operators and natural gas turbine suppliers gain decisive pricing power over regional utilities."
         }
       ],
       "quickHits": [
         {
           "id": "qh-energy-1",
-          "text": "The Dutch cabinet named the seaport town of Terneuzen in Zeeland as its preferred site for two large commercial nuclear power plants.",
-          "source": "World Nuclear News",
+          "text": "The IEA convened technical working groups in Paris to draft unified security frameworks for electricity systems managing intermittent inverter-based resources.",
+          "source": "IEA news",
           "access": "Free",
-          "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DTEV6a3JxRnotLUVMd1RhRU9SQ0Q4RVA0WVRVVDJEZVFTaVNsUW4xM0tpOXRIalFYWkVrZFRsVDMtc2xtcGRSWnpndnVmNWtyR2k0Q0N1R3dwMTREaXFzRGxQRktJZUtoV19GRFJaeFZ2X0ZM?oc=5"
         },
         {
           "id": "qh-energy-2",
-          "text": "Italy's Prime Minister Giorgia Meloni led resistance against expanding the EU carbon emissions trading system to transport and heating sectors.",
-          "source": "FT",
-          "access": "Paywalled",
-          "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1"
+          "text": "AEMO issued market notices outlining summer operational readiness and contingency reserves as eastern states enter extreme temperature cycles.",
+          "source": "AEMO media releases",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcW9aNm9SUHVQVi1TVUZZa2pUSkVWbnNXMEJVN0lTWDRfN0ZjQVNOZUY3Wml1NXMyS0J3RUJxckp5Y0JycjdsTjlrejdRbnQ3aW16S1d4YUFMQUEtbWhfX1BKWEtKVThLYUxEaWFLUmNORTAwM3ctSnZNVjQyMXJyN21qVEY5Rlc5Z3dwYk5LNnJ0YU5hMmpQa1YwUzItcTZDbElxQ2dIc29mVWRyX19XVHcydlBQbWtrdUtkVTAxOXY5ak9PTXctMmppM01IQmVQVG9IWklqWGs4RUF2RlpGQllFV3NqRDJwdFVz?oc=5"
         },
         {
           "id": "qh-energy-3",
-          "text": "New York Power Authority unveiled a draft strategic plan proposing 3.8 GW of clean energy projects, prioritising 2.8 GW of utility-scale battery energy storage.",
-          "source": "Energy-Storage.news",
+          "text": "Hazer Group secured a $7.3 million placement to fast-track its commercial low-emission graphite and hydrogen production facility.",
+          "source": "ASX company announcements",
           "access": "Free",
-          "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/"
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177794"
         },
         {
           "id": "qh-energy-4",
-          "text": "PJM Interconnection faces escalating grid congestion and clearing price spikes as hyperscale data-centre connections outpace new thermal and clean capacity additions.",
-          "source": "NYT",
-          "access": "NYT",
-          "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html"
+          "text": "Colombia's state oil group Ecopetrol concluded an agreement to assess production across 10 Venezuelan oil fields as bilateral commercial ties deepen.",
+          "source": "Reuters",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmpHSldON1NLMDlRSzlUNndpS0hXSnFXUlhjRWk4RW43c0F0enJBa0hkNVp4NzJvU1FXdU8zTzJ3c1dRbWFjbGpzTy0yNXMwRDRKcllwMTF5emdCcDFlN2JEY1EtTzl3YW5nQkFYZE1fWVVwZ1VGd3B2Y2pvNzhUcm9kZUlvWFBmaGhTWF9lckJPNnN2Z0psQ3ZzaDR1MFF2OUtFeU1hNkNsaXBoay0tekZkS1ljcmgyMnNlOFNnMA?oc=5"
         },
         {
           "id": "qh-energy-5",
-          "text": "First generation flowed from the 400 MW Uungula wind farm in New South Wales, marking the first new wind facility connected in the state in four years.",
+          "text": "Australian battery rebate complaints represented less than 1% of total installs, dampening calls to restrict consumer subsidies.",
           "source": "RenewEconomy",
           "access": "Free",
-          "url": "https://reneweconomy.com.au/first-power-flows-from-biggest-wind-project-to-be-built-in-australias-most-coal-dependent-grid/"
+          "url": "https://reneweconomy.com.au/regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs/?utm_source=rss&utm_medium=rss&utm_campaign=regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs"
         },
         {
           "id": "qh-energy-6",
-          "text": "Battery electric passenger vehicles officially outsold pure petrol cars across the European Union over the trailing 12 months, spurred by volatile retail fuel pump prices.",
-          "source": "Canary Media",
+          "text": "Tesla expanded its Australian charging footprint into Far North Queensland with high-speed stalls priced from 32c per kilowatt-hour.",
+          "source": "The Driven (AU EVs)",
           "access": "Free",
-          "url": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise"
-        },
-        {
-          "id": "qh-energy-7",
-          "text": "CATL inaugurated a 6.9 GWh lithium battery cell facility in Indonesia to feed Southeast Asian EV manufacturing hubs and domestic stationary storage projects.",
-          "source": "Energy-Storage.news",
-          "access": "Free",
-          "url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/"
+          "url": "https://thedriven.io/2026/12/12/tesla-opens-its-most-northern-supercharger-in-australia-priced-from-32c-kwh/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-opens-its-most-northern-supercharger-in-australia-priced-from-32c-kwh"
         }
       ]
     },
@@ -1623,85 +1525,91 @@
       "id": "commodities",
       "spyLabel": "Commodities",
       "title": "Commodities",
-      "summary": "Resource nationalism and sovereign reserve accumulation are reshaping base metals and bullion flows. Glencore has fully exited its debt-laden New Caledonian nickel venture, while sovereign buyers and national pension pools continue diversifying away from fiat holdings into physical precious metals and critical processing hubs.",
+      "summary": "Mining heavyweights and chemical majors are finalising downstream battery metal partnerships, while thermal coal producers consolidate ownership in tier-one assets. Concurrently, agricultural trade deals between Canada and India and resource arbitration in the Americas signal evolving cross-border commodity alliances.",
       "cards": [
         {
           "id": "commodities-1",
-          "headline": "Glencore Sells Koniambo Nickel Stake for $1 and Forgives $16 Billion Debt",
-          "body": "Swiss commodities giant Glencore finalised the disposal of its 49 per cent stake in the Koniambo Nickel operation in New Caledonia to local majority owner SMSP for a nominal consideration of $1. As part of the definitive exit agreement, Glencore wrote off roughly $16 billion in historical debt obligations, bringing a definitive end to its costly involvement in the idled, high-cost pyrometallurgical processing asset.",
-          "theme": "Base Metals Restructuring",
-          "source": "Mining.com",
+          "headline": "Mineral Resources and POSCO Complete Lithium Joint Venture Integration",
+          "body": "Mineral Resources (ASX: MIN) has finalised the formal execution of its downstream lithium processing partnership with South Korea’s POSCO Holdings. The transaction binds joint development rights across Western Australian spodumene concentrate streams and downstream conversion assets designed to supply Western electric vehicle supply chains compliant with US tax credit standards. MinRes shares gained as the structure provides guaranteed downstream take-or-pay mechanisms against spot market lithium hydroxide volatility.",
+          "theme": "Battery Metals",
+          "source": "ASX company announcements",
           "access": "Free",
-          "url": "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1/",
-          "soWhat": "Glencore surrenders Koniambo and forgives $16 billion in legacy project debt -> High-cost ferronickel supply remains sterilised without massive state operational subsidies -> Low-cost Indonesian HPAL producers consolidate unassailable pricing power over global class-1 and class-2 nickel supply."
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177878",
+          "soWhat": "Long-term tolling arrangements close -> Open-market spodumene supply shrinks -> Unhedged merchant converters face tighter processing margins while battery cell manufacturers secure verified provenance."
         },
         {
           "id": "commodities-2",
-          "headline": "Whitehaven Coal Acquires Remaining Narrabri Interest for $100 Million",
-          "body": "Whitehaven Coal (ASX: WHC) entered a binding agreement to acquire an additional 7.5 per cent joint venture interest in the Narrabri underground metallurgical and thermal coal mine from Korean partner Daewoo E&P for $100 million. The buyout consolidates Whitehaven's ownership of the Tier-1 Narrabri asset to 85 per cent, bolstering its long-term low-cost production profile across high-energy thermal and PCI coal markets.",
-          "theme": "Australian Mining M&A",
-          "source": "ASX company announcements",
+          "headline": "Whitehaven Coal Consolidates Ownership with Narrabri Mine 7.5% Stake Buyout",
+          "body": "Whitehaven Coal (ASX: WHC) has agreed to acquire an additional 7.5% stake in the Narrabri underground coal mine in New South Wales from minority joint venture partner J-Power. The transaction elevates Whitehaven's operating stake, simplifying corporate overhead and maximising cash extraction from high-CV thermal and pulverised coal injection (PCI) products. The acquisition reflects continued cash generation by thermal coal operators who are prioritising incremental equity in existing assets over greenfield mine exploration.",
+          "theme": "Bulk Commodities",
+          "source": "CommBank economic insights",
           "access": "Free",
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177894",
-          "soWhat": "Foreign partners exit minority joint venture stakes in Tier-1 Australian coal basins -> Capital constraints prevent new greenfield project financing -> Established domestic operators with unhedged cash flows expand per-share equity volumes at accretive single-digit cash-flow multiples."
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/nvidia-ai-stocks-drag-wall-street-lower-tesla-tumbles.html",
+          "soWhat": "JV buyouts concentrate project cash flows -> Greenfield development restrictions cap global thermal coal supply -> Low-cost incumbent operators harvest superior dividend yields while debt funding retreats."
         },
         {
           "id": "commodities-3",
-          "headline": "Texas Comptroller Taps Sovereign Rainy Day Fund for $500 Million Physical Gold Allocation",
-          "body": "The Texas Comptroller of Public Accounts authorised an unprecedented $500 million purchase of physical gold bullion using state rainy-day reserves, explicitly citing the debasement of the US dollar and fiscal instability. The allocation represents the largest direct physical gold acquisition by a US state treasury in modern history, echoing structural bullion accumulation by non-aligned central banks.",
-          "theme": "Precious Metals & De-Dollarisation",
-          "source": "Mining.com",
+          "headline": "Gold Reserve Sues for $1.2B Alleges US Pressure Over Collapsed Venezuelan Mining Pact",
+          "body": "Canadian miner Gold Reserve has initiated a $1.2 billion lawsuit alleging that improper US diplomatic and Treasury sanctions pressure derailed its Siembra Minera gold and copper venture with Caracas. The legal action asserts that unilateral foreign policy interventions breached bilateral investment treaty protections by stripping the firm of mineral concession rights. The dispute underscores the extreme sovereign risk and sanctions exposure burdening international mining houses holding assets across Latin America.",
+          "theme": "Resource Sovereign Risk",
+          "source": "Reuters",
           "access": "Free",
-          "url": "https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/",
-          "soWhat": "Sub-national sovereign funds join central banks in buying physical bullion -> Available OTC physical delivery bar stockpiles shrink relative to paper contracts -> Bullion depository and vault operators experience margin expansion while unallocated paper ETF premiums face dislocation."
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
+          "soWhat": "Sanctions risk escalates asset expropriation disputes -> Mining syndicates demand higher political risk insurance premiums -> Western juniors abandon frontier deposits, ceding strategic gold and copper claims to unaligned state enterprises."
         },
         {
           "id": "commodities-4",
-          "headline": "South Africa Smelter Power Crisis Pushes Raw Chrome Ore Exports to Record 24.7M Tonnes",
-          "body": "Severe domestic power tariffs and Eskom grid instability have paralysed South Africa's ferrochrome smelting operations, forcing miners to export unrefined chrome ore directly to overseas smelters. Shipments through South African and Mozambican ports surged 17 per cent year-on-year to reach a record 24.68 million tonnes in the first 11 months of 2026, triggering an acute rate boom for kamsarmax and ultramax dry bulk carriers.",
-          "theme": "Bulk Shipping & Ores",
-          "source": "Splash247",
+          "headline": "Canada and India Conclude Landmark Agricultural Trade Agreement with Tariff Cuts",
+          "body": "Canada and India have finalized a bilateral trade agreement granting tariff concessions on Canadian pulses, lentils, and feed grains in exchange for Indian agricultural and manufacturing access. The deal ends two years of diplomatic and commercial friction, opening grain shipment corridors for Canadian Prairie growers into the subcontinent. Commodity traders anticipate immediate baseline support for pulse spot prices as port handling and logistics contracts resume in Vancouver and Mumbai.",
+          "theme": "Agricultural Trade",
+          "source": "AP News",
           "access": "Free",
-          "url": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades/",
-          "soWhat": "Eskom industrial power curbs shut domestic South African ferrochrome smelters -> Producers export unrefined ore via deep-sea vessels instead of value-added refined alloy -> Mid-sized dry bulk vessel operators secure sustained charter rate premiums while domestic South African industrial employment deteriorates."
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+          "soWhat": "Bilateral grain tariffs fall -> Direct containerised trade bypasses intermediary trading hubs -> Canadian bulk exporters capture high-margin freight contracts while competing Australian grain exporters face regional price competition."
         }
       ],
       "quickHits": [
         {
           "id": "qh-commodities-1",
-          "text": "Mineral Resources (ASX: MIN) finalised its landmark lithium restructuring transaction with South Korea's POSCO Holdings, unlocking shared downstream chemical manufacturing rights.",
-          "source": "ASX company announcements",
+          "text": "The US House approved a five-year farm bill maintaining essential international food-aid programs alongside domestic safety nets.",
+          "source": "Reuters",
           "access": "Free",
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177878",
-          "asxCode": "MIN"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVh3NjR1VFl4bjZDZnNJdzRlc1pxZVpReC1fek4xdVdlMDh4dVJSNFNJeDd3bk4zQTYzYnlEWmRLU2xLRFBIVzREcDNCWEFYNC0zc083T3gtVjBKdFI1cEZGVllrOTZOMUdNWnJkaXIyMFlqeFZWRDQxdld4OWl1M1plamJZZFFOYVJjQ3Zja05pU0wxekxYSENDUzJTRS1ScjFvM0RwSHZ4M2FxZTZmNzgzOXpMS3p0bWVZ?oc=5"
+        },
+        {
+          "id": "qh-commodities-2",
+          "text": "Drilling assays at the Joutel project in Quebec intersected exceptional high-grade zinc, gold, silver, and copper mineralisation.",
+          "source": "Resources and Energy Quarterly",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMndleFRPUkdaLV9wSHE0NG1lMERkcFVHenJzUVNyMjlCV045MHJ5ZnhuUnBPQUNzTVNNQURydVlvNmNMbkUyamN6S1VBcjJaOEZEMFNNMmU5ek9HZmpwTkhzcy1SU0dMZkYxTWt3RWpNTVhSRHh1Q19FZDNCNTNNcjZVaW44ME9WbkVnUElBTWtnZ0g2NGRMZmRfVk9NOERNeXljUmY1MElFNnZ4eWRBZTROMUd1Mlh2cEpTbGlrTQ?oc=5"
         },
         {
           "id": "qh-commodities-3",
-          "text": "The Minerals Council of Australia urged federal budget makers to preserve current resource tax settings and accelerate environmental approvals to stem declining exploration capex.",
-          "source": "Resources and Energy Quarterly",
+          "text": "Siren Gold reported significant copper-gold drill intercepts at its As Safra prospect, reinforcing resource expansion upside.",
+          "source": "ASX company announcements",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0JJRC1hdml6ckZrUUVBUWxZUGl4el9XcWptVk9fX2hWc2NsQjBzX2o2aEV1RjBWV2RJTzUtTkJmNlExeFh1RzhaOFczVFFNWGk5Q2UtNTRTbmctdlItNjh3cGRnenRCU3hXcGFBSl82RFZZNVZGSllvS0hGLUh2Z2p5dzVJdFRwaExtYmp5cWVmYTVCMFE?oc=5"
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177667"
+        },
+        {
+          "id": "qh-commodities-4",
+          "text": "Ed Conway examined systemic vulnerabilities in global critical minerals supply chains and raw-material refinery processing bottlenecks.",
+          "source": "Ed Conway, Material World",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vRjR3SEFROXl3TTNBbFl4RU5FZUJraWdkaGZ3Si1NbFpEd0NJSjNLeXRrWW0zZ2Z5UHA2TlBhM0JMc056eERPVUdIaS1MN3NqRGZkYmNweEhIb0h3aGh5aC1qcWRJNzNiTnpfVTlyaVR0VGpNX3ZZVg?oc=5"
         },
         {
           "id": "qh-commodities-5",
-          "text": "Taiwanese shipping giant Chinese Maritime Transport placed a $326 million order for four 210,000 dwt newcastlemax bulk carriers at China's Qingdao Beihai shipyard.",
-          "source": "Splash247",
-          "access": "Free",
-          "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/"
+          "text": "IFM Investors is positioning to acquire Rio Tinto’s multi-billion dollar Australian rail and port bulk-commodity transport infrastructure.",
+          "source": "AFR",
+          "access": "Paywalled",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXVXNUs2WGVXeWVtSzI1cXpfQ0ozaVhPZjRKWVkzcUlqYUlrVXk5NHFIN1Y0bFUxMVlhV3VPTXlueWpUc3hPa0RxMjZLaDNNQ09IT2hiQjlrc21sb0FYd1FZa0hzR0IwcW5TeENCT21ENk53QUdwTDlvTDkwb2hRYVBST3BNNm0xdzRJeDRiRzVHMVNzVnB2WGYweFVIQzQ3Vl85TW1ROGlyZHJ0NjdKUHpB?oc=5"
         },
         {
           "id": "qh-commodities-6",
-          "text": "US agricultural trade faces immediate bio-security controversy after Washington agreed to reopen a Texas border port to Mexican feeder cattle despite surging screwworm parasite cases.",
-          "source": "Bloomberg",
+          "text": "Wall Street commodities desks reported mixed industrial metals sentiment amid broader dollar strengthening and tech equity volatility.",
+          "source": "WSJ",
           "access": "Paywalled",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases"
-        },
-        {
-          "id": "qh-commodities-7",
-          "text": "USDA Secretary Brooke Rollins pledged to repeal regulatory frameworks governing cultivated and lab-grown meat, triggering sharp blowback across agricultural technology venture funds.",
-          "source": "AgFunderNews",
-          "access": "Free",
-          "url": "https://agfundernews.com/cultivated-meat-industry-erupts-over-rollins-repeal-and-roll-back-remarks"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VSEMyRlI2YWhYU3pfQy1meUVxdGI3TU14eGlncW40S2VrSGhwc3pKNzM2S25aSjJ4MnJVVjZTbjVaODIxMTBzTU05V3JWWk5tM1pWMjdyNmpUY3daZ3JXT1FRVEk2d0hGZGRsaENrOEhWMmg5eWtyYzNVaVU2UQ?oc=5"
         }
       ]
     },
@@ -1709,99 +1617,91 @@
       "id": "health",
       "spyLabel": "Health",
       "title": "Health",
-      "summary": "Biopharma dealmaking has surged back to multi-year highs as large-cap pharmaceutical leaders acquire clinical assets to offset looming patent cliffs. Concurrently, US regulatory authorities are easing non-opioid pain drug approvals and clearing rare metabolic therapies, while Australian healthcare providers grapple with retail GLP-1 platform disruption.",
+      "summary": "Breakthrough haematology presentations at the ASH 2026 conference are challenging established oncology regimens across multiple myeloma and sickle cell disease. Meanwhile, regulatory nods for rare metabolic disorders and federal funding stopgaps provide near-term revenue clarity for pharmaceutical and hospital networks.",
       "cards": [
         {
           "id": "health-1",
-          "headline": "Bristol Myers Squibb Acquires Halia Therapeutics in $1.8 Billion Hematology Deal",
-          "body": "Bristol Myers Squibb agreed to acquire clinical-stage biotech Halia Therapeutics for up to $1.8 billion, securing an advanced small-molecule program targeting myelodysplastic syndromes (MDS). The transaction bolsters BMS's core oncology and hematology portfolio ahead of impending patent expirations on legacy blockbuster treatments, adding a drug candidate with demonstrated efficacy in clearing inflammatory bone marrow signaling.",
-          "theme": "Biopharma M&A",
-          "source": "BioPharma Dive",
+          "headline": "Pfizer and J&J Bispecific Antibodies Clash in Earlier-Line Multiple Myeloma at ASH",
+          "body": "At the 68th American Society of Hematology (ASH) meeting in New Orleans, Pfizer detailed Phase 3 data for its BCMA bispecific Elrexfio (elranatamab) in earlier-line multiple myeloma, directly challenging Johnson & Johnson's market-leading Tecvayli and Talvey combination regimens. While Pfizer demonstrated marked progression-free survival benefits in transplant-ineligible cohorts, clinicians noted J&J's combination approach maintains an efficacy edge in durable complete responses. The competitive data sets indicate an aggressive shift toward chemo-free immunotherapy combinations in second-line settings.",
+          "theme": "Oncology Immunotherapy",
+          "source": "Endpoints News",
           "access": "Free",
-          "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-          "soWhat": "BMS faces patent cliffs on key hematology revenue drivers -> Acquires Halia's targeted small-molecule pipeline for $1.8 billion -> Valuations for pre-Phase 3 blood-cancer biotechs surge as big pharma engages in competitive late-stage bidding."
+          "url": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
+          "soWhat": "Bispecific therapies move to frontline standard-of-care -> Hospital infusion and monitoring workloads surge -> Specialized cancer outpatient centres gain volume while traditional chemotherapeutic suppliers lose market share."
         },
         {
           "id": "health-2",
-          "headline": "FDA Approves Kindosys as First Treatment for Rare Metabolic Disorder PDCD",
-          "body": "The US Food and Drug Administration granted regulatory approval for Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD). Kindosys represents the first FDA-approved therapeutic intervention for the life-threatening, congenital mitochondrial condition, which causes severe lactic acidosis, progressive neurological deterioration, and early childhood mortality.",
+          "headline": "FDA Approves First Therapeutic Kindosys for Ultra-Rare PDCD Metabolic Disorder",
+          "body": "The US Food and Drug Administration has granted full approval to Kindosys (sodium dichloroacetate) for primary pyruvate dehydrogenase complex deficiency (PDCD), an ultra-rare mitochondrial genetic disorder that causes fatal lactic acidosis and progressive neurological deterioration in infants. The approval was supported by historical control studies demonstrating significant reduction in blood lactic acid and extended survival. As the first FDA-approved medication for the indication, Kindosys secures orphan drug market exclusivity alongside commercial pricing flexibilities.",
           "theme": "Rare Disease Approvals",
           "source": "FDA press announcements",
           "access": "Free",
           "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-          "soWhat": "FDA clears the first targeted therapy for PDCD under orphan designations -> Specialized paediatric metabolic centers establish dedicated reimbursement diagnostic panels -> Genetic diagnostic test providers capture immediate clinical volume as early newborn screening mandates expand."
+          "soWhat": "Regulatory clearance establishes first-line commercial therapy -> Rare disease screening protocols expand neonatal testing panels -> Paediatric specialty pharmacies lock in recurring reimbursement streams while unapproved compounding suppliers exit."
         },
         {
           "id": "health-3",
-          "headline": "Niroda Therapeutics Launches with $195M to Challenge Vertex in Non-Opioid Pain Management",
-          "body": "Formed by Population Health Partners and backed by major life science syndicates, Niroda Therapeutics debuted with $195 million in Series A and B financing. Niroda has licensed clinical sodium ion channel (Nav1.8 and Nav1.7) assets from South Korean and Chinese developers to engineer non-opioid analgesics designed to directly compete with Vertex Pharmaceuticals' recently commercialised pain therapeutic Journavx.",
-          "theme": "Non-Opioid Therapeutics",
-          "source": "BioPharma Dive",
+          "headline": "Beam Therapeutics Releases Decisive Phase 1/2 Data for Sickle Cell Base-Editing Therapy",
+          "body": "Beam Therapeutics presented clinical trial results at ASH for its investigational base-editing candidate BEAM-101 in severe sickle cell disease, confirming that a single administration eliminated severe vaso-occlusive crises with 100% resolution of pain events across the evaluable cohort. The treatment leverages non-cleaving base editing to upregulate foetal haemoglobin without double-stranded DNA breaks, presenting a potentially superior safety and genotoxicity profile relative to earlier CRISPR-Cas9 nucleases.",
+          "theme": "Gene Editing",
+          "source": "STAT News",
           "access": "Free",
-          "url": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
-          "soWhat": "Regulators and insurers aggressively incentivise non-opioid pain therapeutics -> Niroda mobilises $195 million into next-gen sodium ion channel candidates -> Vertex's pricing exclusivity in non-opioid acute analgesics faces compressed commercial margins before broader hospital formulary adoption matures."
+          "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+          "soWhat": "Base editing circumvents double-strand break oncogenic risks -> Health payers face multi-million dollar upfront cure costs -> Dedicated bone-marrow transplant centres monopolise delivery while chronic pain management drug makers face volume erosion."
         },
         {
           "id": "health-4",
-          "headline": "Direct GLP-1 Dispensing Platforms Bypass Australian Community Pharmacies",
-          "body": "Australian retail pharmacy associations raised serious commercial and regulatory alarms following the nationwide launch of a digital dispensing platform that aggregates direct GLP-1 weight-loss prescription orders from a single manufacturer. The model bypasses brick-and-mortar pharmacies by auctioning prescription fulfilment directly across a narrow group of high-volume digital fulfilment dispensaries, threatening community pharmacy front-of-shop foot traffic.",
-          "theme": "Pharmacy Disruption",
-          "source": "Australian Journal of Pharmacy",
+          "headline": "US Congress Averts Government Shutdown with Three-Month Healthcare Funding Patch",
+          "body": "The US Senate cleared a continuing resolution that extends federal spending through mid-March 2027, preventing a lapse in government operations while stripping out a broader bipartisan healthcare package. The stopgap measure extends funding for community health centres, averts scheduled cuts to Medicare physician reimbursement rates, and pauses Medicaid disproportionate share hospital reductions for 90 days. Hospital executives and insurer groups expressed frustration that major reforms regarding pharmacy benefit managers (PBMs) were punted to the incoming Congress.",
+          "theme": "Healthcare Policy",
+          "source": "Fierce Healthcare",
           "access": "Free",
-          "url": "https://ajp.com.au/news/bypassing-bricks-and-mortar-pharmacy/",
-          "soWhat": "Direct-to-consumer digital portals route profitable GLP-1 weight-loss scripts away from local storefronts -> Community pharmacies lose predictable chronic dispensing revenue and high-margin ancillary sales -> Dedicated centralised mail-order logistics warehouses capture market share while suburban retail dispensaries face balance-sheet consolidation."
+          "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
+          "soWhat": "Short-term funding extensions avert immediate reimbursement cliffs -> Hospitals delay long-term clinical headcount expansion due to policy uncertainty -> Independent primary clinics absorb operational squeeze while large managed-care conglomerates build balance sheet reserves."
         }
       ],
       "quickHits": [
         {
           "id": "qh-health-1",
-          "text": "The European Medicines Agency's CHMP recommended against marketing authorisation for Merck KGaA's pimicotinib in rare noncancerous tenosynovial giant cell tumours.",
-          "source": "Endpoints News",
+          "text": "Data presented at ASH demonstrated that orally administered fecal microbiota capsules significantly curb severe graft-versus-host disease in stem cell transplant recipients.",
+          "source": "STAT News",
           "access": "Free",
-          "url": "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug/"
+          "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss"
         },
         {
           "id": "qh-health-2",
-          "text": "The US National Institutes of Health initiated a clinical study evaluating Novo Nordisk's semaglutide to combat persistent systemic neuro-inflammation in long Covid patients.",
-          "source": "STAT News",
+          "text": "BeOne Medicines reported positive Phase 3 results combining Brukinsa with obinutuzumab in transplant-ineligible mantle cell lymphoma patients.",
+          "source": "Endpoints News",
           "access": "Free",
-          "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss"
+          "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/"
         },
         {
           "id": "qh-health-3",
-          "text": "Eli Lilly posted primary outcome data on ClinicalTrials.gov for its Phase 3 ATTAIN-MAINTAIN trial evaluating oral GLP-1 orforglipron for chronic obesity management.",
+          "text": "Eli Lilly posted primary completion trial metrics for its oral GLP-1 receptor agonist orforglipron in weight maintenance following initial obesity reduction.",
           "source": "ClinicalTrials.gov phase 3 (industry)",
           "access": "Free",
           "url": "https://clinicaltrials.gov/study/NCT06584916"
         },
         {
           "id": "qh-health-4",
-          "text": "BioNTech terminated its mRNA technology collaboration with Arife, a biotech startup launched by BioNTech's own co-founders, casting doubt on the venture's development runway.",
-          "source": "Endpoints News",
+          "text": "Roche initiated global Phase 3 recruitment assessing dual-acting incretin enicepatide head-to-head against semaglutide in type-2 diabetes patients.",
+          "source": "ClinicalTrials.gov phase 3 (industry)",
           "access": "Free",
-          "url": "https://endpoints.news/biontech-says-it-wont-partner-with-founders-new-company/"
+          "url": "https://clinicaltrials.gov/study/NCT07988188"
         },
         {
           "id": "qh-health-5",
-          "text": "The US FDA pushed back its Prescription Drug User Fee Act review deadline for Corcept Therapeutics' relacorilant in hypercortisolism by 90 days.",
-          "source": "STAT News",
+          "text": "Australia's TGA issued updated guidance on medical device conformity assessments and batch safety monitoring requirements across private hospital networks.",
+          "source": "TGA news",
           "access": "Free",
-          "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG9Sd0VQVEFraTdtb25xWmVJRVp0Sm1uV1JseURjSUJJUUV5eXFqX3lNa3BieFhQSi1kLW5EaHpsc1VSQ2MxXzN1T1ZkZ3lIYmhMTDJ3ck9hVmREaEpSNlBLVHd0MktmUGplMTBhWi1PcU51bFYzVHJKV25qQmdraDlzbFFOWFF0bTRSQ2cwM254cGk0cjhXYmRVaHpqQmlIVjlYd3U5Zw?oc=5"
         },
         {
           "id": "qh-health-6",
-          "text": "Australia's Therapeutic Goods Administration registered VaxRabeo, an inactivated rabies virus vaccine, broadening national prophylactic immunisation access.",
-          "source": "TGA news",
+          "text": "Humana projected 2027 adjusted earnings above consensus at $20 per share, citing a turnaround in Medicare Advantage underwriting margins.",
+          "source": "Fierce Healthcare",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwcVFHZXZOZ012NnFQeUxpazI1T1VCSXdGWGRucUdrWlA3bENGX29tamc2bi1jWTFWQnVpbmt1cnZDZ2xyUGhJNm56NlNJamtfZlFlZm5oWDFDNWNNVUh2Q0RtUGgyNl9PbUJNSmhVdkpyb2gxQ0tJWFBnemNOUQ?oc=5"
-        },
-        {
-          "id": "qh-health-7",
-          "text": "Ramsay Health Care (ASX: RHC) appointed a new non-executive director to strengthen corporate governance across its European hospital operations.",
-          "source": "ASX company announcements",
-          "access": "Free",
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177721",
-          "asxCode": "RHC"
+          "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond"
         }
       ]
     },
@@ -1809,81 +1709,74 @@
       "id": "water",
       "spyLabel": "Water",
       "title": "Water",
-      "summary": "Severe early-summer heatwave conditions across eastern Australia have heightened water quality and blue-green algae risks across the Murray-Darling Basin. Globally, municipal water infrastructure bottlenecks are forcing the cancellation of major computing facilities, while international utility leaders press for regulatory reform to enable industrial water recycling.",
+      "summary": "Industrial effluent management and watershed safety are commanding increased regulatory scrutiny, exemplified by Texas granting wastewater discharge permits for oilfield fracking operations. Across Australia, intense summer heatwave warnings and lower catchment inflows are accelerating operational releases throughout the Murray-Darling Basin.",
       "cards": [
         {
           "id": "water-1",
-          "headline": "Murray-Darling Basin Authority Issues Critical Water Quality and Algae Alerts Amid Severe Heatwave",
-          "body": "The Murray-Darling Basin Authority (MDBA) issued urgent operational flow advices and water quality threat warnings for December 2026, cautioning irrigators and communities that prolonged heatwaves are elevating hypoxic blackwater and toxic blue-green algal bloom risks. Thermal stratification in major weir pools along the lower Darling and mid-Murray systems has deteriorated dissolved oxygen levels, forcing coordinated environmental flow pulses.",
-          "theme": "River Basin Management",
-          "source": "Murray-Darling Basin Authority",
+          "headline": "Texas Regulators Issue Draft Permit Permitting Oilfield Wastewater Discharge into Rivers",
+          "body": "The Texas Commission on Environmental Quality (TCEQ) has released a draft general permit authorising oil and gas operators to discharge treated produced water from hydraulic fracturing into state waterways. The proposal aims to alleviate disposal well pressure in the seismically active Permian Basin, where deep underground injection has triggered thousands of earthquakes. Environmental advocates and downstream agricultural irrigators have pledged court challenges over residual salinity, heavy metals, and per- and polyfluoroalkyl substances (PFAS).",
+          "theme": "Industrial Effluent",
+          "source": "Reuters",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVRvUzBsWWZ6NlZTOXBOdEJ5cnNvMmF1M0tzc1VYOVlCdDhMVmtVbUFWNjFESXc2dE0tOWg1cm1oNWNvYld4eEo0TldhSF9idUg5bVlZWFFxLVVTdk02dGNZajlDZXpmalQ2SXk1UGRqMWdwV2ZIajZhdUtWaTUyNVZjRHZJS3FBOENjRg?oc=5",
-          "soWhat": "Severe heatwaves suppress dissolved oxygen in Murray-Darling weir pools -> The MDBA mandates protective water dilution pulses to avert massive fish-kills -> Downstream irrigators face tightened temporary allocation diversion schedules during critical crop watering windows."
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3dkT0t1Y0VvNm1xZGhscXlQUUNSaEd6QURzbjBBdUNLWFhwN1pwOW1aRU1VYTZtQzAwdFhKMmxhcnBkbzROQnBzNUYwYTJKVEI2WTBlSUdTTmVOQ1NrNDV6MFJGWHd1U25Zbzd5cXNiQmJnSmpqQVpNVFNYaU5FV3NuR29IaTZseGpBTzFyY0swUTRxRkdqMmViRWZ1LVRzeXBCY0w2VWpGcUpZVm5xcmd0UVFsNXBSZFE?oc=5",
+          "soWhat": "TCEQ allows surface river discharge of treated brine -> Strict clean-water compliance mandates require extensive membrane and thermal filtration -> Commercial water treatment technology vendors win massive upstream capex contracts."
         },
         {
           "id": "water-2",
-          "headline": "Municipal Water Network Failures Force Cancellation of Romanian Data-Centre Hub",
-          "body": "A planned hyperscale data-centre development in Reșița, western Romania, was formally abandoned after project sponsors failed to secure municipal water cooling and utility infrastructure interconnects. The collapse highlights how municipal water scarcity and wastewater discharge limits are becoming binding gating items for heavy computing facilities, mirroring infrastructure hurdles in North America and Western Europe.",
-          "theme": "Industrial Water Scarcity",
-          "source": "DatacenterDynamics",
+          "headline": "Murray-Darling Basin Authority Adjusts Summer Flow Rates Amid Upstream Demand Spike",
+          "body": "The Murray-Darling Basin Authority (MDBA) has issued updated operational flow advice for the River Murray system, modifying releases from Hume Dam and Lake Victoria as high summer irrigation drawdowns commence. With warm weather driving aggressive evapotranspiration across the Riverina and Sunraysia districts, river operators are managing transfers to safeguard channel capacity through the Barmah Choke. The MDBA noted that while total storage remains adequate, operational delivery constraints require disciplined delivery timing to avoid mid-stream environmental bank erosion.",
+          "theme": "Catchment Management",
+          "source": "Murray-Darling Basin Authority",
           "access": "Free",
-          "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
-          "soWhat": "Regional municipal authorities refuse water extraction permits for data-centre evaporative cooling towers -> Developers fail to secure operational licenses -> Closed-loop liquid cooling and direct-to-chip heat rejection vendors gain immediate enterprise market share over water-intensive cooling systems."
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGpwMTdSMkxsWnU2Q1U5NlNzdkZORWJCR3dfb1VPMERtQ1lMenFlMGhnTGRZaWVsYUhwdjRERjMyNjBldFJnNEVoMHBBeDRoQnJJTGMwVk1fenlQOG5IX0VPNlRjR0FpY0hKak9VeVJvOFQxUjZNZFk1UExDS09ua04yajVQMDNNZGxwbA?oc=5",
+          "soWhat": "Irrigation demand peaks hit river choke capacity -> Water authorities ration conveyance flow timing -> High-value permanent horticulture growers pay premium spot water allocation prices over seasonal annual croppers."
         },
         {
           "id": "water-3",
-          "headline": "Global Water Initiative Calls Out Policy Hurdles Retarding Advanced Wastewater Reuse",
-          "body": "A policy assessment by the Global Water Intelligence network concluded that archaic utility regulations, rather than filtration or reverse-osmosis technology limitations, remain the primary bottleneck stalling commercial water reuse. Despite industrial demand for circular closed-loop effluent recycling, municipal pricing distortions and fragmented permit frameworks prevent private operators from deploying capital at scale.",
-          "theme": "Water Reuse & Infrastructure",
-          "source": "Global Water Intelligence",
-          "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDJ6V3VoOEJ4a0c0T3FkZDdtcDN5TDR5RkFlbGpxdWI0X0NseTVrX1BqSm9rUk8xRTJFZkRRc2tta3ltSmw1YS1oWFdPZjgwdS04aVNYNDBJQXNDSHRCVjhfNTBpZzJzSHNjSUkxZDc5Tnh6V2tFeFJDVEFDb3FvQUxwYW9adEtnckk4dXZXMWNMM2Y3VzdlVWZqNTBVcloyNWRVYlhaWl9Qd2c1NXZCaHpMRDk?oc=5",
-          "soWhat": "Outdated public utility codes prohibit treated wastewater reuse for commercial facilities -> Industrial manufacturers exhaust potable drinking water supplies under strict extraction caps -> Industrial water-treatment specialists with on-site modular recycling plants capture lucrative private industrial contracts."
+          "headline": "BoM Issues Severe Heatwave Warnings Impacting Southeastern Catchment Evaporation Rates",
+          "body": "The Australian Bureau of Meteorology (BoM) has issued severe heatwave alerts spanning inland New South Wales, northern Victoria, and eastern South Australia, with peak daily temperatures forecast to exceed 42 degrees Celsius. The sudden spike in regional heat loads is rapidly increasing open-storage surface evaporation and placing intense stress on municipal potable water treatability as algal bloom risks climb. Catchment managers have deployed aeration systems in secondary storages to combat blue-green algae propagation.",
+          "theme": "Hydrological Climate",
+          "source": "Bureau of Meteorology",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kSWNkTWtFdEpPald0emh3RTRqTk5jMkNwY09tU1Jfek03c3pIT0daOFAzcTNpaU1xbVNVNGhyQXBsdzIwV1h2QnRnbHZtSXVQUzd2ajBCeHJ5a01rNFFj?oc=5",
+          "soWhat": "Severe heat spikes drive elevated evaporation and cyanobacteria growth -> Potable water treatment plants must dose higher flocculants and ozone -> Municipal utilities incur sharp chemical cost increases while municipal bulk consumers face usage restrictions."
         }
       ],
       "quickHits": [
         {
           "id": "qh-water-1",
-          "text": "The Bureau of Meteorology issued severe heatwave warnings across inland New South Wales, South Australia, and Victoria, driving elevated evaporation rates across open water storages.",
+          "text": "The Bureau of Meteorology published updated hydrological and climate monitoring bulletins tracking soil moisture deficits across agricultural drainage basins.",
           "source": "Bureau of Meteorology",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWd6eEQ1Qzl1S3VPd0NQbC02OVBYcVVRZEhzNVZrQm1Ba2hFcXdtUnlQcXFNTzg4a1NlWnFUWDNfZGprYkpaT0hGeEhueEhORXZYdTA0TEJ3T25KcTFZN2cxb3pQSkNzWGIxUHg4S1NlckVRNEI0WVR4Z3lsSDVrNWFSV2xuLVN1SWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTbUk5TkI2d2cyeUdPcGNXZFlUY2RHRTVDbDB2cl9OVVhieDNCVzFpQ05XX0lUQ1d6T0NYNTVTTGdUUGlRallfWEF1WjdOVTA?oc=5"
         },
         {
           "id": "qh-water-2",
-          "text": "The Murray-Darling Basin Authority held its Basin Plan Review webinar to brief irrigators and regional stakeholders on long-term ecological flow targets leading to 2027.",
-          "source": "Murray-Darling Basin Authority",
+          "text": "Data centre operators are accelerating adoption of closed-loop liquid and direct-to-chip cooling to slash municipal evaporative water consumption in 2027.",
+          "source": "DatacenterDynamics",
           "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVG53M09zeXRvT2xFU0xVT0F6ckdIV1U5WEtsbDlWcnhGYjBuTnNWZ2dBZE12VVFoSkdCbldhODZQNklaaEtYcmdiQ0l0aDBWQWdWSEZQNU5mNXpMS3A5eWV4ak1FUDdfNEZQZjJ2SmhKWUQ2TFlaZFRWLVJld01QbWY3RUJsbWRfbUM4aWFTcFczMjlWdWVxcy1FMA?oc=5"
+          "url": "https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/"
         },
         {
           "id": "qh-water-3",
-          "text": "The Bureau of Meteorology's summer climate outlook forecast above-average maximum temperatures across southern and eastern Australia through February 2027.",
-          "source": "Bureau of Meteorology",
-          "access": "Free",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZmVrVC12RjE3XzJ2RURjaUUtS3BoWldSenRJdldUZ3lxT0EyUnJTYzR5SV9faU9XVjZ2TWw5SjU4MndGNkF0M3c2b0NyX0VQODlfTmtJT0h2QkEwZWdMQlJRVkhydFZ5aEtJekxaT0N6dE5PQXdkVTk5MUs3ZnVFdE5FbXZJQQ?oc=5"
+          "text": "An administrative billing glitch in western Idaho triggered anomalous municipal water statements of over $21,000, illustrating aging billing software vulnerabilities.",
+          "source": "Global Water Intelligence",
+          "access": "Paywalled",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUGM1aTRyQmhnaXRVZTRWcWJfc25Rd2JIeVVJeWZaTmo1ekJYVzVIWDZBQTlwcTNOZWc5T29mMDhROFZ4QV9uSEF2Z3VVTHA3X0liVzZ1M1JfTGlESVdUX25NVEhONS1VU2w3VFhfNFhaRVJTS3BMSXJDcUc4WmlRbXUtdDRxOWQtX3hiTE5qSFFPU3M?oc=5"
         },
         {
           "id": "qh-water-4",
-          "text": "Australian intelligence officials warned that critical infrastructure, including regional urban water treatment and reticulation networks, faces escalating cyber vulnerability.",
-          "source": "AFR",
-          "access": "Paywalled",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHJHSk1mLW9UYWdmTjhWcUFYVWp5NVBZQkJzVkRMM2xtcWZ0TElDSVp6d09sa00yd2FUWHNrUmxtdm5LMWIwQVBDMVQ3OTlRX3EtYUdFNEtPYUdqYURtelBqXzJnM1pDQlAydi14SXdCLW5aSm96UmR0M3RMN3ZEUFI1UEtfRDRIcUxDYmU4UWVpRFpXTTZpenVaNmUydUsxVExScW9XYzIyNjRzaWVjVHMxMA?oc=5"
+          "text": "The US House farm bill ratified dedicated funding for regional watershed preservation, agricultural runoff remediation, and riparian habitat buffers.",
+          "source": "Reuters",
+          "access": "Free",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVh3NjR1VFl4bjZDZnNJdzRlc1pxZVpReC1fek4xdVdlMDh4dVJSNFNJeDd3bk4zQTYzYnlEWmRLU2xLRFBIVzREcDNCWEFYNC0zc083T3gtVjBKdFI1cEZGVllrOTZOMUdNWnJkaXIyMFlqeFZWRDQxdld4OWl1M1plamJZZFFOYVJjQ3Zja05pU0wxekxYSENDUzJTRS1ScjFvM0RwSHZ4M2FxZTZmNzgzOXpMS3p0bWVZ?oc=5"
         },
         {
           "id": "qh-water-5",
-          "text": "Utility managers urged network operators to adopt holistic, multi-year vegetation and catchment clearing strategies to mitigate runoff sedimentation after major fire events.",
-          "source": "Utility Magazine",
+          "text": "Australian regional holiday towns urged domestic tourists to maintain travel bookings to preserve local council water infrastructure co-funding streams.",
+          "source": "ABC News Business",
           "access": "Free",
-          "url": "https://utilitymagazine.com.au/why-infrastructure-vegetation-management-needs-a-longer-term-approach/"
-        },
-        {
-          "id": "qh-water-6",
-          "text": "High-density computing facilities are rapidly pivoting towards rear-door heat exchangers (RDHx) to eliminate open-cycle water consumption in drought-prone metropolitan grids.",
-          "source": "DatacenterDynamics",
-          "access": "Free",
-          "url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/"
+          "url": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054"
         }
       ]
     }
@@ -1896,148 +1789,103 @@
       "type": "Newsletter",
       "access": "Free",
       "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-      "takeaway": "Capital and GPUs are no longer the primary pacing items for hyperscale AI campuses; an acute shortage of certified high-voltage electricians and substation technicians is blowing out utility energisation timelines by 12 to 18 months, triggering unprecedented wage premiums and driving structural demand towards prefabricated off-site power skids."
+      "takeaway": "The physical bottleneck on hyperscale AI data centres has shifted from silicon availability to licensed high-voltage electricians, driving regional capex/MW to record highs and pushing delivery timelines out by quarters."
     },
     {
-      "id": "dr-nyfed-dsge-dec2026",
-      "title": "The New York Fed DSGE Model Forecast — December 2026",
-      "source": "Liberty Street Economics (NY Fed)",
-      "type": "Research Note",
+      "id": "dr-chinatalk-nuclear-ai",
+      "title": "The Maginot Trap of Nuclear AI",
+      "source": "ChinaTalk",
+      "type": "Newsletter",
       "access": "Free",
-      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/",
-      "takeaway": "The New York Fed's structural macroeconomic model substantially upgraded medium-term GDP growth while slowing the disinflation trajectory, establishing an analytical foundation for an elevated neutral policy rate (r*) and validating market expectations for prolonged Fed monetary restriction into 2027."
+      "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
+      "takeaway": "Hyper-focusing on rogue autonomous launch algorithms blinds defense strategists to the far more probable danger: human command-and-control fatigue and decision miscalculation during high-tempo hybrid crises."
     },
     {
-      "id": "dr-brookings-china-retaliation",
-      "title": "China’s Growing Retaliatory Toolkit",
-      "source": "Brookings",
+      "id": "dr-lowy-american-restraint",
+      "title": "Beijing Shouldn’t Bet on American Restraint Holding",
+      "source": "Lowy Institute",
       "type": "Think Tank",
       "access": "Free",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dUVDaS1GMTVFZFRJY014QlI4QVdRdnMyM3ZvSlF0SEUybXF0OHRZNFVCV0hoZ0ZibURzeFJ4UGN0Y1h0N2xlNjBfM3VyWXJ0VkhGWkRISnZITXN6UUpsSFduc2pUaE1MUHhlUWxWeFUzNVRaMnhNRmpR?oc=5",
-      "takeaway": "Beijing has evolved its geoeconomic countermeasures beyond raw critical mineral quotas, creating an administrative apparatus spanning targeted anti-monopoly investigations, national security IP audits, and precision critical chemical licensing to counter Western semiconductor export controls."
+      "url": "https://www.lowyinstitute.org/the-interpreter/beijing-shouldn-t-bet-on-american-restraint-holding",
+      "takeaway": "Drawing parallels to the Falklands conflict, historical precedent warns that perceived US diplomatic caution and overseas retrenchment can invert into aggressive kinetic intervention the moment core Indo-Pacific red lines are crossed."
     },
     {
-      "id": "dr-oddlots-state-capitalism",
-      "title": "How Expropriation Is Creating a New Age of State Capitalism",
-      "source": "Odd Lots",
-      "type": "Podcast",
+      "id": "dr-apollo-ai-jobs",
+      "title": "No Sign of an AI Jobs Shock for 20- to 24-Year-Olds",
+      "source": "Apollo Daily Spark (Torsten Slok)",
+      "type": "Research Note",
       "access": "Free",
-      "url": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism",
-      "takeaway": "The seizure of foreign-controlled semiconductor and supply-chain assets by Western governments—such as the Dutch expropriation of Nexperia—signals the end of traditional laissez-faire industrial policy, replacing it with an aggressive era of sovereign asset retention and direct state intervention."
+      "url": "https://www.apolloacademy.com/wealth/insights-news/insights/daily-spark/no-sign-of-an-ai-jobs-shock-for-20-24-year-olds",
+      "takeaway": "Granular US labour market data shows zero empirical divergence in early-career hiring or unemployment rates for young college graduates, debunking popular narratives of immediate white-collar AI displacement."
     }
   ],
   "signalCards": [
     {
-      "id": "sig-model-harness-commoditisation",
-      "theme": "Enterprise AI & Model Commoditisation",
-      "title": "Enterprise Model Harnesses Erode Proprietary AI Pricing Power",
-      "strength": "Building",
-      "horizon": "12–24 months",
-      "signal": "OpenAI missed its quarterly enterprise sales target by 42% as corporate adopters like Block and Visa implement model-agnostic switching harnesses that dynamically route tasks to the cheapest, lowest-latency frontier or open-weight models.",
-      "twoHop": "Enterprise switching costs collapse to near-zero -> proprietary model developers lose sticky subscription pricing power -> economic rent shifts downstream to neutral inference routing platforms, data orchestration software, and custom inference silicon providers.",
-      "pricedIn": "Markets price proprietary AI labs as monopolistic software platforms with 80%+ software gross margins; they do not price rapid per-token price deflation caused by enterprise routing abstraction layers.",
-      "basket": [
-        {
-          "label": "Inference orchestration & API gateway platforms",
-          "type": "winner"
-        },
-        {
-          "label": "Low-cost custom ASIC cloud hosting providers",
-          "type": "winner"
-        },
-        {
-          "label": "Single-model proprietary AI API resellers",
-          "type": "loser"
-        },
-        {
-          "label": "Capital-heavy neo-infrastructure providers lacking direct hyperscaler off-takes",
-          "type": "loser"
-        }
-      ],
-      "confirm": "Accelerated commercial price-slashing across frontier API tiers; independent CIO surveys showing over 50% of enterprise AI workloads routed via multi-model abstraction software.",
-      "kill": "A frontier AI developer releases a proprietary model architecture achieving an unbridgeable reasoning breakthrough that open-source models cannot distill within 12 months.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5"
-    },
-    {
-      "id": "sig-munition-energetics-fragility",
-      "theme": "Defence Supply Chains & Energetics",
-      "title": "Sovereign Energetics Deficits Bottleneck Western Munition Replenishment",
+      "id": "sig-quantum-cryo-controls",
+      "theme": "Quantum Cryogenics & Hardware Sanctions",
+      "title": "Cryogenic Export Bans Shift Quantum Roadmaps and Accelerate PQC Migration",
       "strength": "Emerging",
-      "horizon": "18–36 months",
-      "signal": "Catastrophic explosions at Serbia's primary artillery propellant facility, combined with aggressive Saudi Arabian market-sweeping purchases, have exposed severe global shortages of basic chemical energetic feedstocks (nitrocellulose and propellant charges).",
-      "twoHop": "Artillery shell shell-casing machining outpaces explosive filling capacity -> European and allied rearmament targets stall despite multi-billion dollar legislative funding -> allied defence ministries issue sovereign capital expenditure grants to onshore domestic nitrocellulose and chemical precursor manufacturing.",
-      "pricedIn": "Equity markets reward top-tier defense primes based on headline weapon system order books; they underprice the critical supply-chain bottleneck in raw energetic chemistry that limits actual delivery cadence.",
+      "horizon": "12m–3y",
+      "signal": "US Commerce Department slapped export licensing controls on sub-Kelvin helium dilution refrigeration units and specialized quantum EDA software.",
+      "twoHop": "Export curbs cut off non-aligned research labs from Western dilution fridges -> Adversaries accelerate room-temperature optical and trapped-ion quantum architectures while enterprises pull forward Post-Quantum Cryptography (PQC) transitions.",
+      "pricedIn": "Western cryogenic component suppliers are priced for unconstrained scientific export growth; enterprise software budgets have not factored in mandatory cryptographic algorithm upgrades by 2027.",
       "basket": [
         {
-          "label": "Western specialty energetic chemical & nitrocellulose manufacturers",
+          "label": "Enterprise Post-Quantum Cryptography vendors (e.g., specialized cybersecurity integrators)",
           "type": "winner"
         },
         {
-          "label": "Domestic synthetic propellant chemistry plants",
-          "type": "winner"
-        },
-        {
-          "label": "Pure-play artillery metal casing assemblers lacking captive propellant supplies",
+          "label": "Western cryogenic dilution refrigerator manufacturers reliant on Asian research lab exports",
           "type": "loser"
         }
       ],
-      "confirm": "NATO or European Defence Agency issuing direct capital underwriting tenders specifically for industrial-scale nitrocellulose and energetic material plants.",
-      "kill": "Rapid cessation of major kinetic conflicts in Ukraine and the Middle East, or the unexpected reopening of unrestricted Chinese chemical precursor exports to Western munitions firms.",
-      "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1"
+      "confirm": "Mandatory NIST PQC deployment milestones enforced across federal agencies; Asian research labs publishing major advancements in photonic quantum systems bypassing dilution refrigeration.",
+      "kill": "Multilateral relaxation of quantum hardware licensing or breakthrough high-temperature superconducting qubits requiring only liquid nitrogen cooling.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFp6WHRQUVpHU0Fxb3p5NmtnbWFIZzV4amUwZmVZWWxHa0g0dE51ZEhjT1gyamdwazNtT1Z1dmJTOWR1emxRa3FBczB2cU15bEFsaG43ZEltX2ZualU3Y2NZUTVjNmtmQlRyQ0ZVWmxYSTl0M2RUR01PMXpacXh6TDE0dDlUX2pQRkZLUzFJVEF4RWlfbHlqTlh1ME9FeTgyMUNXSm9BZFlQRGJzdWlrdG4tNFhQLTdSeXljWFYwbWE?oc=5"
     }
   ],
   "edgeSignals": [
     {
-      "id": "edge-asx-breadth-collapse",
-      "cat": "Macro",
+      "id": "edge-asx-breadth-washout",
+      "cat": "Macro & Equity",
       "color": "red",
-      "text": "ASX 200 market breadth collapsed to 23 advancers against 162 decliners (-2.44%), dragged down by Materials (-3.68%) and Financials (-2.29%) following Canberra's MYEFO fiscal deficit expansion."
+      "text": "ASX 200 breadth collapsed to 23 advancers against 162 decliners on Friday, with Materials (-3.68%) and Financials (-2.29%) suffering heavy institutional liquidation."
     },
     {
-      "id": "edge-battery-metals-lows",
+      "id": "edge-lithium-equity-lows",
       "cat": "Commodities",
-      "color": "red",
-      "text": "ASX critical mineral producers touched fresh 52-week lows (IGO at $4.50, PLS at $2.40, NIC at $0.55), reflecting the brutal 22.3% three-month drawdown in the global lithium ETF (LIT)."
-    },
-    {
-      "id": "edge-semis-yield-divergence",
-      "cat": "Tech",
-      "color": "blue",
-      "text": "The semiconductor ETF (SMH) surged 3.27% on Friday even as US 10-year yields hovered near 4.88%, signaling an abrupt decoupling of hardware sentiment from fixed-income duration drag."
-    },
-    {
-      "id": "edge-nasdaq-anthropic-coreweave",
-      "cat": "Tech",
-      "color": "purple",
-      "text": "Anthropic's addition to the Nasdaq 100 on 21 December alongside CoreWeave's deletion marks an institutional rotation away from debt-heavy compute landlords towards cash-generative model labs."
-    },
-    {
-      "id": "edge-defence-divergence",
-      "cat": "Defence",
       "color": "orange",
-      "text": "Australian defense tech showed acute vulnerability to fiscal tightening as Electro Optic Systems (ASX: EOS) plunged 9.95%, contrasting sharply with resilience across US aerospace primes (ITA +1.27%)."
+      "text": "ASX lithium bellwethers PLS (A$2.40) and IGO (A$4.50) printed fresh 52-week lows, diverging from US lithium ETF (LIT +0.67%) as merchant conversion margins tighten."
     },
     {
-      "id": "edge-china-internet-bounce",
-      "cat": "China",
-      "color": "green",
-      "text": "China Internet ETF (KWEB) gained 3.27% following the CEWC readout establishing domestic consumer stimulus as the 2027 priority, despite CSI 300 equities slipping 0.73%."
+      "id": "edge-nand-spot-collapse",
+      "cat": "Semiconductors",
+      "color": "red",
+      "text": "NAND flash wafer spot prices plunged over 20% in seven days, signaling that commodity memory is decoupling from TSMC's record 74% foundry dominance."
     },
     {
-      "id": "edge-chrome-shipping-anomaly",
-      "cat": "Commodities",
-      "color": "blue",
-      "text": "South Africa's smelter power crisis drove record raw chrome ore bulk shipments (24.7Mt YTD), sustaining anomalous dry bulk charter premiums for kamsarmax vessel operators."
-    },
-    {
-      "id": "edge-texas-gold-allocation",
-      "cat": "Macro",
+      "id": "edge-data-centre-trades",
+      "cat": "Tech & Infrastructure",
       "color": "purple",
-      "text": "The Texas Comptroller's $500 million allocation into physical gold bullion establishes a precedent for US state reserves diversifying out of fiat paper contracts into vaulted physical collateral."
+      "text": "Shortages of licensed high-voltage electricians are driving US data centre capex/MW to new highs, favoring prefabricated modular power fabricators over traditional builders."
+    },
+    {
+      "id": "edge-oilfield-water-permits",
+      "cat": "Water & Resources",
+      "color": "blue",
+      "text": "Texas TCEQ draft permits permitting oilfield wastewater surface river discharge will mandate commercial membrane and thermal filtration, sparking upstream water tech capex."
+    },
+    {
+      "id": "edge-canadian-pulse-tariffs",
+      "cat": "Global Trade",
+      "color": "orange",
+      "text": "Canada-India free trade pact agricultural tariff cuts directly threaten Australian grain and pulse exporters' price margins across South Asian port corridors."
+    },
+    {
+      "id": "edge-propellant-energetics",
+      "cat": "Defence & Munitions",
+      "color": "purple",
+      "text": "Catastrophic explosions at Serbia's Baric propellant facility and Saudi spot ammo sweep will entrench European 155mm artillery shell shortages into 2028."
     }
-  ],
-  "sundayReview": {
-    "summary": "The concluding full trading week of 2026 exposed the compounding friction between financial market pricing and the physical constraints of the industrial and energy economy. In Australia, the Mid-Year Economic and Fiscal Outlook delivered a sober reality check: a $6.3 billion slump in capital gains tax receipts erased previous surplus expectations, while 10,000 recent mortgage holders slipped into negative equity, and unprecedented retail cyberattacks triggered emergency civil resilience planning. In the United States, sticky services inflation forced fixed-income markets to confront higher-for-longer yields, with 10-year paper hovering near 4.88% as the Federal Reserve modernized bank capital requirements. In China, Beijing's Central Economic Work Conference formally elevated domestic demand expansion and systemic financial safeguards as the governing doctrines for 2027, ordering central state firms to absorb distressed residential housing stock while institutionalising sophisticated non-tariff retaliatory tools against Western tech curbs. Across global tech, the narrative pivoted decisively from algorithm development to industrial execution bottlenecks—ranging from acute electrician shortages to municipal water permit rejections—forcing enterprise buyers towards multi-model software harnesses that actively commoditise proprietary foundation labs.",
-    "pushback": "A rigorous stress-test of the active thematic watchlist reveals significant counter-thesis vulnerabilities that warrant disciplined monitoring. For 'AI Data Centre Financing & Power Bottlenecks', the immediate risk is that ERCOT's disqualification of 18 speculative interconnection filings and Nvidia's shift towards hardware rentals do not simply consolidate power with Tier-1 operators like Goodman or NextDC; rather, they may signal the early stages of an aggregate capital expenditure contraction. If enterprise inference switching harnesses continue to compress model API pricing—evidenced by OpenAI's reported 42% quarterly enterprise revenue shortfall—hyperscalers may curtail future campus commitments before long-lead grid interconnections ever energise. For 'Australian Autonomous Maritime & Defence Tech', the primary headwind stems from fiscal rationing. Canberra's widening cash deficit and the A$13.2 billion in departmental savings confirmed in MYEFO indicate that non-essential procurement programs will face severe funding deferrals. As demonstrated by the 9.95% single-session plunge in Electro Optic Systems (ASX: EOS), domestic defence contractors lacking near-term sovereign production cash flows risk severe balance-sheet distress long before AUKUS Pillar II co-development grants convert into commercial revenues."
-  }
+  ]
 }

@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-13T15:43:53+11:00",
+  "updatedAt": "2026-12-14T12:56:52+11:00",
   "editions": [
+    {
+      "id": "2026-12-14",
+      "date": "Monday, 14 December 2026",
+      "badge": "Daily Edition",
+      "file": "data/editions/2026-12-14.json",
+      "summary": "Domestic plumbing stress meets mortgage fatigue; US exceptionalism re-arms the dollar; AI scaling hits terrestrial and geopolitical walls"
+    },
     {
       "id": "2026-12-13",
       "date": "Sunday, 13 December 2026",
