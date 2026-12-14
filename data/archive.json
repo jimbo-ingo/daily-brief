@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-14T12:56:52+11:00",
+  "updatedAt": "2026-12-15T07:02:46+11:00",
   "editions": [
+    {
+      "id": "2026-12-15",
+      "date": "Tuesday, 15 December 2026",
+      "badge": "Daily Edition",
+      "file": "data/editions/2026-12-15.json",
+      "summary": "Yield curve flattening pressures leveraged assets; AI infrastructure confronts physical bottlenecks; Strategic minerals and cyber divide Indo-Pacific supply chains"
+    },
     {
       "id": "2026-12-14",
       "date": "Monday, 14 December 2026",
