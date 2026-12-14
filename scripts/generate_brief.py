@@ -102,9 +102,13 @@ ACCESS_CANONICAL = {
 
 
 def should_run(now: datetime | None = None, editions_dir: str = "data/editions") -> str:
-    """Returns 'full', 'patch', or 'skip' based on Sydney time (DST-aware, idempotent across catch-up crons)."""
+    """Returns 'full', 'patch', or 'skip' based on Sydney time (DST-aware, idempotent across delayed/catch-up crons)."""
     if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
-        return "full"
+        req_mode = (os.environ.get("BRIEF_MODE") or "").strip().lower()
+        if req_mode in ("full", "patch"):
+            return req_mode
+        if req_mode != "auto":
+            return "full"
 
     dt = now or NOW
     today_str = dt.strftime("%Y-%m-%d")
@@ -124,11 +128,11 @@ def should_run(now: datetime | None = None, editions_dir: str = "data/editions")
     is_us_close_day = dt.weekday() in (1, 2, 3, 4, 5)  # Tue–Sat Sydney
 
     if not already_published:
-        if 6 <= hour <= 9:
+        if hour >= 6:
             return "full"
         return "skip"
 
-    if is_aedt and is_us_close_day and hour in (8, 9) and not already_patched:
+    if is_aedt and is_us_close_day and hour >= 8 and not already_patched:
         return "patch"
     return "skip"
 

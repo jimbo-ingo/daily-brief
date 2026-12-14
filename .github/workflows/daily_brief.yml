@@ -14,7 +14,17 @@ on:
     # US Close Patch (AEDT Tue–Sat = Mon–Fri 21:27 & 21:57 UTC, primary + catch-up)
     - cron: '27 21 * * 1-5'
     - cron: '57 21 * * 1-5'
-  workflow_dispatch: # Allows manual runs from the Actions tab anytime
+  workflow_dispatch: # Allows manual runs or external cron triggers anytime
+    inputs:
+      mode:
+        description: 'Run mode (full = complete edition, patch = US Close update, auto = time-based)'
+        required: false
+        default: 'full'
+        type: choice
+        options:
+          - full
+          - patch
+          - auto
 
 permissions:
   contents: write
@@ -43,6 +53,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
+          BRIEF_MODE: ${{ inputs.mode }}
         run: python scripts/generate_brief.py
 
       - name: Commit updated edition
