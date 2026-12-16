@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-15T07:02:46+11:00",
+  "updatedAt": "2026-12-16T20:02:15+11:00",
   "editions": [
+    {
+      "id": "2026-12-16",
+      "date": "Wednesday, 16 December 2026",
+      "badge": "Daily Edition",
+      "file": "data/editions/2026-12-16.json",
+      "summary": "Australian credit canary triggers banking sell-off; AI valuation reset meets hawkish US rate reality; Multilateral fractures deepen as China diversifies reserves"
+    },
     {
       "id": "2026-12-15",
       "date": "Tuesday, 15 December 2026",
