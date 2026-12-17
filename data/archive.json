@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T11:55:21+11:00",
+  "updatedAt": "2026-12-17T12:04:42+11:00",
   "editions": [
     {
       "id": "2026-12-17",
       "date": "Thursday, 17 December 2026",
-      "badge": "Daily Edition",
+      "badge": "US Close Edition",
       "file": "data/editions/2026-12-17.json",
       "summary": "Frontier AI pivots to structured private credit; Persian Gulf maritime strikes broaden; US Dollar surge squeezes commodities and FX"
     },
