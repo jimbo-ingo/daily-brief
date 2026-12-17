@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T10:41:16+11:00",
+  "updatedAt": "2026-12-18T10:54:44+11:00",
   "editions": [
     {
       "id": "2026-12-18",
       "date": "Friday, 18 December 2026",
-      "badge": "Daily Edition",
+      "badge": "US Close Edition",
       "file": "data/editions/2026-12-18.json",
-      "summary": "Tech hardware scrutiny vs massive captive power; Central bank policy divergence tests bond term premiums; Industrial protectionism collides with physical resource chokepoints"
+      "summary": "Mega-cap tech sparks massive Wall Street relief surge; Central bank policy divergence tests bond term premiums; Industrial protectionism collides with physical resource chokepoints"
     },
     {
       "id": "2026-12-17",
