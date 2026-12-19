@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-18T10:54:44+11:00",
+  "updatedAt": "2026-12-20T09:04:55+11:00",
   "editions": [
+    {
+      "id": "2026-12-20",
+      "date": "Sunday, 20 December 2026",
+      "badge": "Sunday Review",
+      "file": "data/editions/2026-12-20.json",
+      "summary": "Private credit liquidity freeze meets sovereign infrastructure backstops; Hormuz interdictions and Red Sea bottlenecks cement maritime supply friction; Semiconductor bifocal divide widens under extraterritorial trade…"
+    },
     {
       "id": "2026-12-18",
       "date": "Friday, 18 December 2026",
