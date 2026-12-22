@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-22T12:52:35+11:00",
+  "updatedAt": "2026-12-23T10:49:01+11:00",
   "editions": [
+    {
+      "id": "2026-12-23",
+      "date": "Wednesday, 23 December 2026",
+      "badge": "Daily Edition",
+      "file": "data/editions/2026-12-23.json",
+      "summary": "Semiconductor sanctions shatter tech valuations as Congress clears export bill; Hyperscalers bypass transmission queues via massive behind-the-meter nuclear deals; Middle East naval escalation re-ignites energy risk…"
+    },
     {
       "id": "2026-12-22",
       "date": "Tuesday, 22 December 2026",
