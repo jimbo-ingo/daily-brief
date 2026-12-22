@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T12:22:58+11:00",
+  "updatedAt": "2026-12-22T12:52:35+11:00",
   "editions": [
     {
       "id": "2026-12-22",
       "date": "Tuesday, 22 December 2026",
-      "badge": "Daily Edition",
+      "badge": "US Close Edition",
       "file": "data/editions/2026-12-22.json",
       "summary": "Yield curves re-steepen into 2027 refinancing wall; Hardware fencing constrains global compute architectures; Baseload nuclear surges while air-defence economics fracture"
     },
