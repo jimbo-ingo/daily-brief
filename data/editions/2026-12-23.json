@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "displayDate": "Wednesday, 23 December 2026",
-  "badge": "Daily Edition",
+  "badge": "US Close Edition",
   "freshnessMode": "close",
   "topLine": [
     {
@@ -19,56 +19,68 @@
   ],
   "markets": [
     {
-      "group": "Australia",
+      "key": "ASX200",
       "name": "ASX 200",
-      "level": "8,890.6",
-      "change": "+0.17%",
-      "dir": "up",
-      "why": "Defensive utilities and consumer staples led the index higher, offsetting weakness across lithium miners and speculative tech names.",
+      "group": "Australia",
+      "level": 8967.0,
+      "prev": 8890.5996,
+      "chg": 0.86,
+      "chg_type": "pct",
+      "dec": 1,
+      "last_date": "2026-12-23",
+      "status": "intraday",
       "spark": [
-        8757.8,
-        8789.3,
-        8660.9,
-        8806.7,
-        8809.9,
-        8886.8,
-        9129.0,
-        8821.8,
-        8763.8,
-        9161.9,
-        8865.7,
-        8890.6
+        8765.2998,
+        8614.4004,
+        8716.5996,
+        8845.7002,
+        8850.0996,
+        8834.5,
+        9153.2002,
+        8730.4004,
+        8833.5996,
+        9142.0996,
+        8838.2998,
+        8967.0
       ]
     },
     {
-      "group": "Australia",
+      "key": "AUDUSD",
       "name": "AUD/USD",
-      "level": "0.6507",
-      "change": "+0.65%",
-      "dir": "up",
-      "why": "Firming energy export projections and hawkish RBA minutes supported the local currency against a softening US dollar.",
+      "group": "Australia",
+      "level": 0.6506,
+      "prev": 0.6494,
+      "chg": 0.19,
+      "chg_type": "pct",
+      "dec": 4,
+      "last_date": "2026-12-23",
+      "status": "live",
       "spark": [
-        0.7016,
-        0.6982,
-        0.6978,
-        0.702,
-        0.7029,
-        0.6921,
-        0.6737,
-        0.6634,
-        0.6636,
-        0.6601,
-        0.643,
-        0.6507
+        0.6989,
+        0.6964,
+        0.6919,
+        0.703,
+        0.7,
+        0.687,
+        0.674,
+        0.6628,
+        0.662,
+        0.6493,
+        0.6392,
+        0.6506
       ]
     },
     {
+      "key": "AU10Y",
+      "name": "Australian 10-year yield",
       "group": "Australia",
-      "name": "AU 10Y Yield",
-      "level": "4.82%",
-      "change": "+2.4 bp",
-      "dir": "up",
-      "why": "Sticky services inflation highlighted in central bank minutes curbed expectations of domestic monetary easing in early 2027.",
+      "level": 4.824,
+      "prev": 4.795,
+      "chg": 2.9,
+      "chg_type": "bp",
+      "dec": 2,
+      "last_date": "2026-12-23",
+      "status": "intraday",
       "spark": [
         5.413,
         5.404,
@@ -81,60 +93,72 @@
         4.903,
         4.742,
         4.72,
-        4.819
+        4.824
       ]
     },
     {
-      "group": "US",
+      "key": "SPX",
       "name": "S&P 500",
-      "level": "7,318.07",
-      "change": "-0.42%",
-      "dir": "down",
-      "why": "Retreating consumer sentiment and semiconductor policy headwinds weighed on mega-cap tech shares.",
+      "group": "US",
+      "level": 7318.0698,
+      "prev": 7349.1602,
+      "chg": -0.42,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "close",
       "spark": [
-        7764.7,
-        7670.8,
-        7801.8,
-        7744.1,
-        7623.7,
-        7541.4,
-        7549.9,
-        7340.5,
-        7182.8,
-        7297.1,
-        6984.6,
-        7318.1
+        7764.7002,
+        7670.8398,
+        7801.77,
+        7744.0601,
+        7623.6802,
+        7541.3999,
+        7549.9399,
+        7340.5298,
+        7182.7798,
+        7297.0698,
+        6984.5801,
+        7318.0698
       ]
     },
     {
-      "group": "US",
+      "key": "IXIC",
       "name": "Nasdaq Composite",
-      "level": "24,745.98",
-      "change": "-1.08%",
-      "dir": "down",
-      "why": "The semiconductor complex tumbled following congressional passage of strict chip export controls and credit scrutiny on hardware leaders.",
+      "group": "US",
+      "level": 24745.9805,
+      "prev": 25017.2793,
+      "chg": -1.08,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "close",
       "spark": [
-        27122.1,
-        26797.5,
-        27538.7,
-        26713.0,
-        25955.3,
-        25164.3,
-        25253.1,
-        24328.4,
-        23585.8,
-        24186.8,
-        23308.8,
-        24745.98
+        27122.0898,
+        26797.5391,
+        27538.6895,
+        26713.0293,
+        25955.3398,
+        25164.3105,
+        25253.1406,
+        24328.3809,
+        23585.8008,
+        24186.7793,
+        23308.75,
+        24745.9805
       ]
     },
     {
+      "key": "US10Y",
+      "name": "US 10-year yield",
       "group": "US",
-      "name": "US 10Y Yield",
-      "level": "5.01%",
-      "change": "+0.1 bp",
-      "dir": "flat",
-      "why": "Benchmark yields hovered above 5% as rising oil prices compounded concerns over elevated sovereign supply into the new year.",
+      "level": 5.011,
+      "prev": 5.01,
+      "chg": 0.1,
+      "chg_type": "bp",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "close",
       "spark": [
         4.963,
         5.255,
@@ -151,12 +175,16 @@
       ]
     },
     {
+      "key": "DXY",
+      "name": "US dollar index",
       "group": "US",
-      "name": "US Dollar (DXY)",
-      "level": "106.13",
-      "change": "-0.03%",
-      "dir": "flat",
-      "why": "The greenback consolidated in holiday-thinned liquidity ahead of key US personal consumption expenditure data.",
+      "level": 106.177,
+      "prev": 106.16,
+      "chg": 0.02,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "live",
       "spark": [
         100.97,
         102.17,
@@ -169,16 +197,20 @@
         104.72,
         104.74,
         105.72,
-        106.126
+        106.177
       ]
     },
     {
-      "group": "US",
+      "key": "VIX",
       "name": "VIX",
-      "level": "17.35",
-      "change": "+2.06%",
-      "dir": "up",
-      "why": "Implied equity volatility ticked higher as geopolitical risks in the Middle East and tech export sanctions disturbed year-end trading.",
+      "group": "US",
+      "level": 17.35,
+      "prev": 17.0,
+      "chg": 2.06,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "close",
       "spark": [
         14.21,
         16.34,
@@ -195,100 +227,120 @@
       ]
     },
     {
-      "group": "Asia",
+      "key": "N225",
       "name": "Nikkei 225",
-      "level": "61,047.52",
-      "change": "-0.64%",
-      "dir": "down",
-      "why": "Semiconductor manufacturing equipment suppliers pulled Japanese benchmarks lower following US trade restriction expansions.",
+      "group": "Asia",
+      "level": 60752.75,
+      "prev": 61047.5195,
+      "chg": -0.48,
+      "chg_type": "pct",
+      "dec": 0,
+      "last_date": "2026-12-23",
+      "status": "intraday",
       "spark": [
-        63493.0,
-        66364.2,
-        69946.9,
-        67744.3,
-        62907.8,
-        63290.1,
-        58775.5,
-        58860.4,
-        57499.2,
-        59944.7,
-        58683.6,
-        61047.5
+        63484.1016,
+        65877.6172,
+        70683.9766,
+        64425.9492,
+        62693.1602,
+        63081.8594,
+        60459.5781,
+        59024.2812,
+        58711.1094,
+        59623.3594,
+        58198.2109,
+        60752.75
       ]
     },
     {
-      "group": "Asia",
+      "key": "HSI",
       "name": "Hang Seng",
-      "level": "22,230.68",
-      "change": "+0.07%",
-      "dir": "flat",
-      "why": "Gains across state-owned high-yield dividend shares offset broader losses across mainland semiconductor and cloud hardware counters.",
+      "group": "Asia",
+      "level": 22230.6797,
+      "prev": 22214.8008,
+      "chg": 0.07,
+      "chg_type": "pct",
+      "dec": 0,
+      "last_date": "2026-12-22",
+      "status": "close",
       "spark": [
-        24750.8,
-        24642.5,
+        24750.7793,
+        24642.5098,
         24130.5,
-        24062.7,
-        23211.8,
-        23526.0,
-        24557.0,
-        23294.8,
-        22226.9,
-        22272.5,
-        22332.4,
-        22230.68
+        24062.7207,
+        23211.8105,
+        23525.9707,
+        24557.0391,
+        23294.75,
+        22226.8809,
+        22272.5195,
+        22332.3691,
+        22230.6797
       ]
     },
     {
-      "group": "Asia",
+      "key": "CSI300",
       "name": "CSI 300",
-      "level": "3,956.55",
-      "change": "-0.85%",
-      "dir": "down",
-      "why": "An unchanged PBOC loan benchmark and regulatory tightening on gig-economy ride-hailing platforms dampened domestic sentiment.",
-      "spark": [
-        3890.3,
-        4112.3,
-        4083.1,
-        4054.4,
-        3989.2,
-        4016.6,
-        4018.9,
-        3989.0,
-        3992.6,
-        3992.2,
-        3988.7,
-        3956.55
-      ]
-    },
-    {
       "group": "Asia",
-      "name": "USD/CNY",
-      "level": "6.6965",
-      "change": "-0.13%",
-      "dir": "down",
-      "why": "The yuan stabilized slightly after state banks leaned against sharp currency fluctuations following the LPR announcement.",
+      "level": 3956.5488,
+      "prev": 3990.5964,
+      "chg": -0.85,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "close",
       "spark": [
-        6.703,
-        6.7045,
-        6.6909,
-        6.6779,
-        6.648,
-        6.6703,
-        6.6659,
-        6.664,
-        6.66,
-        6.6739,
-        6.7004,
-        6.6965
+        3890.3296,
+        4112.2695,
+        4083.1213,
+        4054.4016,
+        3989.2034,
+        4016.6272,
+        4018.9338,
+        3988.9646,
+        3992.615,
+        3992.1833,
+        3988.7419,
+        3956.5488
       ]
     },
     {
-      "group": "Europe",
+      "key": "USDCNY",
+      "name": "USD/CNY",
+      "group": "Asia",
+      "level": 6.706,
+      "prev": 6.7052,
+      "chg": 0.01,
+      "chg_type": "pct",
+      "dec": 4,
+      "last_date": "2026-12-23",
+      "status": "live",
+      "spark": [
+        6.7045,
+        6.7021,
+        6.6909,
+        6.67,
+        6.6701,
+        6.6703,
+        6.6676,
+        6.664,
+        6.6548,
+        6.6781,
+        6.711,
+        6.706
+      ]
+    },
+    {
+      "key": "STOXX600",
       "name": "Stoxx 600",
-      "level": "650.65",
-      "change": "+0.55%",
-      "dir": "up",
-      "why": "Defensive healthcare and energy producers led European bourses higher despite persistent French political frictions.",
+      "group": "Europe",
+      "level": 650.65,
+      "prev": 647.1,
+      "chg": 0.55,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "close",
       "spark": [
         642.78,
         634.89,
@@ -305,78 +357,94 @@
       ]
     },
     {
-      "group": "Europe",
+      "key": "FTSE",
       "name": "FTSE 100",
-      "level": "10,802.32",
-      "change": "+0.45%",
-      "dir": "up",
-      "why": "Heavyweight oil majors and mining conglomerates rallied in tandem with advancing crude and base metals prices.",
-      "spark": [
-        10708.3,
-        10606.0,
-        10441.6,
-        10881.9,
-        10767.3,
-        10638.4,
-        10751.6,
-        10551.2,
-        10609.3,
-        10976.3,
-        10757.7,
-        10802.32
-      ]
-    },
-    {
       "group": "Europe",
+      "level": 10800.5596,
+      "prev": 10753.5,
+      "chg": 0.44,
+      "chg_type": "pct",
+      "dec": 1,
+      "last_date": "2026-12-22",
+      "status": "close",
+      "spark": [
+        10708.2998,
+        10606.0,
+        10441.5996,
+        10881.9004,
+        10767.2998,
+        10638.4004,
+        10751.5996,
+        10551.2002,
+        10609.2998,
+        10976.2998,
+        10757.7002,
+        10800.5596
+      ]
+    },
+    {
+      "key": "EURUSD",
       "name": "EUR/USD",
-      "level": "1.0707",
-      "change": "+0.24%",
-      "dir": "up",
-      "why": "A short-covering bounce offered temporary relief, though the euro remains poised for its sharpest annual decline in a decade.",
+      "group": "Europe",
+      "level": 1.07,
+      "prev": 1.0707,
+      "chg": -0.06,
+      "chg_type": "pct",
+      "dec": 4,
+      "last_date": "2026-12-23",
+      "status": "live",
       "spark": [
-        1.1448,
-        1.1327,
-        1.1213,
-        1.1225,
-        1.1174,
-        1.1207,
-        1.1169,
-        1.0972,
-        1.0972,
-        1.0822,
-        1.0743,
-        1.0707
+        1.1382,
+        1.125,
+        1.1205,
+        1.1216,
+        1.113,
+        1.1235,
+        1.1095,
+        1.097,
+        1.0933,
+        1.0871,
+        1.076,
+        1.07
       ]
     },
     {
-      "group": "Commodities",
+      "key": "GOLD",
       "name": "Gold (US$/oz)",
-      "level": "3,620.20",
-      "change": "-0.43%",
-      "dir": "down",
-      "why": "Elevated US Treasury yields and lingering core inflation expectations weighed on non-yielding bullion assets.",
+      "group": "Commodities",
+      "level": 3610.7,
+      "prev": 3635.8999,
+      "chg": -0.69,
+      "chg_type": "pct",
+      "dec": 0,
+      "last_date": "2026-12-22",
+      "status": "live",
       "spark": [
-        4321.2,
-        4156.8,
-        4177.3,
+        4321.2002,
+        4156.7998,
+        4177.2998,
         4150.0,
-        4031.4,
-        4074.9,
+        4031.3999,
+        4074.8999,
         3886.3,
-        3651.4,
+        3651.3999,
         3627.7,
-        3797.1,
-        3738.1,
-        3620.2
+        3797.1001,
+        3738.1001,
+        3610.7
       ]
     },
     {
+      "key": "BRENT",
+      "name": "Brent crude (US$/bbl)",
       "group": "Commodities",
-      "name": "Brent Crude (US$/bbl)",
-      "level": "91.45",
-      "change": "+0.93%",
-      "dir": "up",
-      "why": "Targeted drone strikes in Iraq and naval strikes in Red Sea lanes heightened maritime transit insurance and transit risk premiums.",
+      "level": 91.0,
+      "prev": 90.61,
+      "chg": 0.43,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "live",
       "spark": [
         104.32,
         100.32,
@@ -389,16 +457,20 @@
         94.79,
         90.75,
         83.17,
-        91.45
+        91.0
       ]
     },
     {
-      "group": "Commodities",
+      "key": "COPPER",
       "name": "Copper (US$/lb)",
-      "level": "5.4815",
-      "change": "+1.21%",
-      "dir": "up",
-      "why": "The immediate suspension of operations at Anglo American's 200,000t Los Bronces facility in Chile tightened near-term refined supply.",
+      "group": "Commodities",
+      "level": 5.474,
+      "prev": 5.416,
+      "chg": 1.07,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-22",
+      "status": "live",
       "spark": [
         6.6955,
         6.5855,
@@ -411,16 +483,20 @@
         5.504,
         5.5025,
         5.2435,
-        5.4815
+        5.474
       ]
     },
     {
+      "key": "IRONORE",
+      "name": "Iron ore 62% (US$/t)",
       "group": "Commodities",
-      "name": "Iron Ore 62% (US$/t)",
-      "level": "89.16",
-      "change": "-0.39%",
-      "dir": "down",
-      "why": "Seasonal winter production slowdowns across Chinese blast furnaces dampened physical spot procurement of imported fines.",
+      "level": 89.16,
+      "prev": 89.51,
+      "chg": -0.39,
+      "chg_type": "pct",
+      "dec": 2,
+      "last_date": "2026-12-21",
+      "status": "live",
       "spark": [
         97.57,
         96.92,
@@ -437,120 +513,124 @@
       ]
     },
     {
-      "group": "Crypto",
+      "key": "BTC",
       "name": "Bitcoin (US$)",
-      "level": "48,352.52",
-      "change": "+7.49%",
-      "dir": "up",
-      "why": "Aggressive short-covering drove a fierce counter-trend relief rally following heavy tax-loss selling earlier in the month.",
+      "group": "Crypto",
+      "level": 47388.1797,
+      "prev": 47742.25,
+      "chg": -0.74,
+      "chg_type": "pct",
+      "dec": 0,
+      "last_date": "2026-12-23",
+      "status": "live",
       "spark": [
-        82017.6,
-        80790.8,
-        77198.2,
-        75942.1,
-        73964.5,
-        64893.9,
-        61161.9,
-        59321.4,
-        45358.3,
-        46876.6,
-        43988.5,
-        48352.52
+        81853.5391,
+        80024.0078,
+        77434.75,
+        75746.9297,
+        71342.9688,
+        62987.2656,
+        61210.9844,
+        59959.4844,
+        43018.3359,
+        46930.4453,
+        44772.5352,
+        47388.1797
       ]
     }
   ],
   "breadth": {
-    "fetched_at_utc": "2026-12-22T23:19:26+00:00",
+    "fetched_at_utc": "2026-12-23T01:26:54+00:00",
     "source": "Yahoo Finance via yfinance; ASX 200 members from Wikipedia",
     "errors": [],
-    "asx_date": "2026-12-22",
-    "asx_count": 192,
+    "asx_date": "2026-12-23",
+    "asx_count": 190,
     "asx_top": [
       {
-        "code": "SNZ",
-        "name": "Summerset Group Holdings",
+        "code": "ILU",
+        "name": "Iluka Resources",
+        "sector": "Materials",
+        "level": 6.62,
+        "chg": 6.77
+      },
+      {
+        "code": "LYC",
+        "name": "Lynas Rare Earths",
+        "sector": "Materials",
+        "level": 16.34,
+        "chg": 5.83
+      },
+      {
+        "code": "LNW",
+        "name": "Light & Wonder",
+        "sector": "Consumer Discretionary",
+        "level": 121.29,
+        "chg": 4.12
+      },
+      {
+        "code": "CIA",
+        "name": "Champion Iron",
+        "sector": "Materials",
+        "level": 1.805,
+        "chg": 3.14
+      },
+      {
+        "code": "SMR",
+        "name": "Stanmore Resources",
+        "sector": "Materials",
+        "level": 3.04,
+        "chg": 3.05
+      },
+      {
+        "code": "PLS",
+        "name": "PLS Group",
+        "sector": "Materials",
+        "level": 2.81,
+        "chg": 2.93
+      }
+    ],
+    "asx_bottom": [
+      {
+        "code": "PME",
+        "name": "Pro Medicus",
         "sector": "Healthcare",
-        "level": 5.11,
-        "chg": 6.46
+        "level": 264.59,
+        "chg": -4.31
+      },
+      {
+        "code": "EOS",
+        "name": "Electro Optic Systems Holdings",
+        "sector": "Industrials",
+        "level": 7.655,
+        "chg": -3.35
       },
       {
         "code": "GNE",
         "name": "Genesis Energy",
         "sector": "Utilities",
-        "level": 2.15,
-        "chg": 6.44
+        "level": 2.08,
+        "chg": -3.26
       },
       {
-        "code": "MCY",
-        "name": "Mercury NZ",
-        "sector": "Utilities",
-        "level": 5.96,
-        "chg": 4.56
-      },
-      {
-        "code": "SUN",
-        "name": "Suncorp",
-        "sector": "Financials",
-        "level": 21.33,
-        "chg": 2.4
-      },
-      {
-        "code": "CTD",
-        "name": "Corporate Travel Management",
-        "sector": "Consumer Discretionary",
-        "level": 4.35,
-        "chg": 2.35
-      },
-      {
-        "code": "MTS",
-        "name": "Metcash",
-        "sector": "Consumer Staples",
-        "level": 2.88,
-        "chg": 2.13
-      }
-    ],
-    "asx_bottom": [
-      {
-        "code": "4DX",
-        "name": "4DMedical",
+        "code": "TLX",
+        "name": "Telix Pharmaceuticals",
         "sector": "Healthcare",
-        "level": 2.15,
-        "chg": -4.02
+        "level": 13.275,
+        "chg": -2.53
       },
       {
-        "code": "DYL",
-        "name": "Deep Yellow",
-        "sector": "Energy",
-        "level": 0.75,
-        "chg": -3.23
+        "code": "SNZ",
+        "name": "Summerset Group Holdings",
+        "sector": "Healthcare",
+        "level": 4.99,
+        "chg": -2.35
       },
       {
-        "code": "NXG",
-        "name": "Nexgen Energy",
-        "sector": "Energy",
-        "level": 11.43,
-        "chg": -3.05
-      },
-      {
-        "code": "PDN",
-        "name": "Paladin Energy",
-        "sector": "Energy",
-        "level": 7.24,
-        "chg": -2.69
-      },
-      {
-        "code": "ALK",
-        "name": "Alkane Resources",
-        "sector": "Materials",
-        "level": 1.74,
-        "chg": -2.52
-      },
-      {
-        "code": "XRO",
-        "name": "Xero",
-        "sector": "Information Technology",
-        "level": 82.71,
-        "chg": -2.21
+        "code": "DRO",
+        "name": "Droneshield",
+        "sector": "Industrials",
+        "level": 1.537,
+        "chg": -2.1
       }
     ],
     "highs": [
@@ -558,292 +638,292 @@
         "code": "CDA",
         "name": "Codan",
         "sector": "Information Technology",
-        "level": 69.96,
-        "chg": 2.1
+        "level": 71.2,
+        "chg": 1.77
       },
       {
-        "code": "ALL",
-        "name": "Aristocrat Leisure",
-        "sector": "Consumer Discretionary",
-        "level": 69.51,
-        "chg": 1.47
+        "code": "BSL",
+        "name": "BlueScope",
+        "sector": "Materials",
+        "level": 35.33,
+        "chg": 1.06
       },
       {
-        "code": "SOL",
-        "name": "Soul Patts",
-        "sector": "Financials",
-        "level": 49.06,
-        "chg": 0.95
-      },
-      {
-        "code": "FPH",
-        "name": "Fisher & Paykel Healthcare",
-        "sector": "Healthcare",
-        "level": 41.01,
-        "chg": 0.74
+        "code": "CPU",
+        "name": "Computershare",
+        "sector": "Information Technology",
+        "level": 51.02,
+        "chg": 0.93
       },
       {
         "code": "TWE",
         "name": "Treasury Wine Estates",
         "sector": "Consumer Staples",
-        "level": 6.7,
-        "chg": 0.6
+        "level": 6.76,
+        "chg": 0.9
+      },
+      {
+        "code": "SOL",
+        "name": "Soul Patts",
+        "sector": "Financials",
+        "level": 49.43,
+        "chg": 0.75
       },
       {
         "code": "ASX",
         "name": "ASX",
         "sector": "Financials",
-        "level": 72.07,
-        "chg": 0.4
+        "level": 72.56,
+        "chg": 0.68
       },
       {
-        "code": "CWY",
-        "name": "Cleanaway",
-        "sector": "Industrials",
-        "level": 3.04,
-        "chg": 0.33
+        "code": "ALL",
+        "name": "Aristocrat Leisure",
+        "sector": "Consumer Discretionary",
+        "level": 69.97,
+        "chg": 0.66
+      },
+      {
+        "code": "RHC",
+        "name": "Ramsay Health Care",
+        "sector": "Healthcare",
+        "level": 57.08,
+        "chg": 0.02
       },
       {
         "code": "TPG",
         "name": "TPG Telecom",
         "sector": "Communication Services",
         "level": 4.36,
-        "chg": 0.23
-      },
-      {
-        "code": "RHC",
-        "name": "Ramsay Health Care",
-        "sector": "Healthcare",
-        "level": 57.07,
-        "chg": 0.14
+        "chg": 0.0
       }
     ],
     "lows": [],
-    "advancers": 111,
-    "decliners": 74,
+    "advancers": 147,
+    "decliners": 38,
     "sectors": [
-      {
-        "name": "Utilities",
-        "count": 7,
-        "chg": 2.08,
-        "m1": 4.13,
-        "m3": 7.95
-      },
       {
         "name": "Consumer Staples",
         "count": 7,
-        "chg": 0.8,
-        "m1": -2.15,
-        "m3": 3.93
-      },
-      {
-        "name": "Real Estate",
-        "count": 16,
-        "chg": 0.57,
-        "m1": 5.34,
-        "m3": 9.02
-      },
-      {
-        "name": "Consumer Discretionary",
-        "count": 15,
-        "chg": 0.44,
-        "m1": 3.05,
-        "m3": 5.85
-      },
-      {
-        "name": "Communication Services",
-        "count": 10,
-        "chg": 0.37,
-        "m1": 9.92,
-        "m3": 11.97
-      },
-      {
-        "name": "Healthcare",
-        "count": 16,
-        "chg": 0.36,
-        "m1": 7.43,
-        "m3": 4.98
-      },
-      {
-        "name": "Industrials",
-        "count": 22,
-        "chg": 0.13,
-        "m1": 8.04,
-        "m3": 2.79
-      },
-      {
-        "name": "Financials",
-        "count": 35,
-        "chg": 0.1,
-        "m1": 3.12,
-        "m3": 1.12
-      },
-      {
-        "name": "Information Technology",
-        "count": 7,
-        "chg": -0.14,
-        "m1": 20.75,
-        "m3": 30.35
+        "chg": 1.47,
+        "m1": -1.99,
+        "m3": 4.92
       },
       {
         "name": "Materials",
         "count": 46,
-        "chg": -0.39,
-        "m1": 12.58,
-        "m3": -7.49
+        "chg": 1.45,
+        "m1": 11.95,
+        "m3": -5.0
       },
       {
         "name": "Energy",
         "count": 11,
-        "chg": -0.57,
-        "m1": 11.87,
-        "m3": -8.86
+        "chg": 1.2,
+        "m1": 12.68,
+        "m3": -6.23
+      },
+      {
+        "name": "Consumer Discretionary",
+        "count": 15,
+        "chg": 1.07,
+        "m1": 0.59,
+        "m3": 8.92
+      },
+      {
+        "name": "Financials",
+        "count": 34,
+        "chg": 0.55,
+        "m1": 1.4,
+        "m3": 2.8
+      },
+      {
+        "name": "Information Technology",
+        "count": 7,
+        "chg": 0.33,
+        "m1": 17.7,
+        "m3": 32.84
+      },
+      {
+        "name": "Communication Services",
+        "count": 10,
+        "chg": 0.33,
+        "m1": 5.59,
+        "m3": 13.65
+      },
+      {
+        "name": "Industrials",
+        "count": 21,
+        "chg": 0.22,
+        "m1": 6.73,
+        "m3": 4.15
+      },
+      {
+        "name": "Real Estate",
+        "count": 16,
+        "chg": 0.16,
+        "m1": 3.71,
+        "m3": 10.47
+      },
+      {
+        "name": "Utilities",
+        "count": 7,
+        "chg": -0.04,
+        "m1": 3.18,
+        "m3": 9.02
+      },
+      {
+        "name": "Healthcare",
+        "count": 16,
+        "chg": -0.48,
+        "m1": 4.38,
+        "m3": 5.11
       }
     ],
     "themes": [
       {
         "name": "Semiconductors",
         "ticker": "SMH",
-        "level": 443.85,
-        "date": "2026-12-22",
-        "chg": -4.74,
-        "m1": 10.95,
-        "m3": -26.2
+        "level": 465.93,
+        "date": "2026-12-21",
+        "chg": -0.99,
+        "m1": 4.12,
+        "m3": -23.3
       },
       {
         "name": "Software",
         "ticker": "IGV",
-        "level": 103.49,
-        "date": "2026-12-22",
-        "chg": -1.07,
-        "m1": 12.91,
-        "m3": -4.26
+        "level": 104.61,
+        "date": "2026-12-21",
+        "chg": 0.17,
+        "m1": 8.86,
+        "m3": -2.0
       },
       {
         "name": "Robotics and AI",
         "ticker": "BOTZ",
-        "level": 31.31,
-        "date": "2026-12-22",
-        "chg": -0.98,
-        "m1": 14.52,
-        "m3": -11.28
+        "level": 31.62,
+        "date": "2026-12-21",
+        "chg": 1.8,
+        "m1": 9.03,
+        "m3": -12.19
       },
       {
         "name": "Quantum computing",
         "ticker": "QTUM",
-        "level": 128.35,
-        "date": "2026-12-22",
-        "chg": -3.42,
-        "m1": 15.18,
-        "m3": -15.81
+        "level": 132.9,
+        "date": "2026-12-21",
+        "chg": -0.82,
+        "m1": 11.02,
+        "m3": -13.94
       },
       {
         "name": "Space",
         "ticker": "UFO",
-        "level": 41.45,
-        "date": "2026-12-22",
-        "chg": -1.71,
-        "m1": 15.56,
-        "m3": -4.21
+        "level": 42.17,
+        "date": "2026-12-21",
+        "chg": 2.6,
+        "m1": 11.06,
+        "m3": -4.68
       },
       {
         "name": "US aerospace and defence",
         "ticker": "ITA",
-        "level": 74.33,
-        "date": "2026-12-22",
-        "chg": -0.46,
-        "m1": 12.33,
-        "m3": 4.24
+        "level": 74.67,
+        "date": "2026-12-21",
+        "chg": 1.94,
+        "m1": 9.49,
+        "m3": 4.68
       },
       {
         "name": "Uranium",
         "ticker": "URA",
-        "level": 30.03,
-        "date": "2026-12-22",
-        "chg": -0.76,
-        "m1": 12.09,
-        "m3": -28.48
+        "level": 30.26,
+        "date": "2026-12-21",
+        "chg": -0.1,
+        "m1": 5.55,
+        "m3": -30.82
       },
       {
         "name": "Lithium and batteries",
         "ticker": "LIT",
-        "level": 55.57,
-        "date": "2026-12-22",
-        "chg": -1.24,
-        "m1": 6.91,
-        "m3": -20.14
+        "level": 56.27,
+        "date": "2026-12-21",
+        "chg": 1.11,
+        "m1": 3.57,
+        "m3": -21.11
       },
       {
         "name": "Rare earths and strategic metals",
         "ticker": "REMX",
-        "level": 46.59,
-        "date": "2026-12-22",
-        "chg": 1.44,
-        "m1": 10.77,
-        "m3": -32.24
+        "level": 45.93,
+        "date": "2026-12-21",
+        "chg": -0.22,
+        "m1": 3.63,
+        "m3": -35.28
       },
       {
         "name": "Copper miners",
         "ticker": "COPX",
-        "level": 60.26,
-        "date": "2026-12-22",
-        "chg": -1.02,
-        "m1": 6.98,
-        "m3": -30.76
+        "level": 60.88,
+        "date": "2026-12-21",
+        "chg": -0.18,
+        "m1": 2.7,
+        "m3": -32.34
       },
       {
         "name": "Gold miners",
         "ticker": "GDX",
-        "level": 76.05,
-        "date": "2026-12-22",
-        "chg": -0.55,
-        "m1": 11.18,
-        "m3": -18.72
+        "level": 76.47,
+        "date": "2026-12-21",
+        "chg": -0.78,
+        "m1": 6.21,
+        "m3": -21.83
       },
       {
         "name": "Grid infrastructure",
         "ticker": "GRID",
-        "level": 158.69,
-        "date": "2026-12-22",
-        "chg": -0.86,
-        "m1": 9.11,
-        "m3": -11.64
+        "level": 160.06,
+        "date": "2026-12-21",
+        "chg": 0.66,
+        "m1": 5.01,
+        "m3": -12.47
       },
       {
         "name": "Clean energy",
         "ticker": "ICLN",
-        "level": 14.82,
-        "date": "2026-12-22",
-        "chg": -0.74,
-        "m1": 7.08,
-        "m3": -14.93
+        "level": 14.93,
+        "date": "2026-12-21",
+        "chg": 0.27,
+        "m1": 3.04,
+        "m3": -16.26
       },
       {
         "name": "Biotech",
         "ticker": "XBI",
-        "level": 155.5,
-        "date": "2026-12-22",
-        "chg": -1.66,
-        "m1": 10.93,
-        "m3": 0.19
+        "level": 158.12,
+        "date": "2026-12-21",
+        "chg": -0.2,
+        "m1": 9.71,
+        "m3": -2.32
       },
       {
         "name": "Water",
         "ticker": "PHO",
-        "level": 75.15,
-        "date": "2026-12-22",
-        "chg": -0.01,
-        "m1": 1.87,
-        "m3": 9.26
+        "level": 75.16,
+        "date": "2026-12-21",
+        "chg": -0.05,
+        "m1": 0.01,
+        "m3": 9.07
       },
       {
         "name": "China internet",
         "ticker": "KWEB",
-        "level": 22.21,
-        "date": "2026-12-22",
-        "chg": 0.09,
-        "m1": 7.19,
-        "m3": -10.62
+        "level": 22.19,
+        "date": "2026-12-21",
+        "chg": 1.7,
+        "m1": 4.13,
+        "m3": -12.53
       }
     ]
   },
@@ -2006,5 +2086,6 @@
       "color": "green",
       "text": "Bitcoin staged an aggressive short-covering squeeze, surging +7.49% to $48,352 after testing multi-month support lows amid year-end institutional tax-loss rebalancing."
     }
-  ]
+  ],
+  "patchedAt": "2026-12-23T16:58:54+11:00"
 }
