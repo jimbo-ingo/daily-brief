@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T11:29:45+11:00",
+  "updatedAt": "2026-12-24T11:53:57+11:00",
   "editions": [
     {
       "id": "2026-12-24",
       "date": "Thursday, 24 December 2026",
-      "badge": "Daily Edition",
+      "badge": "US Close Edition",
       "file": "data/editions/2026-12-24.json",
       "summary": "Compute bottlenecks collide with capital discipline; Sticky PCE inflation locks in restrictive yields; Supply-chain friction offsets geopolitical reprieve"
     },
