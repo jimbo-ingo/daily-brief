@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-25T12:23:04+11:00",
+  "updatedAt": "2026-12-26T10:25:40+11:00",
   "editions": [
+    {
+      "id": "2026-12-26",
+      "date": "Saturday, 26 December 2026",
+      "badge": "Daily Edition",
+      "file": "data/editions/2026-12-26.json",
+      "summary": "US-China Truce Masks Deepening Tech Schism; Grid and Cooling Limits Cap Compute Expansion; Sovereign Supply Fortification Gains Momentum"
+    },
     {
       "id": "2026-12-25",
       "date": "Friday, 25 December 2026",
