@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-26T11:12:33+11:00",
+  "updatedAt": "2026-12-27T10:45:18+11:00",
   "editions": [
+    {
+      "id": "2026-12-27",
+      "date": "Sunday, 27 December 2026",
+      "badge": "Sunday Review",
+      "file": "data/editions/2026-12-27.json",
+      "summary": "Pacific Middle-Power Deterrence Accelerates; Hyperscalers De-Risk AI Supply Chains; Holiday Truce Fractures as Energy Deadlines Loom"
+    },
     {
       "id": "2026-12-26",
       "date": "Saturday, 26 December 2026",
