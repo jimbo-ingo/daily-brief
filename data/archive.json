@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T13:41:05+11:00",
+  "updatedAt": "2026-12-29T14:03:00+11:00",
   "editions": [
     {
       "id": "2026-12-29",
       "date": "Tuesday, 29 December 2026",
-      "badge": "Daily Edition",
+      "badge": "US Close Edition",
       "file": "data/editions/2026-12-29.json",
       "summary": "Semiconductor crosscurrents collide; Energy buffers reach breaking point; Data centre sovereignty escalates into corporate war"
     },
