@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-29T14:03:00+11:00",
+  "updatedAt": "2026-12-30T12:53:24+11:00",
   "editions": [
+    {
+      "id": "2026-12-30",
+      "date": "Wednesday, 30 December 2026",
+      "badge": "Daily Edition",
+      "file": "data/editions/2026-12-30.json",
+      "summary": "Yield Resurgence Squeezes Rate-Sensitives; Frontier AI Hardware Supercycle Fractures; Trade Protectionism Creeps Across Sovereign Borders"
+    },
     {
       "id": "2026-12-29",
       "date": "Tuesday, 29 December 2026",
