@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-30T12:53:24+11:00",
+  "updatedAt": "2026-12-31T11:42:42+11:00",
   "editions": [
+    {
+      "id": "2026-12-31",
+      "date": "Thursday, 31 December 2026",
+      "badge": "Daily Edition",
+      "file": "data/editions/2026-12-31.json",
+      "summary": "Hawkish Fed shock ripples through year-end trade; Frontier AI enters a volatile new phase of cyber espionage and custom silicon; Commodity divergence hits Australian resources on final 2026 bell"
+    },
     {
       "id": "2026-12-30",
       "date": "Wednesday, 30 December 2026",
