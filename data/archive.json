@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T11:28:04+11:00",
+  "updatedAt": "2027-01-01T12:57:54+11:00",
   "editions": [
     {
       "id": "2027-01-01",
       "date": "Friday, 1 January 2027",
-      "badge": "Daily Edition",
+      "badge": "US Close Edition",
       "file": "data/editions/2027-01-01.json",
       "summary": "Multi-decade yield spike rattles equities; White House tariff blitz sparks metals dislocation; Crude caps 47% annual surge on Persian Gulf threat"
     },
