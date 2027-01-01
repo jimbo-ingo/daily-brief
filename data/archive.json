@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-31T12:20:58+11:00",
+  "updatedAt": "2027-01-01T11:28:04+11:00",
   "editions": [
+    {
+      "id": "2027-01-01",
+      "date": "Friday, 1 January 2027",
+      "badge": "Daily Edition",
+      "file": "data/editions/2027-01-01.json",
+      "summary": "Multi-decade yield spike rattles equities; White House tariff blitz sparks metals dislocation; Crude caps 47% annual surge on Persian Gulf threat"
+    },
     {
       "id": "2026-12-31",
       "date": "Thursday, 31 December 2026",
