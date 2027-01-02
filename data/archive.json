@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T11:40:46+11:00",
+  "updatedAt": "2027-01-02T12:16:35+11:00",
   "editions": [
     {
       "id": "2027-01-02",
       "date": "Saturday, 2 January 2027",
-      "badge": "Daily Edition",
+      "badge": "US Close Edition",
       "file": "data/editions/2027-01-02.json",
       "summary": "Middle East escalation roils global macro; Copper tariffs spark historic physical dislocation; Domestic headwinds weigh on Australian sentiment"
     },
